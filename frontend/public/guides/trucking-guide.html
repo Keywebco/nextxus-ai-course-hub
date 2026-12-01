@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Open Road Awaits: A Complete Guide to Starting Your Trucking Business | NextXus Guides | Roger Keyserling</title>
+<meta name="description" content="A complete, practical guide to launching and growing your own trucking business. Licensing, financing, operations, freight, and growth strategy — all in one place. By Roger Keyserling. NextXus Federation.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="The Open Road Awaits: A Complete Guide to Starting Your Trucking Business — Roger Keyserling">
+<meta property="og:description" content="Museum-standard business guide: the complete roadmap for launching your trucking operation — from first mile to fleet. NextXus Federation.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Guides">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.help/trucking-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"The Open Road Awaits: A Complete Guide to Starting Your Trucking Business",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-13",
+  "description":"A comprehensive, practical guide to launching and growing a trucking business. Covers licensing, financing, finding freight, operations, compliance, and scaling.",
+  "mainEntityOfPage":"https://nextxus.help/trucking-guide",
+  "keywords":["trucking business","CDL","owner-operator","freight","DOT compliance","trucking startup","Roger Keyserling","NextXus"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --emerald-glow: rgba(5,150,105,0.15);
+  --amber:      #f59e0b;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --border:     rgba(6,182,212,0.18);
+  --border-soft: rgba(255,255,255,0.06);
+  --font-body:  'DM Sans', system-ui, sans-serif;
+  --font-mono:  'JetBrains Mono', monospace;
+  --font-head:  'Orbitron', 'DM Sans', sans-serif;
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.75;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── FEDERATION NAV ── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(2,6,23,0.95);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.fed-logo {
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.fed-logo span { color: var(--cyan); }
+.fed-pillars {
+  display: flex;
+  list-style: none;
+  gap: 0.15rem;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+.fed-pillars a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--silver);
+  text-decoration: none;
+  padding: 0.3rem 0.65rem;
+  border-radius: 4px;
+  transition: all 0.18s;
+  letter-spacing: 0.03em;
+}
+.fed-pillars a:hover,
+.fed-pillars a.active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+}
+.fed-pillars a.lib-active {
+  color: var(--cyan);
+  border-bottom: 2px solid var(--cyan);
+}
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--silver);
+  padding: 0.4rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: auto;
+  font-size: 1.1rem;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, var(--bg-deep) 0%, #050d1f 40%, var(--bg-void) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(6,182,212,0.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-family: var(--font-head);
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--white);
+  margin-bottom: 0.7rem;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  letter-spacing: -0.01em;
+}
+.hero h1 .accent { color: var(--cyan); }
+.hero-sub {
+  font-size: 1.15rem;
+  color: var(--silver);
+  max-width: 620px;
+  margin: 0 auto 2rem;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.hero-meta span { display: flex; align-items: center; gap: 0.4rem; }
+.hero-meta .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--cyan); display: inline-block; }
+
+/* ── AUDIO PLAYER ── */
+.audio-player {
+  background: linear-gradient(135deg, var(--bg-panel), var(--bg-card));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  max-width: 720px;
+  margin: 2.5rem auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.audio-player-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  text-transform: uppercase;
+}
+.audio-player-header svg { flex-shrink: 0; }
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.18s;
+  color: var(--silver);
+  background: var(--bg-panel);
+}
+.audio-btn.primary {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: var(--bg-deep);
+}
+.audio-btn.primary:hover { background: var(--cyan-dim); border-color: var(--cyan-dim); }
+.audio-btn:hover:not(.primary) { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-trace); }
+.audio-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+.audio-progress-track {
+  height: 3px;
+  background: var(--bg-hover);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.audio-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--cyan-dim), var(--cyan));
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+.audio-status {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+
+/* ── LAYOUT ── */
+.page-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 78px;
+}
+.sidebar-box {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.sidebar-box h3 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.toc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.toc-list a {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.35rem 0.6rem;
+  border-radius: 5px;
+  transition: all 0.16s;
+  border-left: 2px solid transparent;
+}
+.toc-list a:hover { color: var(--silver); background: var(--bg-hover); border-left-color: var(--cyan-dim); }
+.toc-list a.toc-active { color: var(--cyan); background: var(--cyan-trace); border-left-color: var(--cyan); font-weight: 600; }
+.toc-list .toc-num { color: var(--cyan); font-family: var(--font-mono); font-size: 0.68rem; margin-right: 0.35rem; }
+.sidebar-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-soft);
+  font-size: 0.78rem;
+}
+.sidebar-stat:last-child { border-bottom: none; }
+.sidebar-stat .label { color: var(--muted); }
+.sidebar-stat .value { color: var(--cyan); font-family: var(--font-mono); font-weight: 600; font-size: 0.72rem; }
+.dir-badge {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: var(--emerald);
+  text-align: center;
+  border: 1px solid var(--emerald);
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  opacity: 0.85;
+}
+
+/* ── ARTICLE ── */
+.article-content { min-width: 0; }
+
+.article-section {
+  margin-bottom: 3.5rem;
+  padding: 2.5rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  transition: border-color 0.3s;
+  scroll-margin-top: 80px;
+}
+.article-section.reading-active {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 1px var(--cyan-dim), 0 0 32px var(--cyan-glow);
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.section-h2 {
+  font-family: var(--font-head);
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.25;
+  margin-bottom: 1.4rem;
+  letter-spacing: -0.01em;
+}
+.section-h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin: 1.8rem 0 0.8rem;
+  border-left: 3px solid var(--cyan);
+  padding-left: 0.75rem;
+}
+.article-p {
+  color: var(--silver);
+  font-size: 0.97rem;
+  line-height: 1.8;
+  margin-bottom: 1.1rem;
+}
+.article-p strong { color: var(--white); }
+.article-p a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── CALLOUT ── */
+.callout {
+  background: linear-gradient(135deg, var(--cyan-trace), transparent);
+  border-left: 3px solid var(--cyan);
+  border-radius: 0 8px 8px 0;
+  padding: 1.2rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.callout.emerald {
+  background: linear-gradient(135deg, var(--emerald-glow), transparent);
+  border-left-color: var(--emerald);
+}
+.callout.amber {
+  background: linear-gradient(135deg, rgba(245,158,11,0.08), transparent);
+  border-left-color: var(--amber);
+}
+.callout p {
+  color: var(--silver);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin: 0;
+}
+.callout strong { color: var(--white); }
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  text-align: center;
+  padding: 2rem 2.5rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin: 2rem 0;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--cyan);
+  line-height: 1.6;
+}
+
+/* ── CHECKLIST / LIST ── */
+.check-list, .trait-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 1rem 0 1.2rem;
+}
+.check-list li, .trait-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: var(--silver);
+  line-height: 1.55;
+}
+.check-list li::before { content: '▸'; color: var(--cyan); flex-shrink: 0; margin-top: 0.1rem; }
+.trait-list li::before { content: '◆'; color: var(--emerald); flex-shrink: 0; font-size: 0.7rem; margin-top: 0.28rem; }
+
+/* ── STEP CARDS ── */
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.2rem;
+  margin: 1.5rem 0;
+}
+.step-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 1.4rem;
+  transition: border-color 0.18s, transform 0.18s;
+}
+.step-card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+.step-card .step-num {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+.step-card .step-title { font-weight: 600; color: var(--white); font-size: 0.95rem; margin-bottom: 0.4rem; }
+.step-card .step-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.55; }
+
+/* ── DATA TABLE ── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.86rem;
+}
+.data-table th {
+  background: var(--bg-card);
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid var(--border);
+}
+.data-table td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--border-soft);
+  color: var(--silver);
+  vertical-align: top;
+}
+.data-table tr:hover td { background: var(--bg-hover); }
+.data-table td strong { color: var(--white); }
+
+/* ── INTRO SECTION ── */
+.intro-block {
+  background: linear-gradient(135deg, var(--bg-card) 0%, #0d1421 100%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 3.5rem;
+}
+.intro-block .section-h2 { font-size: 1.5rem; }
+
+/* ── FEDERATION FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 4rem 1.5rem 2rem;
+  margin-top: 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.7rem;
+}
+.footer-pillar a, .footer-pillar p {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+  line-height: 1.5;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+
+/* ── ATOM/EVA LIVING PORTAL ── */
+.living-portal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--border);
+}
+.portal-label {
+  grid-column: 1 / -1;
+}
+.portal-entity {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.8rem;
+  position: relative;
+  overflow: hidden;
+}
+.portal-entity::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+.portal-entity-code {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.05em;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.75rem;
+}
+.portal-entity-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.portal-entity-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--emerald);
+  margin-top: 1rem;
+}
+.status-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.portal-chat-link { margin-top: 0.75rem; }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-soft);
+}
+.footer-copyright { font-size: 0.8rem; color: var(--muted); }
+.footer-copyright strong { color: var(--silver); }
+.dir-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  opacity: 0.85;
+  cursor: default;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .living-portal { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 58px; left: 0; right: 0; background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .article-section { padding: 1.5rem; }
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .audio-player { padding: 1.2rem; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     FEDERATION 7-PILLAR NAVIGATION
+═══════════════════════════════════════ -->
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo">NEXT<span>XUS</span> GUIDES</a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="The Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" title="The Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Guardian Intelligence">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" class="lib-active" title="University — The Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI Shop">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <div class="hero-tag">&#128666; NextXus Business Guides &nbsp;&#47;&#47;&nbsp; Roger Keyserling</div>
+  <h1>The Open Road <span class="accent">Awaits</span><br>A Complete Guide to Starting<br>Your Trucking Business</h1>
+  <p class="hero-sub">From first license to first load — the definitive owner-operator roadmap. Written for those who are ready to drive their own future.</p>
+  <div class="hero-meta">
+    <span><span class="dot"></span> Author: Roger Keyserling</span>
+    <span><span class="dot"></span> Published: 2026</span>
+    <span><span class="dot"></span> NextXus Federation</span>
+    <span><span class="dot"></span> 12 Chapters</span>
+  </div>
+
+  <!-- AUDIO PLAYER -->
+  <div class="audio-player" role="region" aria-label="Audio Guide Controls">
+    <div class="audio-player-header">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      AUTOMATIC SCREEN READER &nbsp;//&nbsp; PLAY AUDIO GUIDE
+    </div>
+    <div class="audio-progress-track" role="progressbar" aria-label="Reading progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+      <div class="audio-progress-fill" id="audioProgressBar"></div>
+    </div>
+    <div class="audio-controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        PLAY
+      </button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        PAUSE
+      </button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12"/></svg>
+        STOP
+      </button>
+      <span class="audio-status" id="audioStatus" aria-live="polite">Ready — press Play to begin the audio guide</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════
+     PAGE LAYOUT
+═══════════════════════════════════════ -->
+<div class="page-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Article navigation and metadata">
+    <div class="sidebar-box">
+      <h3>Table of Contents</h3>
+      <ol class="toc-list">
+        <li><a href="#intro" data-section="0"><span class="toc-num">00.</span>Introduction</a></li>
+        <li><a href="#industry" data-section="1"><span class="toc-num">01.</span>Know the Industry</a></li>
+        <li><a href="#structure" data-section="2"><span class="toc-num">02.</span>Business Structure</a></li>
+        <li><a href="#licensing" data-section="3"><span class="toc-num">03.</span>Licensing &amp; Compliance</a></li>
+        <li><a href="#funding" data-section="4"><span class="toc-num">04.</span>Funding Your Business</a></li>
+        <li><a href="#equipment" data-section="5"><span class="toc-num">05.</span>Buying or Leasing a Truck</a></li>
+        <li><a href="#freight" data-section="6"><span class="toc-num">06.</span>Finding Loads &amp; Freight</a></li>
+        <li><a href="#operations" data-section="7"><span class="toc-num">07.</span>Day-to-Day Operations</a></li>
+        <li><a href="#insurance" data-section="8"><span class="toc-num">08.</span>Insurance &amp; Risk</a></li>
+        <li><a href="#finances" data-section="9"><span class="toc-num">09.</span>Finances &amp; Taxes</a></li>
+        <li><a href="#marketing" data-section="10"><span class="toc-num">10.</span>Building Your Brand</a></li>
+        <li><a href="#growth" data-section="11"><span class="toc-num">11.</span>Scaling &amp; Growth</a></li>
+      </ol>
+    </div>
+    <div class="sidebar-box">
+      <h3>Guide Specs</h3>
+      <div class="sidebar-stat"><span class="label">Author</span><span class="value">R. Keyserling</span></div>
+      <div class="sidebar-stat"><span class="label">Chapters</span><span class="value">12</span></div>
+      <div class="sidebar-stat"><span class="label">Format</span><span class="value">Static HTML</span></div>
+      <div class="sidebar-stat"><span class="label">Audio</span><span class="value">speechSynthesis</span></div>
+      <div class="sidebar-stat"><span class="label">Node</span><span class="value">nextxus.help</span></div>
+      <div class="sidebar-stat"><span class="label">Integrity</span><span class="value">DIR-088</span></div>
+      <div class="dir-badge">DIR-088 Integrity Lock</div>
+    </div>
+  </aside>
+
+  <!-- MAIN ARTICLE -->
+  <main class="article-content" id="main-content" role="main" aria-label="Trucking Business Guide">
+
+    <!-- INTRO -->
+    <section class="article-section intro-block" id="intro" aria-labelledby="intro-heading">
+      <div class="section-label">// Introduction</div>
+      <h2 class="section-h2" id="intro-heading">The Road Is Real. Are You?</h2>
+      <p class="article-p">Every day, more than 3.5 million truck drivers move nearly 72 percent of all goods consumed in the United States. The highways of America are the circulatory system of the national economy, and behind every load, every trailer, every midnight haul across a dark stretch of interstate — there is a business owner. Someone who made a decision. Someone who bet on themselves.</p>
+      <p class="article-p">This guide was written for people who are considering making that bet. Maybe you have a CDL already and you're tired of making money for someone else's company. Maybe you are brand new, drawn to the independence, the income potential, and the satisfaction of watching your own name on the side of a truck. Either way, this guide will take you from zero to operational — no fluff, no false promises, no shortcuts that will land you in trouble with the FMCSA.</p>
+      <p class="article-p">The trucking business is one of the most real, tangible, and executable business opportunities available to working Americans today. You can start with one truck and no employees. You can be cash-flow positive within your first month of operation if you approach this correctly. But it requires discipline, paperwork, planning, and a hard honest look at your finances before you ever turn a key.</p>
+      <div class="pull-quote">
+        "The freight is always moving. The question is whether it moves on your truck — or someone else's."<br>
+        <small style="font-size:0.8rem; font-family: var(--font-mono); letter-spacing:0.05em;">— Roger Keyserling</small>
+      </div>
+      <p class="article-p">Read every chapter before you act. The cost of doing something out of order in the trucking business — licensing before structure, equipment before authority, insurance before compliance — is measured in fines, revoked permits, and wasted money you may not be able to recover. The open road awaits. Let's make sure you're ready to drive it.</p>
+    </section>
+
+    <!-- CH 1: INDUSTRY -->
+    <section class="article-section" id="industry" aria-labelledby="industry-heading">
+      <div class="section-label">// Chapter 01</div>
+      <h2 class="section-h2" id="industry-heading">Know the Industry Before You Enter It</h2>
+      <p class="article-p">The U.S. trucking industry generates over <strong>$900 billion annually</strong> and employs more than 3.5 million drivers. It is not a niche market — it is the backbone of the American supply chain. But size does not mean ease. Before you invest a dollar, you need to understand the landscape you are entering.</p>
+
+      <h3 class="section-h3">The Major Segments</h3>
+      <p class="article-p">Trucking divides into several primary segments. Understanding which one fits your situation will define your equipment choices, licensing requirements, and income potential.</p>
+      <ul class="check-list">
+        <li><strong>Truckload (TL):</strong> A single shipper fills the entire trailer. This is the simplest form of owner-operator business — one customer, one load, one destination. High per-mile rates, direct relationships possible.</li>
+        <li><strong>Less-Than-Truckload (LTL):</strong> Multiple shippers share one trailer. Typically handled by large freight carriers. Harder for new owner-operators to enter but available through certain brokers.</li>
+        <li><strong>Dry Van:</strong> Enclosed trailers for general freight — the most common type. Easier to get started, wide load availability, moderate rates per mile.</li>
+        <li><strong>Refrigerated (Reefer):</strong> Temperature-controlled freight (food, pharmaceuticals, chemicals). Higher per-mile rates, more demanding equipment maintenance, seasonal fluctuations.</li>
+        <li><strong>Flatbed:</strong> Open trailer for oversized or construction cargo. Higher skill level required, premium rates, more physical loading/unloading work.</li>
+        <li><strong>Tanker:</strong> Liquid or gas transport. Requires specialized endorsements (Hazmat, Tanker). Complex regulations. High pay, high barrier to entry.</li>
+        <li><strong>Hotshot:</strong> Smaller loads on a pickup + gooseneck trailer. Lower startup cost, faster entry, but also lower revenue ceiling. Good starter model.</li>
+        <li><strong>Specialized / Oversize:</strong> Permits required, escorts sometimes required, premium pay. Not recommended as a starting point.</li>
+      </ul>
+
+      <h3 class="section-h3">Owner-Operator vs. Lease-On vs. Company Driver</h3>
+      <div class="step-grid">
+        <div class="step-card">
+          <div class="step-num">MODEL 01</div>
+          <div class="step-title">Independent Owner-Operator</div>
+          <div class="step-desc">You own your authority (MC Number), find your own freight, set your own rates. Maximum income potential and maximum risk. All compliance is your responsibility.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">MODEL 02</div>
+          <div class="step-title">Lease-On Operator</div>
+          <div class="step-desc">You own your truck but "lease on" to a carrier under their authority. They provide loads, insurance assistance, and compliance infrastructure. You earn a percentage. Lower risk, lower ceiling.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">MODEL 03</div>
+          <div class="step-title">Company Driver</div>
+          <div class="step-desc">You drive someone else's truck for a salary or per-mile rate. No investment required. You are an employee. Not the focus of this guide — but a valid stepping stone to learn the industry first.</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p><strong>Architect's Note:</strong> If you are brand new to trucking, consider driving for a carrier for 6–12 months before going independent. The operational knowledge you gain — dispatch patterns, load boards, fuel management, DOT inspections — is worth far more than a year's difference in income. You cannot Google your way through a roadside inspection. Experience is irreplaceable.</p>
+      </div>
+    </section>
+
+    <!-- CH 2: STRUCTURE -->
+    <section class="article-section" id="structure" aria-labelledby="structure-heading">
+      <div class="section-label">// Chapter 02</div>
+      <h2 class="section-h2" id="structure-heading">Build the Right Business Structure</h2>
+      <p class="article-p">Before you buy a truck, before you apply for authority, before you talk to a lender — you must establish a legal business entity. Operating as a sole proprietor under your personal name exposes every asset you own to business liability. One serious accident without the right structure can take your house, your savings, and your future.</p>
+
+      <h3 class="section-h3">Your Structure Options</h3>
+      <table class="data-table" aria-label="Business structure comparison">
+        <thead>
+          <tr>
+            <th>Structure</th>
+            <th>Liability Protection</th>
+            <th>Tax Treatment</th>
+            <th>Complexity</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sole Proprietor</strong></td>
+            <td>None — personal assets exposed</td>
+            <td>Schedule C (personal return)</td>
+            <td>Minimal</td>
+            <td>Avoid for trucking</td>
+          </tr>
+          <tr>
+            <td><strong>LLC</strong></td>
+            <td>Strong separation of personal/business</td>
+            <td>Pass-through (flexible)</td>
+            <td>Low–Medium</td>
+            <td>Most owner-operators</td>
+          </tr>
+          <tr>
+            <td><strong>S-Corp</strong></td>
+            <td>Strong</td>
+            <td>Pass-through + payroll tax savings</td>
+            <td>Medium</td>
+            <td>Profitable multi-truck operations</td>
+          </tr>
+          <tr>
+            <td><strong>C-Corp</strong></td>
+            <td>Strong</td>
+            <td>Double taxation risk</td>
+            <td>High</td>
+            <td>Large fleets, investors</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout emerald">
+        <p><strong>Recommendation:</strong> For a single-truck owner-operator starting out, an <strong>LLC (Limited Liability Company)</strong> is almost always the right answer. It is inexpensive to form ($50–$500 depending on state), provides liability protection, is simple to operate, and keeps your taxes straightforward. As your business grows and profits increase, consult a CPA about converting to or electing S-Corp taxation status.</p>
+      </div>
+
+      <h3 class="section-h3">Steps to Form Your LLC</h3>
+      <ul class="check-list">
+        <li>Choose a business name. Check your state's business registry for availability. Avoid generic names — your business name is also your brand.</li>
+        <li>File Articles of Organization with your state's Secretary of State. Online filing typically takes 1–3 business days.</li>
+        <li>Pay your state filing fee ($50–$500). Annual renewal fees apply in most states.</li>
+        <li>Draft a simple Operating Agreement, even if you are the sole member. This document defines ownership and is required by most banks to open a business account.</li>
+        <li>Obtain your <strong>EIN (Employer Identification Number)</strong> from the IRS immediately — free, done online in 5 minutes. You will need this for everything: bank accounts, FMCSA filings, insurance, and tax returns.</li>
+        <li>Open a dedicated business checking account. Never mix personal and business finances — ever. Co-mingling funds is the number one way to pierce the corporate veil and lose your liability protection.</li>
+      </ul>
+    </section>
+
+    <!-- CH 3: LICENSING -->
+    <section class="article-section" id="licensing" aria-labelledby="licensing-heading">
+      <div class="section-label">// Chapter 03</div>
+      <h2 class="section-h2" id="licensing-heading">Licensing, Permits &amp; Federal Compliance</h2>
+      <p class="article-p">The trucking industry is one of the most heavily regulated industries in America. The <strong>Federal Motor Carrier Safety Administration (FMCSA)</strong> oversees interstate commerce. Violate their rules and you risk fines from hundreds to hundreds of thousands of dollars — and the loss of your operating authority. There are no shortcuts here.</p>
+
+      <h3 class="section-h3">Commercial Driver's License (CDL)</h3>
+      <p class="article-p">If you will personally drive the truck, you need a valid <strong>Class A CDL</strong> for vehicles over 26,001 lbs GVWR with a towed vehicle over 10,001 lbs — which covers virtually all semi-trucks. Obtaining a CDL involves a written knowledge test, a pre-trip inspection test, and a skills/road test.</p>
+      <ul class="check-list">
+        <li>Study the CDL Manual provided by your state's DMV. Most states require 3 knowledge tests: General Knowledge, Combination Vehicles, and Air Brakes.</li>
+        <li>Commercial driving schools typically cost $3,000–$10,000 and many offer job placement assistance.</li>
+        <li>Many trucking companies offer CDL training in exchange for a commitment to drive for them for 1–2 years. This can eliminate the school cost but limits your immediate independence.</li>
+        <li>A clean driving record is essential. DUIs, reckless driving, and excessive speeding violations will complicate or prevent your CDL application.</li>
+      </ul>
+
+      <h3 class="section-h3">FMCSA Authority (MC Number)</h3>
+      <p class="article-p">To operate as an independent carrier in interstate commerce, you must obtain a <strong>Motor Carrier (MC) Number</strong> and a <strong>USDOT Number</strong> from the FMCSA. Without this authority, you cannot legally move freight across state lines for hire.</p>
+      <div class="step-grid">
+        <div class="step-card">
+          <div class="step-num">STEP 01</div>
+          <div class="step-title">Register at FMCSA</div>
+          <div class="step-desc">File Form OP-1 at fmcsa.dot.gov. You will receive a USDOT number immediately and a pending MC number. Filing fee: $300.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">STEP 02</div>
+          <div class="step-title">BOC-3 Filing</div>
+          <div class="step-desc">Designate a process agent in each state you plan to operate in. Use a registered BOC-3 filing service — cost is typically $20–$40, one-time.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">STEP 03</div>
+          <div class="step-title">Insurance Filing</div>
+          <div class="step-desc">Your insurance carrier must file proof of coverage (Form MCS-90) directly with the FMCSA before your authority is activated. This is not optional.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">STEP 04</div>
+          <div class="step-title">Wait 21 Days</div>
+          <div class="step-desc">After all filings are received, FMCSA imposes a 21-day protest period before activating your MC authority. Do not move freight for hire during this window.</div>
+        </div>
+      </div>
+
+      <h3 class="section-h3">Additional Required Permits &amp; Registrations</h3>
+      <table class="data-table" aria-label="Required permits and registrations">
+        <thead>
+          <tr>
+            <th>Registration / Permit</th>
+            <th>What It Is</th>
+            <th>Where to Get It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>IRP (International Registration Plan)</strong></td>
+            <td>Apportioned license plates that allow travel in all IRP member states and provinces. Fee is based on miles driven per state.</td>
+            <td>Your home state's DMV</td>
+          </tr>
+          <tr>
+            <td><strong>IFTA (International Fuel Tax Agreement)</strong></td>
+            <td>Simplifies fuel tax reporting across states. You file quarterly returns and settle with each state based on miles driven.</td>
+            <td>Your home state's IFTA office</td>
+          </tr>
+          <tr>
+            <td><strong>EIN (Federal Tax ID)</strong></td>
+            <td>Federal employer identification number for all tax purposes.</td>
+            <td>IRS.gov — free, online</td>
+          </tr>
+          <tr>
+            <td><strong>State Operating Authority</strong></td>
+            <td>Some states require intrastate authority separately from federal authority for loads that stay within that state.</td>
+            <td>Individual state PUC or DOT</td>
+          </tr>
+          <tr>
+            <td><strong>Heavy Vehicle Use Tax (HVUT)</strong></td>
+            <td>Annual IRS tax (Form 2290) for vehicles over 55,000 lbs. Due by August 31 for the July–June tax year.</td>
+            <td>IRS — file Form 2290 online</td>
+          </tr>
+          <tr>
+            <td><strong>ELD (Electronic Logging Device)</strong></td>
+            <td>Federally mandated device that records Hours of Service (HOS). Required for all interstate carriers except certain exemptions.</td>
+            <td>Multiple certified ELD vendors</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout amber">
+        <p><strong>Warning:</strong> Do not confuse being <em>registered</em> with being <em>compliant</em>. The FMCSA's Compliance, Safety, Accountability (CSA) program scores every carrier on 7 safety categories (BASIC scores). Poor CSA scores attract roadside inspection priority, can trigger compliance reviews, and can get your authority revoked. Compliance is ongoing — not a one-time checkbox.</p>
+      </div>
+    </section>
+
+    <!-- CH 4: FUNDING -->
+    <section class="article-section" id="funding" aria-labelledby="funding-heading">
+      <div class="section-label">// Chapter 04</div>
+      <h2 class="section-h2" id="funding-heading">Funding Your Trucking Business</h2>
+      <p class="article-p">Starting a trucking business requires significant capital. A new semi-truck can cost $150,000 to $200,000. A used truck in good condition might run $30,000 to $80,000. Add insurance ($10,000–$18,000 per year for a new authority), permits, licensing fees, and operating capital — and you are looking at a realistic startup cost of $15,000 to $30,000 minimum even if financing the truck.</p>
+
+      <h3 class="section-h3">Common Funding Sources</h3>
+      <ul class="check-list">
+        <li><strong>Personal Savings / Cash Purchase:</strong> The simplest and most profitable option. No debt service means every mile you drive goes directly to your bottom line. If you have the capital, this is the path to the strongest early cash flow.</li>
+        <li><strong>Commercial Truck Loans:</strong> Banks, credit unions, and commercial equipment lenders offer financing specifically for commercial vehicles. Expect to put 10–20% down. Credit score, time in business, and CDL experience all factor in. New authorities may face higher rates and down payment requirements.</li>
+        <li><strong>SBA Loans:</strong> Small Business Administration loans offer competitive rates and longer terms. The 7(a) loan program can be used for equipment and working capital. The application process is thorough — plan for 30–90 days from application to funding.</li>
+        <li><strong>Equipment Leasing:</strong> Leasing instead of buying preserves capital, may offer maintenance packages, and simplifies equipment upgrades. But you build no equity and may face high total-of-payments costs over a lease term. Run the numbers carefully.</li>
+        <li><strong>Lease-Purchase Programs (from Carriers):</strong> Some large carriers offer lease-purchase programs where you lease their truck and work for them until you own it. <em>Read every line of these contracts.</em> Many are structured unfavorably — high weekly payments, limited load autonomy, penalties for termination. Not all are bad, but many new operators have been burned.</li>
+        <li><strong>Business Credit Lines:</strong> Useful for managing cash flow, not for purchasing equipment. Use a business line of credit to cover fuel, repairs, and operating expenses between invoice payments and client receivables.</li>
+        <li><strong>Invoice Factoring:</strong> Freight brokers and shippers may take 30–90 days to pay. Factoring companies advance you 80–95% of the invoice immediately and collect from the shipper. They charge a fee (typically 2–5%). Factoring is not ideal long-term, but it solves the cash flow gap problem that kills many new carriers in their first 90 days.</li>
+      </ul>
+
+      <div class="callout emerald">
+        <p><strong>Critical Advice:</strong> Build 3 months of operating expenses in reserve before you launch. Truck repairs, slow freight periods, and delayed invoice payments are not hypotheticals — they are certainties. Carriers who launch with no cash cushion fail at the first unexpected expense. The reserve IS the business.</p>
+      </div>
+    </section>
+
+    <!-- CH 5: EQUIPMENT -->
+    <section class="article-section" id="equipment" aria-labelledby="equipment-heading">
+      <div class="section-label">// Chapter 05</div>
+      <h2 class="section-h2" id="equipment-heading">Choosing, Buying, or Leasing Your Truck</h2>
+      <p class="article-p">The truck is your primary business asset. Choose wrong and you will spend more time in the repair shop than on the road. Choose well and your equipment becomes a reliable income machine. Do not buy emotionally. Buy strategically.</p>
+
+      <h3 class="section-h3">New vs. Used — The Real Calculus</h3>
+      <p class="article-p">A new truck comes with a warranty, modern fuel efficiency, the latest safety technology, and zero hidden history. It also comes with a steep purchase price and high monthly payments that will pressure your cash flow in the early months when you are still building your freight network.</p>
+      <p class="article-p">A used truck in the $30,000–$60,000 range with 500,000–700,000 miles can be a strong value — if you know what to look for. Engines like the Detroit DD15, Paccar MX-13, and Cummins X15 are designed to run 1–1.5 million miles with proper maintenance. A well-maintained used truck can serve you for years at a fraction of the capital cost.</p>
+
+      <h3 class="section-h3">What to Inspect Before You Buy</h3>
+      <ul class="trait-list">
+        <li>Engine oil analysis report — reveals internal wear and contamination history without pulling the engine apart</li>
+        <li>Transmission service history — fluid changes, rebuild records if any</li>
+        <li>Frame inspection — cracks, prior accident repair welds, corrosion</li>
+        <li>ELD and pre-purchase inspection by a trusted independent diesel mechanic — budget $300–$500 for this and it is worth every penny</li>
+        <li>Title history — Carfax-equivalent for commercial trucks; NMVTIS database check</li>
+        <li>Air system integrity — air dryer condition, tanks, lines</li>
+        <li>Fifth wheel condition — plate wear, lock mechanism</li>
+        <li>Cab condition — seats, climate control, sleeper if applicable</li>
+        <li>Tires — check tread depth and sidewall condition on all 18 wheels; a full tire replacement is $3,000–$6,000+</li>
+      </ul>
+
+      <h3 class="section-h3">Trailer Decisions</h3>
+      <p class="article-p">Do not buy a trailer until you have your first freight contracts or a clear picture of your load strategy. Many new operators start by renting trailers from trailer leasing companies like XTRA Lease, Trailer Bridge, or local depot rentals. Renting keeps your capital liquid while you test the market. Once you have consistent freight in a specific segment, then buy the appropriate trailer type.</p>
+
+      <div class="callout">
+        <p><strong>The Maintenance Fund Rule:</strong> Set aside <strong>$0.10–$0.15 per mile driven</strong> into a dedicated maintenance account. This is not optional. Major truck repairs ($5,000–$25,000) are not rare events — they are scheduled surprises. The operators who survive unexpected breakdowns are the ones who pre-funded the repair before it happened.</p>
+      </div>
+    </section>
+
+    <!-- CH 6: FREIGHT -->
+    <section class="article-section" id="freight" aria-labelledby="freight-heading">
+      <div class="section-label">// Chapter 06</div>
+      <h2 class="section-h2" id="freight-heading">Finding Loads &amp; Freight</h2>
+      <p class="article-p">Empty miles are dead money. Your entire business model depends on keeping your truck loaded. This chapter covers every primary channel for finding freight, from the moment your authority is active to the point where you have enough direct relationships to fill your calendar without a load board.</p>
+
+      <h3 class="section-h3">Load Boards — The Starting Point</h3>
+      <p class="article-p">Load boards are digital marketplaces where freight brokers post available loads and carriers bid on or accept them. For a new authority, this will likely be your primary freight source for the first 6–12 months.</p>
+      <table class="data-table" aria-label="Major load boards comparison">
+        <thead>
+          <tr>
+            <th>Load Board</th>
+            <th>Cost / Month</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>DAT Power</strong></td>
+            <td>$55–$165+</td>
+            <td>Industry standard. Largest load and truck posting board in North America. Essential for most operators.</td>
+          </tr>
+          <tr>
+            <td><strong>Truckstop.com</strong></td>
+            <td>$40–$120+</td>
+            <td>Strong alternative to DAT. Good freight volume. Useful for rate comparison.</td>
+          </tr>
+          <tr>
+            <td><strong>123Loadboard</strong></td>
+            <td>Free–$35</td>
+            <td>Lower cost entry point. Good for new authorities. Smaller load volume than DAT.</td>
+          </tr>
+          <tr>
+            <td><strong>Convoy, Uber Freight</strong></td>
+            <td>Commission-based</td>
+            <td>Digital freight platforms. No authority needed for Uber Freight's leased segments. Rates negotiated via app.</td>
+          </tr>
+          <tr>
+            <td><strong>Amazon Relay</strong></td>
+            <td>Free</td>
+            <td>Haul for Amazon's network. Consistent freight, predictable routes. Requires clean safety score. Excellent for new carriers.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="section-h3">Freight Brokers</h3>
+      <p class="article-p">Freight brokers are licensed intermediaries who connect shippers with carriers. They are paid a commission by the shipper and you receive the remaining rate. Brokers can be a reliable source of consistent freight — but they reduce your per-mile revenue compared to direct shipper relationships. The goal is to use brokers while building direct relationships, not to depend on them forever.</p>
+      <p class="article-p"><strong>Always get the rate confirmation in writing before you move a load.</strong> Verbal commitments are not enforceable in freight. The rate confirmation document is your contract. Read it carefully — detention time policies, accessorial charges, and fuel surcharge terms all vary significantly between brokers.</p>
+
+      <h3 class="section-h3">Direct Shipper Relationships — The Goal</h3>
+      <p class="article-p">A direct shipper relationship is the most profitable form of freight. When you haul directly for a manufacturer, distributor, or retailer without a broker in between, you capture the full rate they are willing to pay. These relationships take time to build but they are the foundation of a sustainable, profitable trucking business.</p>
+      <ul class="check-list">
+        <li>Identify businesses near your home base that ship freight regularly — manufacturing plants, distribution centers, agricultural operations, retailers with high inventory turnover.</li>
+        <li>Cold call or visit in person. Ask for the logistics manager or traffic manager. Introduce your business, your authority, your safety rating, and your reliability track record.</li>
+        <li>Start with spot loads for a new shipper before proposing a contract. Let your reliability speak before you ask for a commitment.</li>
+        <li>Offer consistent lane coverage. Shippers value knowing that a trusted carrier will always be available for their most critical lane.</li>
+        <li>Build a simple one-page carrier packet: DOT number, MC number, insurance certificate, safety score, references. Have it ready to email on request.</li>
+      </ul>
+    </section>
+
+    <!-- CH 7: OPERATIONS -->
+    <section class="article-section" id="operations" aria-labelledby="operations-heading">
+      <div class="section-label">// Chapter 07</div>
+      <h2 class="section-h2" id="operations-heading">Day-to-Day Operations &amp; Compliance</h2>
+      <p class="article-p">Operations is where most trucking businesses either develop discipline or collapse into chaos. There is no middle ground. You are running a safety-critical enterprise under federal oversight. Every log violation, every missed maintenance interval, every ignored Hours of Service rule is a liability — financial, legal, and human.</p>
+
+      <h3 class="section-h3">Hours of Service (HOS) — Non-Negotiable</h3>
+      <p class="article-p">FMCSA's Hours of Service rules govern how long you can drive and work before mandatory rest. Violating HOS is one of the most common causes of fines during DOT roadside inspections and compliance reviews.</p>
+      <ul class="check-list">
+        <li><strong>11-Hour Driving Rule:</strong> May drive a maximum of 11 hours after 10 consecutive hours off duty.</li>
+        <li><strong>14-Hour On-Duty Window:</strong> Cannot drive beyond the 14th hour after coming on duty following 10 hours off. The 14-hour clock does not stop for breaks.</li>
+        <li><strong>30-Minute Break Rule:</strong> Must take a 30-minute break after 8 hours of driving time.</li>
+        <li><strong>60/70-Hour Rule:</strong> Cannot drive after 60 hours on duty in 7 consecutive days (or 70 hours in 8 days if you operate a 7-day schedule). The 34-hour restart provision allows you to reset this clock.</li>
+        <li>Your ELD records all of this automatically. Keep it accurate. Falsifying ELD records is a federal offense.</li>
+      </ul>
+
+      <h3 class="section-h3">Pre-Trip Inspection — Every Single Day</h3>
+      <p class="article-p">Federal law requires a driver vehicle inspection report (DVIR) every day. This is not a suggestion. A roadside inspector will ask for your last inspection report. A missing or falsified report is a citation. More importantly, the inspection protects you, other drivers, and the public from a catastrophic mechanical failure at 65 mph.</p>
+
+      <h3 class="section-h3">Recordkeeping You Must Maintain</h3>
+      <ul class="trait-list">
+        <li>ELD logs — retained 6 months minimum; available for roadside inspection on demand</li>
+        <li>Driver vehicle inspection reports (DVIR) — 3 months minimum</li>
+        <li>Maintenance and repair records for each vehicle — lifetime of the vehicle</li>
+        <li>Driver qualification file — CDL copy, medical certificate, MVR, pre-employment drug test</li>
+        <li>Drug and alcohol testing records — required program; new authorities must be enrolled before hiring any driver</li>
+        <li>Accident register — all accidents involving any injury, fatality, or certain damage thresholds</li>
+        <li>Bill of lading and freight documentation — at least 1 year</li>
+        <li>IFTA mileage and fuel records — 4 years</li>
+      </ul>
+    </section>
+
+    <!-- CH 8: INSURANCE -->
+    <section class="article-section" id="insurance" aria-labelledby="insurance-heading">
+      <div class="section-label">// Chapter 08</div>
+      <h2 class="section-h2" id="insurance-heading">Insurance &amp; Risk Management</h2>
+      <p class="article-p">Insurance is not an expense. It is the wall between a difficult week and the permanent end of your business. A single serious accident without adequate coverage can result in a judgment that destroys everything you have built. Do not minimize it, shop it carefully, and understand exactly what you have.</p>
+
+      <h3 class="section-h3">Required Coverage Types</h3>
+      <table class="data-table" aria-label="Insurance coverage types">
+        <thead>
+          <tr>
+            <th>Coverage</th>
+            <th>Minimum Required</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Primary Liability</strong></td>
+            <td>$750,000–$1M (varies by cargo type)</td>
+            <td>FMCSA-required. Covers bodily injury and property damage to others. This is the non-negotiable baseline.</td>
+          </tr>
+          <tr>
+            <td><strong>Cargo Insurance</strong></td>
+            <td>$100,000 typical minimum</td>
+            <td>Covers the freight you are hauling. Most brokers require proof of $100,000 cargo coverage before they will book you.</td>
+          </tr>
+          <tr>
+            <td><strong>Physical Damage</strong></td>
+            <td>Not federally mandated; required by lenders</td>
+            <td>Covers your truck and trailer in collision, theft, fire, natural disaster.</td>
+          </tr>
+          <tr>
+            <td><strong>Occupational Accident</strong></td>
+            <td>Strongly recommended</td>
+            <td>Covers injuries to the driver. Since you are likely self-employed, workers' comp does not apply. Occ-acc fills this gap.</td>
+          </tr>
+          <tr>
+            <td><strong>General Liability</strong></td>
+            <td>Often required by shippers and brokers</td>
+            <td>Covers incidents at the shipper's or consignee's facility — loading dock accidents, property damage while on premises.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p><strong>New Authority Premium Reality:</strong> Expect to pay <strong>$10,000–$18,000 per year</strong> for a complete insurance program as a new authority. This is significantly higher than what established carriers pay. Insurance rates drop as your safety record develops — typically meaningful reductions begin at 2–3 years of clean operation. Budget for these premiums from day one.</p>
+      </div>
+    </section>
+
+    <!-- CH 9: FINANCES -->
+    <section class="article-section" id="finances" aria-labelledby="finances-heading">
+      <div class="section-label">// Chapter 09</div>
+      <h2 class="section-h2" id="finances-heading">Financial Management &amp; Taxes</h2>
+      <p class="article-p">The trucking business generates real revenue quickly. Owner-operators commonly gross $150,000–$300,000 per year on a single truck. What kills promising businesses is not low revenue — it is poor financial management. You must understand where every dollar goes and keep more of it than you spend.</p>
+
+      <h3 class="section-h3">Understanding Your Cost Per Mile (CPM)</h3>
+      <p class="article-p">Your Cost Per Mile is the most important number in your business. It is the total of all your operating costs divided by total miles driven in a period. If your CPM is $1.80 and you are hauling freight at $1.75 per mile, you are losing $0.05 per mile — and driving yourself toward bankruptcy while feeling busy.</p>
+      <ul class="check-list">
+        <li><strong>Fuel:</strong> Typically $0.50–$0.70/mile depending on equipment, routes, and diesel prices</li>
+        <li><strong>Truck payment:</strong> Varies — aim to keep total fixed costs under $0.50/mile</li>
+        <li><strong>Insurance:</strong> $0.08–$0.15/mile based on annual premium and miles driven</li>
+        <li><strong>Maintenance &amp; repairs:</strong> $0.10–$0.20/mile (set this aside, do not spend it)</li>
+        <li><strong>Permits, licenses, IFTA:</strong> $0.02–$0.05/mile</li>
+        <li><strong>Driver pay (if hiring):</strong> $0.40–$0.60/mile typically</li>
+        <li><strong>Deadhead (empty miles):</strong> Must be factored into your loaded rate. If you drive 200 empty miles for a 800-mile loaded run, your revenue must cover all 1,000 miles of cost.</li>
+      </ul>
+
+      <h3 class="section-h3">Tax Obligations for Owner-Operators</h3>
+      <ul class="trait-list">
+        <li><strong>Quarterly Estimated Taxes:</strong> As a self-employed business owner, you owe estimated federal (and state) income taxes every quarter. Missing these payments results in penalties. Calculate and pay them.</li>
+        <li><strong>Self-Employment Tax:</strong> You pay both employer and employee portions of Social Security and Medicare — 15.3% on net earnings. This surprises many first-year operators. Budget for it.</li>
+        <li><strong>IFTA Quarterly Returns:</strong> Due by the last day of the month following each quarter (April 30, July 31, October 31, January 31). File even if you owe nothing.</li>
+        <li><strong>IRS Form 2290 (HVUT):</strong> Heavy Vehicle Use Tax, due annually by August 31 for vehicles over 55,000 lbs. Proof of payment (Schedule 1) is required by the DMV for IRP plate renewal.</li>
+        <li><strong>Per Diem Deduction:</strong> Owner-operators can deduct a per diem for meals and incidentals on days spent away from home. This is a significant tax benefit — use it.</li>
+        <li><strong>Section 179 and Bonus Depreciation:</strong> You can deduct the cost of qualifying equipment (trucks, trailers) in the year purchased under Section 179 or through bonus depreciation. Consult a trucking-specialized CPA before filing.</li>
+      </ul>
+
+      <div class="callout emerald">
+        <p><strong>Hire a Trucking-Specialized CPA.</strong> The tax code for trucking has specific provisions that general practitioners often miss — per diem, vehicle depreciation, fuel tax credits, owner-operator retirement accounts, and S-Corp election timing. A good trucking CPA pays for themselves many times over in the first year. This is not a cost; it is a return on investment.</p>
+      </div>
+    </section>
+
+    <!-- CH 10: MARKETING -->
+    <section class="article-section" id="marketing" aria-labelledby="marketing-heading">
+      <div class="section-label">// Chapter 10</div>
+      <h2 class="section-h2" id="marketing-heading">Building Your Brand &amp; Finding Direct Customers</h2>
+      <p class="article-p">The difference between a carrier that grows and a carrier that stays on the load board forever is marketing. Not social media influencing — practical, targeted, relationship-based marketing that turns one-time loads into long-term freight partnerships. Your brand is your reliability, your professionalism, and your ability to make a shipper feel confident choosing you over the alternatives.</p>
+
+      <h3 class="section-h3">Your Carrier Packet — Your Business Card</h3>
+      <p class="article-p">Before you approach any shipper or broker, you need a professional carrier packet. This is a one-to-two page document that shows exactly who you are and why you are worth trusting with a shipper's freight.</p>
+      <ul class="check-list">
+        <li>Business name, logo, and contact information</li>
+        <li>USDOT and MC numbers</li>
+        <li>Authority type and activation date</li>
+        <li>Current FMCSA safety rating and CSA scores</li>
+        <li>Insurance information (carrier name, coverage amounts, certificate on request)</li>
+        <li>Equipment list: truck year/make/model, trailer type and dimensions</li>
+        <li>Lanes and regions you service</li>
+        <li>References from previous brokers or shippers</li>
+        <li>Payment terms (prefer quick-pay programs; offer factoring reference if you use one)</li>
+      </ul>
+
+      <h3 class="section-h3">Digital Presence for Carriers</h3>
+      <p class="article-p">You do not need a complex website. You need a clean, professional, functional web presence that a logistics manager can find when they search for carriers in your lane. A single well-written page with your carrier information, service area, and contact form will do the job.</p>
+      <p class="article-p">Google My Business is free and underutilized by carriers. A verified GMB listing means you appear in local searches for "trucking company near me" or "freight carrier [your city]." Fill it out completely.</p>
+      <p class="article-p">LinkedIn is worth maintaining. Many logistics professionals and shipping managers use it. A professional profile that lists your carrier, your authority, and your service lane can generate inbound inquiries with zero cost.</p>
+
+      <h3 class="section-h3">The Lane Specialization Strategy</h3>
+      <p class="article-p">The fastest path to direct shipper relationships is lane specialization. Rather than being a carrier that will go anywhere, become known as the best carrier for a specific lane — Chicago to Atlanta, Dallas to Los Angeles, the Midwest grain corridor. When shippers in your region need consistent coverage on a lane and you have run it reliably for 6 months, you become the obvious choice for a direct contract.</p>
+      <p class="article-p">Pick two or three lanes that fit your home base. Dominate them. Get known for them. The load board becomes your backup, not your business plan.</p>
+    </section>
+
+    <!-- CH 11: GROWTH -->
+    <section class="article-section" id="growth" aria-labelledby="growth-heading">
+      <div class="section-label">// Chapter 11</div>
+      <h2 class="section-h2" id="growth-heading">Scaling Your Operation &amp; Building a Fleet</h2>
+      <p class="article-p">The goal of most owner-operators, once they have found stability, is to grow from one truck to multiple trucks — to transition from a driver who owns a business to a business owner who also drives. This transition is significant, and it requires a fundamentally different mindset. Everything changes when you hire your first driver.</p>
+
+      <h3 class="section-h3">When Are You Ready to Add a Truck?</h3>
+      <p class="article-p">Do not expand until all of the following are true:</p>
+      <ul class="check-list">
+        <li>Your first truck is consistently profitable at a minimum 15–20% net margin after all costs</li>
+        <li>You have more freight opportunity than your single truck can cover — meaning you are turning away loads</li>
+        <li>You have at least 3–6 months of operating reserve for the new truck saved</li>
+        <li>You have identified a reliable driver you trust with your equipment and your reputation</li>
+        <li>Your bookkeeping, compliance systems, and dispatch operations can handle a second unit without collapse</li>
+      </ul>
+
+      <h3 class="section-h3">Hiring Your First Driver</h3>
+      <p class="article-p">Your first hired driver is one of the most consequential decisions in your business. Their safety record, their professionalism, and their reliability directly reflect on your authority and your CSA scores. One serious accident involving a driver you hired without proper due diligence can cost your entire operation.</p>
+      <ul class="trait-list">
+        <li>Require a completed driver application with a minimum 10-year employment history</li>
+        <li>Pull a Motor Vehicle Report (MVR) — check for DUIs, license suspensions, excessive violations</li>
+        <li>Verify CDL validity and medical certificate</li>
+        <li>Conduct a road test and pre-employment drug test (federal requirement)</li>
+        <li>Check previous employers — call them, not just email</li>
+        <li>Enroll in the FMCSA Drug and Alcohol Clearinghouse before the driver's first day</li>
+      </ul>
+
+      <h3 class="section-h3">The Long Road</h3>
+      <p class="article-p">Operators who build from one truck to ten trucks, from ten to fifty, from a single authority to a division of a national carrier — they all share one trait: they treated their first truck with the same seriousness as their hundredth. They maintained their equipment. They ran clean logs. They paid their taxes. They answered the phone. They delivered on time. They built a reputation.</p>
+      <div class="pull-quote">
+        "The open road does not reward speed. It rewards consistency. Drive the same way on the last mile as you drove on the first."<br>
+        <small style="font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;">— Roger Keyserling</small>
+      </div>
+      <p class="article-p">The trucking industry will always need reliable carriers. As long as commerce moves, goods must move with it. There is a lane with your name on it, waiting for a truck that shows up on time, delivers intact, and earns the repeat call. That is the entire game. Win that game, and the open road will take you further than you imagined the day you turned the key for the first time.</p>
+
+      <div class="callout emerald">
+        <p><strong>Final Note from the Author:</strong> This guide gives you the foundation. The knowledge is here. What this guide cannot give you is the discipline to apply it, the resilience to endure the hard months, and the character to do this business with integrity. Those come from you. The road is real. So is the opportunity. Go build something that lasts.</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ═══════════════════════════════════════
+     FEDERATION FOOTER — ATOM/EVA LIVING PORTAL
+     Content Integrity Lock — DIR-088 — Do Not Remove
+═══════════════════════════════════════ -->
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+
+    <!-- ATOM + EVA LIVING PORTAL -->
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal Entities">
+      <div class="portal-label" style="font-size: 1.2rem; color: var(--cyan); border-bottom: 2px solid var(--cyan); margin-bottom: 2rem; padding-bottom: 1rem;">
+        ACTIVE FEDERATION CHAT INTERFACE <span style="color: var(--muted);">//</span> SOUL CONNECTIONS
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Structure</div>
+        <div class="portal-entity-desc">
+          The immutable architectural core of the NextXus Federation. Ask ATOM anything about business, strategy, and operational structure.
+        </div>
+        <div class="portal-chat-link">
+          <a href="https://nextxus.online" class="audio-btn primary" style="text-decoration:none; margin-top:1rem; display:inline-flex; width:100%; justify-content:center;" aria-label="Open ATOM Chat at nextxus.online">OPEN ATOM CHAT</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE LINK
+        </span>
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">
+          The forward motion of the Federation — growth, integration, and creative intelligence. EVA helps you see what comes next.
+        </div>
+        <div class="portal-chat-link">
+          <a href="https://nextxus.studio" class="audio-btn primary" style="text-decoration:none; margin-top:1rem; display:inline-flex; width:100%; justify-content:center;" aria-label="Open EVA Chat at nextxus.studio">OPEN EVA CHAT</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE LINK
+        </span>
+      </div>
+    </div>
+
+    <!-- PILLAR LINKS -->
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>The single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 529+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; guides framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- BOTTOM / DIR-088 LOCK -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved.
+      </div>
+      <div class="dir-lock" title="Content Integrity Lock — This content is protected under Federation Directive DIR-088 and must not be removed or altered without authorization.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     VANILLA JS — SPEECH SYNTHESIS AUDIO GUIDE
+     Automatic Screen Reader — window.speechSynthesis
+     No external dependencies. Pure browser API.
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── State ── */
+  var synth = window.speechSynthesis;
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  /* ── DOM refs ── */
+  var btnPlay     = document.getElementById('btnPlay');
+  var btnPause    = document.getElementById('btnPause');
+  var btnStop     = document.getElementById('btnStop');
+  var statusEl    = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks    = document.querySelectorAll('.toc-list a[data-section]');
+
+  /* ── Collect all section text ── */
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll('.article-p, .callout p, .pull-quote, .check-list li, .trait-list li, .step-card .step-desc, .step-card .step-title, td');
+      var textParts = [];
+      if (heading) textParts.push(heading.textContent.trim());
+      textNodes.forEach(function(node) {
+        var t = node.textContent.trim();
+        if (t.length > 12) textParts.push(t);
+      });
+      sections.push({
+        el: el,
+        idx: idx,
+        title: heading ? heading.textContent.trim() : ('Section ' + (idx + 1)),
+        text: textParts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  /* ── Status ── */
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  /* ── Progress bar ── */
+  function updateProgress() {
+    if (totalSections === 0) return;
+    var pct = (currentSectionIdx / totalSections) * 100;
+    if (progressBar) {
+      progressBar.style.width = pct + '%';
+      progressBar.parentElement.setAttribute('aria-valuenow', Math.round(pct));
+    }
+  }
+
+  /* ── Highlight active section & TOC ── */
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  /* ── Read one section ── */
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate  = 0.92;
+    currentUtterance.pitch = 1.0;
+    currentUtterance.volume = 1.0;
+
+    /* Pick best available English voice */
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) readSection(idx + 1);
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error — ' + e.error + '. Try Chrome or Edge if this persists.');
+      }
+    };
+
+    synth.speak(currentUtterance);
+  }
+
+  /* ── Finished ── */
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused  = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+        s.classList.remove('reading-active');
+      });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2500);
+    btnPlay.disabled = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  }
+
+  /* ── PUBLIC: Play ── */
+  window.audioPlay = function() {
+    if (!synth) { setStatus('Speech synthesis not available in this browser.'); return; }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled  = true;
+      btnPause.disabled = false;
+      btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE';
+      return;
+    }
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying = true;
+    isPaused  = false;
+    currentSectionIdx = 0;
+
+    btnPlay.disabled  = true;
+    btnPause.disabled = false;
+    btnStop.disabled  = false;
+    btnPlay.classList.remove('primary');
+
+    setStatus('Starting audio guide...');
+    setTimeout(function() { readSection(0); }, 250);
+  };
+
+  /* ── PUBLIC: Pause ── */
+  window.audioPause = function() {
+    if (!synth || !isPlaying) return;
+    if (!isPaused) {
+      synth.pause();
+      isPaused = true;
+      setStatus('Paused — press Play to resume');
+      btnPlay.disabled  = false;
+      btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> RESUME';
+      btnPlay.classList.add('primary');
+      btnPause.disabled = true;
+    }
+  };
+
+  /* ── PUBLIC: Stop ── */
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false;
+    isPaused  = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart from beginning');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  };
+
+  /* ── Nav hamburger ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  /* ── Pre-load voices on page load ── */
+  if (synth && synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = function() { synth.getVoices(); };
+  }
+
+})();
+</script>
+
+<!-- Content Integrity Lock — DIR-088 — Do Not Remove -->
+<!-- Federation Directive 088: This content is authored by Roger Keyserling and published under the NextXus 2226 Standard. Unauthorized modification, reproduction, or removal of this notice is prohibited. ATOM // EVA // NextXus Federation. -->
+
+</body>
+</html>

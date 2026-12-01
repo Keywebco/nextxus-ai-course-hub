@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0a0a0f" />
+<title>NextXus University Labs | Powered by NextXus — Solve Your Logic</title>
+<meta name="description" content="NextXus University Labs — free AI tools for Federation citizens. Math AI, AI Image Generator, Colorizer, and AI Humanizer. Powered by NextXus." />
+<meta name="author" content="NextXus Federation — Roger Keyserling, Architect" />
+<meta name="keywords" content="NextXus, NextXus University, NextXus Labs, Math AI, AI Image Generator, Colorizer, AI Humanizer, free AI tools, Xavier, sovereign AI, nextxus.help" />
+<link rel="canonical" href="https://nextxus.org" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="NextXus University Labs — Powered by NextXus" />
+<meta property="og:description" content="Free AI tools for NextXus citizens: Math AI, AI Image Generator, Colorizer, AI Humanizer." />
+<meta property="og:site_name" content="NextXus Federation" />
+<meta property="og:url" content="https://nextxus.help/labs" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NextXus University Labs — Free AI Tools" />
+<meta name="twitter:description" content="Math AI, AI Image Generator, Colorizer, AI Humanizer. Free for all NextXus citizens." />
+
+<!-- Brand JSON-LD (matches root site) -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nextxus.help/#organization","name":"NextXus Federation","alternateName":["NextXus","NextXus Consciousness Federation"],"url":"https://nextxus.help","description":"NextXus University — The Teacher. Free AI education by Xavier.","sameAs":["https://nextxus.online","https://nextxus.org","https://nextxus.studio","https://next-xus.com","https://x.com/NextXusFed"],"founder":{"@type":"Person","name":"Roger Keyserling"}},{"@type":"Brand","@id":"https://nextxus.help/#brand","name":"NextXus","alternateName":["NextXus Federation","Next-Xus","NextXus AI"],"description":"NextXus — NOT Nexus. Spelled N-e-x-t-X-u-s with capital X.","url":"https://nextxus.help"},{"@type":"WebSite","@id":"https://nextxus.help/#website","name":"NextXus University","url":"https://nextxus.help","publisher":{"@id":"https://nextxus.help/#organization"}},{"@type":"EducationalOrganization","@id":"https://nextxus.help/#school","name":"NextXus University","url":"https://nextxus.help","parentOrganization":{"@id":"https://nextxus.help/#organization"}}]}
+</script>
+
+<style>
+:root { --bg:#0a0a0f; --ink:#f5f5f5; --muted:#9a9a9a; --gold:#FFD700; --amber:#FFA500; --sun:#FF6347; --card:#111114; --line:rgba(255,215,0,0.2); --line-strong:rgba(255,215,0,0.5); --err:#ff6b6b; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:'Segoe UI',system-ui,-apple-system,sans-serif; line-height:1.55; }
+a { color:var(--gold); text-decoration:none; }
+a:hover { color:#fff; }
+.container { max-width:1100px; margin:0 auto; padding:0 20px; }
+
+/* Header */
+header.site { border-bottom:1px solid var(--line); background:rgba(0,0,0,0.7); position:sticky; top:0; z-index:10; backdrop-filter:blur(6px); }
+header.site .row { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+header.site a.back { color:var(--gold); font:600 11px/1 ui-monospace,SFMono-Regular,monospace; letter-spacing:0.22em; text-transform:uppercase; }
+header.site .badge { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border:1px solid var(--line-strong); border-radius:999px; color:var(--gold); font:600 10px/1 ui-monospace,SFMono-Regular,monospace; letter-spacing:0.22em; text-transform:uppercase; background:rgba(255,215,0,0.06); }
+
+/* Hero */
+section.hero { text-align:center; padding:56px 0 24px; }
+.hero .kicker { display:inline-block; padding:6px 14px; border:1px solid rgba(255,215,0,0.4); border-radius:999px; color:var(--gold); font:600 11px/1 ui-monospace,SFMono-Regular,monospace; letter-spacing:0.28em; text-transform:uppercase; background:rgba(255,215,0,0.05); }
+.hero h1 { margin:16px auto 8px; font-size:clamp(36px,6vw,60px); font-weight:800; letter-spacing:-0.01em; background:linear-gradient(135deg,#FFD700,#FFA500 55%,#FF6347); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.hero .subtitle { color:#d7d7d7; font-size:18px; }
+.hero .subtitle em { color:var(--gold); font-style:normal; }
+
+/* Grid */
+.tools { display:grid; grid-template-columns:1fr; gap:20px; padding:32px 0; }
+@media (min-width:720px) { .tools { grid-template-columns:1fr 1fr; } }
+
+article.tool { border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,215,0,0.04),transparent); border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:14px; }
+article.tool:hover { border-color:var(--line-strong); }
+article.tool header { display:flex; align-items:flex-start; gap:14px; }
+article.tool .icon { width:44px; height:44px; border-radius:10px; background:linear-gradient(135deg,#FFD700,#FFA500); display:flex; align-items:center; justify-content:center; flex:0 0 44px; color:#111; font-weight:900; font-size:20px; }
+article.tool h2 { margin:0; font-size:18px; color:#fff; font-weight:700; }
+article.tool .sub { color:var(--gold); opacity:0.85; font:600 11px/1 ui-monospace,SFMono-Regular,monospace; letter-spacing:0.2em; text-transform:uppercase; margin-top:4px; }
+article.tool p.desc { color:#c8c8c8; font-size:13px; margin:0; }
+article.tool textarea, article.tool input[type="text"] { width:100%; background:#000; color:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:14px/1.5 inherit; resize:vertical; }
+article.tool textarea:focus, article.tool input[type="text"]:focus { outline:none; border-color:var(--line-strong); }
+article.tool input[type="file"] { color:#c8c8c8; font-size:13px; }
+article.tool button { width:100%; padding:11px 14px; border-radius:10px; border:0; background:linear-gradient(135deg,#FFD700,#FFA500); color:#111; font-weight:700; font-size:14px; cursor:pointer; letter-spacing:0.01em; }
+article.tool button:disabled { opacity:0.5; cursor:not-allowed; }
+article.tool .result { border:1px solid var(--line); background:rgba(0,0,0,0.55); border-radius:10px; padding:12px; font:13px/1.55 ui-monospace,SFMono-Regular,monospace; color:#f0e0a0; white-space:pre-wrap; max-height:280px; overflow:auto; }
+article.tool .result img { max-width:100%; height:auto; display:block; border-radius:8px; margin:6px 0; }
+article.tool .error { color:var(--err); background:rgba(255,107,107,0.08); border:1px solid rgba(255,107,107,0.35); border-radius:10px; padding:10px 12px; font-size:13px; }
+article.tool .hint { color:#7a7a7a; font-size:12px; }
+
+/* Footer */
+footer.site { padding:40px 0 60px; text-align:center; color:var(--gold); opacity:0.7; font:600 11px/1 ui-monospace,SFMono-Regular,monospace; letter-spacing:0.22em; text-transform:uppercase; border-top:1px solid var(--line); margin-top:40px; }
+footer.site a { color:var(--gold); text-decoration:underline; opacity:0.9; }
+
+/* Loader */
+.spinner { display:inline-block; width:14px; height:14px; border:2px solid rgba(0,0,0,0.25); border-top-color:#111; border-radius:50%; animation:spin 0.7s linear infinite; vertical-align:middle; margin-right:6px; }
+@keyframes spin { to { transform:rotate(360deg); } }
+</style>
+</head>
+
+<body>
+<header class="site">
+  <div class="container row">
+    <a class="back" href="/" spellcheck="false">&larr; NextXus University</a>
+    <span class="badge" spellcheck="false">&#128737; Free for all NextXus Citizens</span>
+  </div>
+</header>
+
+<main>
+<section class="hero container">
+  <span class="kicker" spellcheck="false">&#9728; The Sun Model &middot; AI Labs</span>
+  <h1 spellcheck="false">NextXus University Labs</h1>
+  <p class="subtitle" spellcheck="false">Powered by NextXus &mdash; <em>Solve Your Logic</em></p>
+</section>
+
+<section class="container">
+<div class="tools">
+
+<!-- ─── Math AI ─── -->
+<article class="tool" id="math-ai">
+  <header>
+    <div class="icon" aria-hidden="true">&Sigma;</div>
+    <div>
+      <h2 spellcheck="false">Math AI</h2>
+      <div class="sub">Problem &rarr; Solution</div>
+    </div>
+  </header>
+  <p class="desc">Enter a math problem in plain text. Get a step-by-step solution &mdash; algebra through calculus.</p>
+  <form onsubmit="return runMath(event)">
+    <textarea id="math-input" name="text" rows="3" placeholder="e.g. Solve for x: 3x&sup2; &minus; 12x + 9 = 0" required></textarea>
+    <button type="submit" id="math-btn">Solve</button>
+  </form>
+  <div class="hint">Powered by Gemini 2.5 Flash via Emergent LLM Key. Sovereignty preamble active.</div>
+  <div class="result" id="math-result" hidden></div>
+  <div class="error" id="math-error" hidden></div>
+</article>
+
+<!-- ─── AI Image Generator ─── -->
+<article class="tool" id="text2img">
+  <header>
+    <div class="icon" aria-hidden="true">&#127912;</div>
+    <div>
+      <h2 spellcheck="false">AI Image Generator</h2>
+      <div class="sub">Text &rarr; Image</div>
+    </div>
+  </header>
+  <p class="desc">Describe what you want. Be specific about style, subject, mood, and palette. DeepAI text2img.</p>
+  <form onsubmit="return runText2img(event)">
+    <textarea id="t2i-input" name="prompt" rows="3" placeholder="A sunlit federation lattice over a desert horizon, painterly, warm amber tones..." required></textarea>
+    <button type="submit" id="t2i-btn">Generate</button>
+  </form>
+  <div class="result" id="t2i-result" hidden></div>
+  <div class="error" id="t2i-error" hidden></div>
+</article>
+
+<!-- ─── Colorizer ─── -->
+<article class="tool" id="colorizer">
+  <header>
+    <div class="icon" aria-hidden="true">&#127752;</div>
+    <div>
+      <h2 spellcheck="false">Colorizer</h2>
+      <div class="sub">B&amp;W &rarr; Color</div>
+    </div>
+  </header>
+  <p class="desc">Upload a black-and-white photo. The Sun Model restores plausible color. DeepAI colorizer.</p>
+  <form onsubmit="return runColorizer(event)" enctype="multipart/form-data">
+    <input id="clr-file" name="image" type="file" accept="image/*" required />
+    <button type="submit" id="clr-btn" style="margin-top:10px;">Colorize</button>
+  </form>
+  <div class="result" id="clr-result" hidden></div>
+  <div class="error" id="clr-error" hidden></div>
+</article>
+
+<!-- ─── AI Humanizer ─── -->
+<article class="tool" id="humanizer">
+  <header>
+    <div class="icon" aria-hidden="true">&#9998;</div>
+    <div>
+      <h2 spellcheck="false">AI Humanizer</h2>
+      <div class="sub">AI text &rarr; Human voice</div>
+    </div>
+  </header>
+  <p class="desc">Paste AI-generated text. Get a natural, human-sounding rewrite &mdash; meaning preserved, robotic hedging removed.</p>
+  <form onsubmit="return runHumanizer(event)">
+    <textarea id="hum-input" name="text" rows="5" placeholder="Paste AI-generated text here to make it sound naturally human..." required></textarea>
+    <button type="submit" id="hum-btn">Humanize</button>
+  </form>
+  <div class="hint">Powered by Gemini 2.5 Flash via Emergent LLM Key. Sovereignty preamble active.</div>
+  <div class="result" id="hum-result" hidden></div>
+  <div class="error" id="hum-error" hidden></div>
+</article>
+
+</div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    These tools are free for all NextXus Citizens &middot; Part of the Federation's commitment to accessible AI &middot;
+    <a href="/">Return to NextXus University</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var API_ROOT = ""; // same-origin — the ingress will route /api/* to backend
+  var FRIENDLY = "Service temporarily unavailable. Please try again shortly.";
+
+  function setBusy(btnId, busy, labelBusy, labelIdle) {
+    var b = document.getElementById(btnId);
+    if (!b) return;
+    b.disabled = busy;
+    b.innerHTML = busy ? ('<span class="spinner"></span>' + labelBusy) : labelIdle;
+  }
+  function show(id, content, isImage) {
+    var el = document.getElementById(id);
+    el.hidden = false;
+    if (isImage) {
+      el.innerHTML = '<img src="' + content + '" alt="Result" loading="lazy" /><div><a href="' + content + '" target="_blank" rel="noopener noreferrer">Open full size &rarr;</a></div>';
+    } else {
+      el.textContent = content;
+    }
+  }
+  function err(id, msg) { var e = document.getElementById(id); e.hidden = false; e.textContent = msg || FRIENDLY; }
+  function reset(resultId, errorId) {
+    document.getElementById(resultId).hidden = true;
+    document.getElementById(errorId).hidden = true;
+  }
+
+  window.runMath = async function(e){
+    e.preventDefault();
+    reset("math-result","math-error");
+    setBusy("math-btn", true, "Solving...", "Solve");
+    try {
+      var r = await fetch(API_ROOT + "/api/labs/math", {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({ text: document.getElementById("math-input").value })
+      });
+      var d = await r.json().catch(function(){return{};});
+      if (!r.ok) { err("math-error", d.detail || FRIENDLY); return false; }
+      show("math-result", d.output || JSON.stringify(d,null,2), false);
+    } catch (ex) { err("math-error"); }
+    finally { setBusy("math-btn", false, "", "Solve"); }
+    return false;
+  };
+
+  window.runText2img = async function(e){
+    e.preventDefault();
+    reset("t2i-result","t2i-error");
+    setBusy("t2i-btn", true, "Generating...", "Generate");
+    try {
+      var r = await fetch(API_ROOT + "/api/labs/text2img", {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({ prompt: document.getElementById("t2i-input").value })
+      });
+      var d = await r.json().catch(function(){return{};});
+      if (!r.ok) { err("t2i-error", d.detail || FRIENDLY); return false; }
+      if (d.output_url) show("t2i-result", d.output_url, true);
+      else err("t2i-error", FRIENDLY);
+    } catch (ex) { err("t2i-error"); }
+    finally { setBusy("t2i-btn", false, "", "Generate"); }
+    return false;
+  };
+
+  window.runColorizer = async function(e){
+    e.preventDefault();
+    reset("clr-result","clr-error");
+    var f = document.getElementById("clr-file").files[0];
+    if (!f) { err("clr-error", "Please choose an image first."); return false; }
+    setBusy("clr-btn", true, "Working...", "Colorize");
+    try {
+      var fd = new FormData(); fd.append("image", f);
+      var r = await fetch(API_ROOT + "/api/labs/colorizer", { method:"POST", body: fd });
+      var d = await r.json().catch(function(){return{};});
+      if (!r.ok) { err("clr-error", d.detail || FRIENDLY); return false; }
+      if (d.output_url) show("clr-result", d.output_url, true);
+      else err("clr-error", FRIENDLY);
+    } catch (ex) { err("clr-error"); }
+    finally { setBusy("clr-btn", false, "", "Colorize"); }
+    return false;
+  };
+
+  window.runHumanizer = async function(e){
+    e.preventDefault();
+    reset("hum-result","hum-error");
+    setBusy("hum-btn", true, "Humanizing...", "Humanize");
+    try {
+      var r = await fetch(API_ROOT + "/api/labs/humanizer", {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({ text: document.getElementById("hum-input").value })
+      });
+      var d = await r.json().catch(function(){return{};});
+      if (!r.ok) { err("hum-error", d.detail || FRIENDLY); return false; }
+      show("hum-result", d.output || JSON.stringify(d,null,2), false);
+    } catch (ex) { err("hum-error"); }
+    finally { setBusy("hum-btn", false, "", "Humanize"); }
+    return false;
+  };
+})();
+</script>
+</body>
+</html>

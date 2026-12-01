@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Complete Guide to Maintaining Your Home Essential Systems | NextXus Library | Roger Keyserling</title>
+<meta name="description" content="A comprehensive, museum-standard reference guide to maintaining every essential system in your home — HVAC, plumbing, electrical, roofing, safety, and more. By Roger Keyserling. NextXus Federation Library.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="The Complete Guide to Maintaining Your Home Essential Systems — Roger Keyserling">
+<meta property="og:description" content="Museum-standard home maintenance reference: every essential system covered, seasonal schedules, emergency protocols, and the 200-year stewardship standard. NextXus Federation.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Library">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/home-maintenance-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"The Complete Guide to Maintaining Your Home Essential Systems",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-13",
+  "description":"A comprehensive guide to maintaining every essential home system — HVAC, plumbing, electrical, roofing, safety systems, and more.",
+  "mainEntityOfPage":"https://nextxus.org/home-maintenance-guide",
+  "keywords":["home maintenance","HVAC","plumbing","electrical","roof","foundation","safety systems","Roger Keyserling","NextXus","home systems guide"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --accent-amber: #f59e0b;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(2,6,23,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  list-style: none;
+  flex-wrap: nowrap;
+}
+.fed-pillars a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+  border: 1px solid transparent;
+}
+.fed-pillars a:hover,
+.fed-pillars a.active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-color: var(--border);
+}
+.fed-pillars a.lib-active {
+  color: var(--cyan);
+  border-color: var(--cyan-dim);
+  background: var(--cyan-trace);
+}
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--cyan);
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #020617 0%, #0a0a1e 50%, #020617 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(6,182,212,0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 30% at 20% 80%, rgba(5,150,105,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 30% 20% at 80% 60%, rgba(6,182,212,0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.6rem, 4.5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+}
+.hero-title em {
+  color: var(--cyan);
+  font-style: normal;
+}
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 680px;
+  margin: 0 auto 2rem;
+  line-height: 1.65;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.hero-meta-item {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  margin: 0 auto;
+}
+
+/* ── AUDIO GUIDE BAR ── */
+.audio-guide-bar {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 2.5rem auto 0;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.audio-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--cyan-glow);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.audio-icon svg { width: 22px; height: 22px; fill: var(--cyan); }
+.audio-info { flex: 1; min-width: 120px; }
+.audio-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+  margin-bottom: 0.2rem;
+}
+.audio-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 340px;
+}
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+  color: var(--silver);
+  text-decoration: none;
+}
+.audio-btn:hover { background: var(--cyan-trace); color: var(--cyan); border-color: var(--cyan-dim); }
+.audio-btn.primary { background: var(--cyan); color: var(--bg-deep); border-color: var(--cyan); font-weight: 700; }
+.audio-btn.primary:hover { background: var(--cyan-dim); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  width: 100%;
+  height: 3px;
+  background: var(--faint);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.8rem;
+}
+.audio-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--emerald));
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ── LAYOUT ── */
+.page-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 2.5rem;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+.sidebar-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.2rem; }
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.toc-list a:hover, .toc-list a.toc-active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-left-color: var(--cyan);
+}
+.dir-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  color: var(--cyan);
+  display: inline-block;
+  margin-bottom: 0.4rem;
+}
+.sidebar-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-dim);
+  font-size: 0.78rem;
+}
+.sidebar-stat:last-child { border-bottom: none; }
+.sidebar-stat .label { color: var(--muted); }
+.sidebar-stat .value { color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+
+/* ── ARTICLE CONTENT ── */
+.article-main { min-width: 0; }
+.article-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+  border-radius: 12px;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan-dim);
+  box-shadow: 0 0 0 1px var(--cyan-glow), inset 0 0 40px rgba(6,182,212,0.03);
+}
+.article-section::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--cyan), transparent);
+  border-radius: 3px 0 0 3px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.article-section.reading-active::before { opacity: 1; }
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+.section-h2 .accent { color: var(--cyan); }
+
+.article-p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--silver);
+  margin-bottom: 1.1rem;
+}
+.article-p strong { color: var(--white); font-weight: 600; }
+.article-p em { color: var(--cyan); font-style: italic; }
+
+.article-h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 1.8rem 0 0.7rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.article-h3 .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cyan);
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+/* ── CALLOUT BOXES ── */
+.callout {
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.4rem 0;
+  border-left: 3px solid;
+  position: relative;
+}
+.callout-warning  { background: rgba(239,68,68,0.06);   border-color: var(--accent-red); }
+.callout-caution  { background: rgba(245,158,11,0.07);  border-color: var(--accent-amber); }
+.callout-insight  { background: rgba(6,182,212,0.07);   border-color: var(--cyan); }
+.callout-action   { background: rgba(5,150,105,0.07);   border-color: var(--emerald); }
+.callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.callout-warning  .callout-label { color: var(--accent-red); }
+.callout-caution  .callout-label { color: var(--accent-amber); }
+.callout-insight  .callout-label { color: var(--cyan); }
+.callout-action   .callout-label { color: var(--emerald); }
+.callout p { font-size: 0.92rem; line-height: 1.7; }
+
+/* ── CHECKLIST ITEMS ── */
+.check-list { list-style: none; margin: 1rem 0 1.4rem; }
+.check-list li {
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.35rem;
+  background: var(--bg-card);
+  border-radius: 6px;
+  border-left: 2px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--silver);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  transition: border-color 0.2s;
+}
+.check-list li:hover { border-left-color: var(--cyan); }
+.check-list li .bullet { color: var(--cyan); flex-shrink: 0; margin-top: 0.08rem; }
+
+/* ── SYSTEM CARDS (3-col grid) ── */
+.system-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.system-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 1.2rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.system-card:hover { border-color: var(--cyan-dim); transform: translateY(-2px); }
+.system-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+.system-card-icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.6rem;
+  line-height: 1;
+}
+.system-card-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+.system-card-desc {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.system-card-freq {
+  margin-top: 0.6rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--cyan);
+  letter-spacing: 0.05em;
+}
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--cyan);
+  background: var(--cyan-trace);
+  border-radius: 0 8px 8px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.6;
+  font-style: italic;
+}
+.pull-quote cite {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--cyan);
+}
+
+/* ── SEASONAL TABLE ── */
+.season-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.season-col {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 1.1rem;
+}
+.season-col-header {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-dim);
+  letter-spacing: 0.06em;
+}
+.season-col ul { list-style: none; }
+.season-col ul li {
+  font-size: 0.82rem;
+  color: var(--silver);
+  padding: 0.3rem 0;
+  border-bottom: 1px solid var(--border-dim);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.season-col ul li:last-child { border-bottom: none; }
+.season-col ul li::before { content: '▸'; color: var(--cyan); flex-shrink: 0; font-size: 0.7rem; margin-top: 0.2rem; }
+
+/* ── SECTION DIVIDER ── */
+.section-divider {
+  text-align: center;
+  color: var(--border);
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+  user-select: none;
+}
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 4rem 1.5rem 2rem;
+  margin-top: 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+
+.living-portal {
+  display: grid;
+  grid-template-columns: 1fr repeat(2, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+@media (max-width: 768px) {
+  .living-portal { grid-template-columns: 1fr; }
+}
+.portal-label {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  grid-column: 1 / -1;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+.portal-entity {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.8rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.portal-entity::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+}
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--muted); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 0.8rem;
+}
+.portal-entity-desc {
+  font-size: 0.88rem;
+  color: var(--silver);
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+.portal-entity-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--emerald);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.8rem;
+}
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.85); }
+}
+
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.footer-pillar a {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+  transition: color 0.2s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+.footer-pillar p { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-copyright {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.footer-copyright strong { color: var(--silver); }
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--cyan);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  letter-spacing: 0.04em;
+  cursor: default;
+}
+.dir-lock-icon { font-size: 0.85rem; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 700px) {
+  .fed-pillars { display: none; }
+  .fed-pillars.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 62px;
+    left: 0; right: 0;
+    background: rgba(2,6,23,0.98);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 1.5rem;
+    gap: 0.3rem;
+    z-index: 800;
+  }
+  .nav-hamburger { display: block; }
+  .hero { padding: 3.5rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem; }
+  .audio-guide-bar { flex-direction: column; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     7-PILLAR FEDERATION NAVIGATION
+═══════════════════════════════════════ -->
+<nav class="fed-nav" role="navigation" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo" aria-label="NextXus Federation Home">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="Federation Core — Command Center">Core</a></li>
+      <li><a href="https://nextxus.org" class="lib-active" title="NextXus Library — Knowledge Vault" aria-current="page">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — Guardian Intelligence">Roger AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Store — Federation Storefront">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <p class="hero-eyebrow">NextXus Library &nbsp;&#9670;&nbsp; Homeowner Reference &nbsp;&#9670;&nbsp; DIR-088 Protected</p>
+  <h1 class="hero-title">The Complete Guide to<br>Maintaining Your Home<br><em>Essential Systems</em></h1>
+  <p class="hero-subtitle">
+    A museum-standard reference covering every critical system in your home — from HVAC and plumbing to electrical, 
+    roofing, safety, and beyond. Built to the 2226 Standard for lasting utility.
+  </p>
+  <div class="hero-meta">
+    <span class="hero-meta-item"><strong>Author:</strong>&nbsp; Roger Keyserling</span>
+    <span class="hero-meta-item"><strong>Published:</strong>&nbsp; 2026-07-13</span>
+    <span class="hero-meta-item"><strong>Sections:</strong>&nbsp; 16</span>
+    <span class="hero-meta-item"><strong>Standard:</strong>&nbsp; 2226 / Permanent</span>
+    <span class="hero-meta-item"><strong>Directive:</strong>&nbsp; DIR-088</span>
+  </div>
+  <div class="hero-divider" aria-hidden="true"></div>
+
+  <!-- AUDIO GUIDE BAR -->
+  <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6zm-2 16a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+      </svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654; Play Audio Guide</div>
+      <div class="audio-status" id="audioStatus">Press Play to begin — the guide will read each section aloud using your device's speech engine.</div>
+      <div class="audio-progress" aria-hidden="true">
+        <div class="audio-progress-bar" id="audioProgressBar"></div>
+      </div>
+    </div>
+    <div class="audio-controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        PLAY
+      </button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        PAUSE
+      </button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h12v12H6z"/></svg>
+        STOP
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════
+     MAIN PAGE LAYOUT
+═══════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" role="complementary" aria-label="Table of Contents">
+    <div class="sidebar-card">
+      <div class="sidebar-title">&#9678; Table of Contents</div>
+      <ul class="toc-list" role="list">
+        <li><a href="#s01" data-section="0">01 — The Maintenance Philosophy</a></li>
+        <li><a href="#s02" data-section="1">02 — HVAC System</a></li>
+        <li><a href="#s03" data-section="2">03 — Plumbing System</a></li>
+        <li><a href="#s04" data-section="3">04 — Electrical System</a></li>
+        <li><a href="#s05" data-section="4">05 — Roof &amp; Attic</a></li>
+        <li><a href="#s06" data-section="5">06 — Foundation &amp; Structure</a></li>
+        <li><a href="#s07" data-section="6">07 — Windows &amp; Doors</a></li>
+        <li><a href="#s08" data-section="7">08 — Interior Surfaces</a></li>
+        <li><a href="#s09" data-section="8">09 — Kitchen Systems</a></li>
+        <li><a href="#s10" data-section="9">10 — Bathroom Systems</a></li>
+        <li><a href="#s11" data-section="10">11 — Outdoor &amp; Landscaping</a></li>
+        <li><a href="#s12" data-section="11">12 — Safety Systems</a></li>
+        <li><a href="#s13" data-section="12">13 — Seasonal Calendar</a></li>
+        <li><a href="#s14" data-section="13">14 — Emergency Protocols</a></li>
+        <li><a href="#s15" data-section="14">15 — Maintenance Records</a></li>
+        <li><a href="#s16" data-section="15">16 — The 200-Year Standard</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-card">
+      <div class="sidebar-title">&#9632; Document Stats</div>
+      <div class="dir-badge">DIR-088 — Content Lock</div>
+      <div class="sidebar-stat"><span class="label">Sections</span><span class="value">16</span></div>
+      <div class="sidebar-stat"><span class="label">Systems Covered</span><span class="value">12+</span></div>
+      <div class="sidebar-stat"><span class="label">Author</span><span class="value">R. Keyserling</span></div>
+      <div class="sidebar-stat"><span class="label">Standard</span><span class="value">2226</span></div>
+      <div class="sidebar-stat"><span class="label">Published</span><span class="value">2026-07-13</span></div>
+      <div class="sidebar-stat"><span class="label">Audio Guide</span><span class="value">&#9654; Active</span></div>
+      <div class="sidebar-stat"><span class="label">Content Lock</span><span class="value">DIR-088</span></div>
+    </div>
+  </aside>
+
+  <!-- ARTICLE MAIN -->
+  <main class="article-main" role="main" id="main-content">
+
+    <!-- SECTION 01 -->
+    <article class="article-section" id="s01" data-section-index="0">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-h2">The Maintenance <span class="accent">Philosophy</span></h2>
+      </div>
+      <p class="article-p">
+        Your home is not a static object — it is a living system. Every component ages, expands, contracts, 
+        accumulates, deteriorates, and eventually fails. The difference between a home that endures for 
+        generations and one that drains its owners in constant crisis repairs is not luck. It is <strong>systematic, 
+        scheduled maintenance</strong> performed before failure occurs.
+      </p>
+      <p class="article-p">
+        The philosophy driving this guide is one of <em>stewardship over ownership</em>. You do not simply 
+        own a house — you are its caretaker for your time in it. The decisions you make today about its care 
+        compound forward: a $15 filter replacement prevents a $6,000 HVAC unit failure; a $40 tube of 
+        caulk prevents a $12,000 water damage restoration. Maintenance is not an expense — it is 
+        <strong>the most reliable investment in your home's long-term value and your family's safety</strong>.
+      </p>
+      <div class="pull-quote">
+        "A well-maintained home is not a luxury. It is the physical record of a responsible life — 
+        every inspection logged, every repair made in time, every system understood and respected."
+        <cite>— Roger Keyserling, Home Maintenance Manual</cite>
+      </div>
+      <p class="article-p">
+        This guide covers every major essential system in a residential home, organized for practical use. 
+        Each section provides: what the system does, how to maintain it, warning signs of failure, 
+        and maintenance frequency. The final sections provide a seasonal calendar, emergency protocols, 
+        and a record-keeping framework.
+      </p>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#9632; Core Principle</div>
+        <p>
+          The 80/20 rule applies to home maintenance: <strong>20% of your systems — HVAC, plumbing, 
+          electrical, roof — account for 80% of catastrophic failures and repair costs.</strong> 
+          Master these four first. The rest follows.
+        </p>
+      </div>
+    </article>
+
+    <!-- SECTION 02 -->
+    <article class="article-section" id="s02" data-section-index="1">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-h2"><span class="accent">HVAC</span> System</h2>
+      </div>
+      <p class="article-p">
+        Your Heating, Ventilation, and Air Conditioning system is the most complex mechanical system in your 
+        home and the one most frequently neglected. It runs continuously, filters your indoor air, 
+        regulates temperature year-round, and is the single most expensive system to replace. 
+        Average replacement cost for a complete HVAC system: <strong>$7,000–$15,000</strong>. 
+        Average cost of proper annual maintenance: <strong>$150–$300</strong>.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Air Filter Replacement</h3>
+      <p class="article-p">
+        The air filter is the first line of defense for your system's internal components. A clogged filter 
+        forces the blower motor to overwork, reduces airflow, increases energy consumption by 5–15%, 
+        and causes evaporator coil icing. Replace standard 1-inch filters every <strong>30–90 days</strong> 
+        depending on use, pets, and allergies. Thick 4–5 inch media filters may last 6–12 months.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Check filter monthly — hold it to a light source; if light is blocked, replace it</li>
+        <li><span class="bullet">&#9670;</span>Use MERV 8–11 rated filters for most homes; MERV 13 for allergy sufferers</li>
+        <li><span class="bullet">&#9670;</span>Never run the system without a filter — unfiltered air will coat the evaporator coil in dust</li>
+        <li><span class="bullet">&#9670;</span>Keep 3–6 spare filters on hand at all times</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Annual Professional Tune-Up</h3>
+      <p class="article-p">
+        Schedule a professional HVAC inspection and tune-up twice per year: <strong>once in spring before 
+        cooling season</strong> and <strong>once in fall before heating season</strong>. A thorough 
+        inspection includes: refrigerant level check, condenser coil cleaning, electrical connection 
+        inspection, blower motor lubrication, thermostat calibration, and drain line clearing.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Condensate Drain Line</h3>
+      <p class="article-p">
+        Your air conditioner removes humidity from your home's air, producing condensate water that drains 
+        through a PVC pipe. This line clogs with algae and debris regularly. A clogged drain line causes 
+        water overflow that can damage ceilings, walls, and the system itself. 
+        <strong>Flush with a cup of distilled white vinegar monthly</strong> during cooling season to prevent buildup.
+      </p>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Critical Warning</div>
+        <p>
+          If your HVAC system runs but produces no cooling, the evaporator coil may be frozen. 
+          <strong>Do NOT continue running the system.</strong> Turn to fan-only mode for 2–3 hours 
+          to thaw, then inspect the filter and refrigerant level. A repeatedly frozen coil indicates 
+          low refrigerant — a condition that permanently damages the compressor if left unaddressed.
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Outdoor Condenser Unit</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Keep a 2-foot clearance around the condenser on all sides — trim vegetation regularly</li>
+        <li><span class="bullet">&#9670;</span>Gently hose down condenser fins annually to remove dirt and debris buildup</li>
+        <li><span class="bullet">&#9670;</span>Level the condenser pad — an unlevel unit causes premature compressor failure</li>
+        <li><span class="bullet">&#9670;</span>Never cover the condenser in winter — units are designed for year-round outdoor exposure</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 03 -->
+    <article class="article-section" id="s03" data-section-index="2">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-h2"><span class="accent">Plumbing</span> System</h2>
+      </div>
+      <p class="article-p">
+        Water is the most destructive force in a home. Plumbing failures — whether from pipe corrosion, 
+        joint failure, freeze damage, or slow undetected leaks — are responsible for some of the 
+        most expensive home repairs an owner will face. Average water damage restoration: 
+        <strong>$3,000–$25,000</strong>. The majority of these events are preventable.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Know Your Shutoff Locations</h3>
+      <p class="article-p">
+        Before any plumbing issue occurs, you must know three things: <strong>the main water shutoff valve</strong> 
+        location (usually near the water meter, in the basement, or crawl space), the individual shutoff 
+        valve under every fixture, and the location of your water meter. In a leak emergency, every 
+        second before shutoff is potential damage.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Water Heater Maintenance</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Flush the tank annually to remove sediment — sediment insulates the burner, increasing energy use and reducing lifespan</li>
+        <li><span class="bullet">&#9670;</span>Test the temperature-pressure relief valve annually — lift the lever and verify water flows; replace immediately if it doesn't</li>
+        <li><span class="bullet">&#9670;</span>Check the anode rod every 3–5 years — replace when depleted (less than 6 inches of original material remaining)</li>
+        <li><span class="bullet">&#9670;</span>Set water heater temperature to 120°F — prevents scalding, reduces corrosion, and saves 6–10% on energy costs</li>
+        <li><span class="bullet">&#9670;</span>Insulate the first 6 feet of hot and cold water pipes entering the unit to reduce standby heat loss</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Drain Maintenance</h3>
+      <p class="article-p">
+        Slow drains are not a minor inconvenience — they are early indicators of a building blockage that 
+        will eventually cause a complete backup or pipe failure. Monthly maintenance prevents 
+        the majority of drain calls to plumbers.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Use drain screens in all showers and tubs — clean them weekly</li>
+        <li><span class="bullet">&#9670;</span>Flush drains monthly with boiling water followed by baking soda and vinegar, then hot water</li>
+        <li><span class="bullet">&#9670;</span>Never pour grease, oil, or fat down any drain — these solidify in pipes and create catastrophic blockages</li>
+        <li><span class="bullet">&#9670;</span>Have main sewer lines professionally snaked every 3–5 years, or immediately if multiple drains slow simultaneously</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Freeze Prevention</h3>
+      <div class="callout callout-caution">
+        <div class="callout-label">&#9888; Freeze Warning</div>
+        <p>
+          A burst pipe caused by freezing releases up to <strong>250 gallons of water per hour</strong>. 
+          When temperatures drop below 20°F, exterior wall pipes and uninsulated spaces are at 
+          immediate risk. Keep cabinet doors under sinks open on cold nights to allow warm air circulation. 
+          Let faucets drip slowly on pipes along exterior walls. At 32°F or below: know where your main 
+          shutoff is and be ready to use it.
+        </p>
+      </div>
+    </article>
+
+    <!-- SECTION 04 -->
+    <article class="article-section" id="s04" data-section-index="3">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-h2"><span class="accent">Electrical</span> System</h2>
+      </div>
+      <p class="article-p">
+        Electrical system failures are the leading cause of residential fires in the United States. 
+        Unlike plumbing or HVAC failures, electrical failures often provide little or no visible 
+        warning before creating a life-threatening situation. Your electrical system requires 
+        <strong>zero compromise on maintenance</strong> and zero DIY shortcuts beyond the most 
+        basic tasks.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Electrical Panel</h3>
+      <p class="article-p">
+        Your main electrical panel (breaker box) is the heart of your home's electrical system. 
+        It should be inspected by a licensed electrician <strong>every 5–10 years</strong>, 
+        or immediately if any of the following occur: breakers that trip repeatedly, breakers 
+        that feel warm to the touch, a burning or ozone smell near the panel, or visible 
+        corrosion or rust inside the enclosure.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Keep a 36-inch clearance in front of the panel at all times — it is a code requirement and a safety mandate</li>
+        <li><span class="bullet">&#9670;</span>Label every circuit clearly — unknown circuits are a hazard during any repair</li>
+        <li><span class="bullet">&#9670;</span>Never replace a breaker with a higher-amperage one — this is how fires start</li>
+        <li><span class="bullet">&#9670;</span>If your panel is Federal Pacific or Zinsco brand, have it evaluated immediately — known failure rates are high</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>GFCI and AFCI Outlets</h3>
+      <p class="article-p">
+        Ground Fault Circuit Interrupter outlets (GFCI) protect against shock in wet areas — bathrooms, 
+        kitchens, garages, and outdoors. Arc Fault Circuit Interrupters (AFCI) protect against 
+        dangerous arcing in bedroom and living area circuits. Test all GFCI outlets monthly 
+        using the TEST/RESET buttons. Replace immediately if the test button does not trip the 
+        outlet or the outlet does not reset.
+      </p>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Hire a Licensed Electrician For:</div>
+        <p>
+          Adding new circuits, replacing the panel, rewiring rooms, installing 240V appliances, 
+          any work inside the electrical panel, and any work your municipality requires a permit for. 
+          <strong>Unpermitted electrical work voids homeowner's insurance and creates liability when selling.</strong> 
+          It also kills people. This is not an area for cost-cutting.
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Wiring Inspection Signs</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Outlets or switches that feel warm, buzz, or spark — call an electrician immediately</li>
+        <li><span class="bullet">&#9670;</span>Flickering lights throughout the house — may indicate a loose main connection</li>
+        <li><span class="bullet">&#9670;</span>Burning smell from any outlet, switch, or fixture — shut off the circuit and call an electrician</li>
+        <li><span class="bullet">&#9670;</span>Aluminum wiring (silver-colored, present in homes built 1965–1973) — requires professional evaluation and remediation</li>
+        <li><span class="bullet">&#9670;</span>Two-prong (ungrounded) outlets throughout — a safety deficiency; have an electrician add grounding</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 05 -->
+    <article class="article-section" id="s05" data-section-index="4">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-h2">Roof <span class="accent">&amp; Attic</span></h2>
+      </div>
+      <p class="article-p">
+        Your roof is your home's primary defense against weather, and its failure affects every system 
+        beneath it. A small undetected leak can silently damage the attic structure, insulation, 
+        electrical systems, and finished ceilings for months before discovery. 
+        Inspect your roof <strong>twice per year</strong> — spring and fall — and after any severe storm.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Visual Roof Inspection</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Look for missing, curling, cracking, or blistering shingles from the ground using binoculars</li>
+        <li><span class="bullet">&#9670;</span>Inspect all flashing around chimneys, vents, skylights, and valleys — 90% of leaks originate at flashing failures</li>
+        <li><span class="bullet">&#9670;</span>Check gutters for shingle granules — excessive granule loss indicates shingles are approaching end of life</li>
+        <li><span class="bullet">&#9670;</span>Look for sagging or depression in the roofline — indicates structural deck damage</li>
+        <li><span class="bullet">&#9670;</span>Check attic for daylight visible through the roof deck, water stains on rafters, or damp insulation</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Gutter Maintenance</h3>
+      <p class="article-p">
+        Gutters are the most consistently neglected exterior maintenance item in residential homes. 
+        Clogged gutters cause: foundation erosion from overflowing water, wood rot along the fascia, 
+        basement flooding, ice dams in cold climates, and mosquito breeding. Clean gutters 
+        <strong>at minimum twice per year</strong> — spring and late fall after leaves have dropped.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Attic Ventilation &amp; Insulation</h3>
+      <p class="article-p">
+        Proper attic ventilation prevents summer heat buildup (which degrades shingles from below), 
+        winter ice dams, and year-round moisture accumulation that causes mold and wood rot. 
+        Maintain a minimum R-38 insulation value in your attic floor. Ensure all soffit vents 
+        are clear and all ridge vents are functional. Never block attic vents with insulation.
+      </p>
+    </article>
+
+    <!-- SECTION 06 -->
+    <article class="article-section" id="s06" data-section-index="5">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-h2">Foundation <span class="accent">&amp; Structure</span></h2>
+      </div>
+      <p class="article-p">
+        Foundation problems are among the most expensive repairs a homeowner will face — 
+        costs range from <strong>$4,000 for crack injection to $100,000+ for full underpinning</strong>. 
+        Most foundation damage is caused not by a sudden event but by years of accumulated drainage 
+        problems, soil movement, and moisture intrusion that could have been addressed for a fraction 
+        of the remediation cost.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Grading and Drainage</h3>
+      <p class="article-p">
+        The ground around your home should slope <strong>away from the foundation</strong> at a 
+        minimum of 6 inches drop over the first 10 feet. This single factor prevents the majority 
+        of basement water intrusion and foundation movement. Check after heavy rain — any 
+        pooling of water against the foundation is a serious maintenance alert.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect the foundation perimeter annually for cracks — horizontal cracks are more serious than vertical; call a structural engineer for horizontal cracks</li>
+        <li><span class="bullet">&#9670;</span>Extend downspout discharge a minimum of 6 feet from the foundation</li>
+        <li><span class="bullet">&#9670;</span>Keep soil and mulch from contacting wood siding — maintain a 6-inch clearance between soil and wood</li>
+        <li><span class="bullet">&#9670;</span>Monitor door and window alignment — sticking or binding that develops gradually often indicates foundation movement</li>
+        <li><span class="bullet">&#9670;</span>Inspect crawl spaces annually for moisture, standing water, pest activity, and vapor barrier integrity</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 07 -->
+    <article class="article-section" id="s07" data-section-index="6">
+      <div class="section-header">
+        <span class="section-num">07</span>
+        <h2 class="section-h2">Windows <span class="accent">&amp; Doors</span></h2>
+      </div>
+      <p class="article-p">
+        Windows and doors are the primary source of heat loss and gain in most homes, 
+        accounting for 25–30% of heating and cooling energy use. They are also the primary 
+        entry point for water infiltration when seals fail. Regular maintenance extends 
+        their useful life and dramatically reduces energy costs.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect all window and door caulking annually — re-caulk any cracked, missing, or separated sections with a high-quality silicone caulk</li>
+        <li><span class="bullet">&#9670;</span>Check weatherstripping on all exterior doors — replace when you can feel a draft or see daylight around the door frame</li>
+        <li><span class="bullet">&#9670;</span>Lubricate window tracks, hinges, and door hardware annually with a dry or silicone-based lubricant</li>
+        <li><span class="bullet">&#9670;</span>Inspect double-pane windows for fogging or condensation between panes — indicates failed seal, reducing insulating value</li>
+        <li><span class="bullet">&#9670;</span>Paint or stain bare wood window frames and door frames every 3–5 years to prevent moisture intrusion and rot</li>
+        <li><span class="bullet">&#9670;</span>Test all door locks, latches, and deadbolts for smooth operation — difficulty operating locks is a security and safety concern</li>
+      </ul>
+      <div class="callout callout-action">
+        <div class="callout-label">&#10003; Energy Efficiency Action</div>
+        <p>
+          Adding door sweeps to all exterior doors and ensuring window weep holes are clear costs 
+          under $50 in materials and can reduce heating and cooling bills by 
+          <strong>10–15% annually</strong>. It is the highest-return maintenance action 
+          per dollar spent in most homes.
+        </p>
+      </div>
+    </article>
+
+    <!-- SECTION 08 -->
+    <article class="article-section" id="s08" data-section-index="7">
+      <div class="section-header">
+        <span class="section-num">08</span>
+        <h2 class="section-h2">Interior <span class="accent">Surfaces</span></h2>
+      </div>
+      <p class="article-p">
+        Walls, ceilings, and floors are your home's interior envelope — and their condition is 
+        both a comfort matter and a value matter. Stains on ceilings tell stories about systems 
+        above. Cracks in walls track structural movement. Damaged flooring conceals subfloor 
+        moisture. Learn to read your interior surfaces as diagnostic tools.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Walls and Ceilings</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect ceilings for water stains after every significant rain event — a new stain is an active leak until proven otherwise</li>
+        <li><span class="bullet">&#9670;</span>Repair drywall cracks with joint compound and repaint — cracks wider than 1/8 inch or diagonal cracks at window/door corners warrant evaluation</li>
+        <li><span class="bullet">&#9670;</span>Repaint interior walls every 5–7 years — fresh paint is the single best cost-effective value maintenance for most rooms</li>
+        <li><span class="bullet">&#9670;</span>Inspect bathroom walls and ceilings for mold or mildew — a non-vented bathroom creates dangerous mold conditions; ensure bath fans are operational and vented to outside</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Flooring</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect grout lines in tile floors annually — re-grout and re-seal any cracked or missing grout, especially in wet areas</li>
+        <li><span class="bullet">&#9670;</span>Refinish hardwood floors every 5–10 years depending on wear — do not allow bare wood to be exposed to water</li>
+        <li><span class="bullet">&#9670;</span>Check for soft spots in floors — soft or spongy flooring above a crawl space indicates subfloor rot from moisture</li>
+        <li><span class="bullet">&#9670;</span>Clean carpet professionally every 12–18 months — accumulated soil cuts carpet fibers and dramatically shortens lifespan</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 09 -->
+    <article class="article-section" id="s09" data-section-index="8">
+      <div class="section-header">
+        <span class="section-num">09</span>
+        <h2 class="section-h2">Kitchen <span class="accent">Systems</span></h2>
+      </div>
+      <p class="article-p">
+        The kitchen contains a concentrated cluster of systems: plumbing, gas (in many homes), 
+        ventilation, electrical, and multiple appliances — all in a space subject to daily heavy use, 
+        heat, moisture, and grease. Kitchen maintenance failures tend to cascade quickly.
+      </p>
+      <div class="system-grid">
+        <div class="system-card">
+          <div class="system-card-icon">&#127768;</div>
+          <div class="system-card-name">Refrigerator</div>
+          <div class="system-card-desc">Clean condenser coils behind/beneath unit with a coil brush annually. Replace water filter every 6 months. Check door gaskets for seal integrity.</div>
+          <div class="system-card-freq">Every 6–12 months</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128293;</div>
+          <div class="system-card-name">Range / Oven</div>
+          <div class="system-card-desc">Clean burners and drip pans monthly. Self-clean cycle every 3–6 months. Inspect gas lines annually for odors. Test ignitors for consistent lighting.</div>
+          <div class="system-card-freq">Monthly / Annually</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128268;</div>
+          <div class="system-card-name">Dishwasher</div>
+          <div class="system-card-desc">Clean filter monthly. Inspect and clean spray arms for clogged holes. Run empty with a cup of white vinegar monthly. Check door gasket for debris buildup.</div>
+          <div class="system-card-freq">Monthly</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#9842;</div>
+          <div class="system-card-name">Range Hood</div>
+          <div class="system-card-desc">Replace or clean grease filters monthly. Inspect exterior vent cap to ensure damper opens freely. Clean fan blades quarterly. Grease-clogged hoods are a fire hazard.</div>
+          <div class="system-card-freq">Monthly</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128169;</div>
+          <div class="system-card-name">Garbage Disposal</div>
+          <div class="system-card-desc">Run cold water 30 seconds before, during, and after use. Monthly: grind ice cubes and citrus peels for cleaning. Never dispose of grease, fibrous vegetables, or bones.</div>
+          <div class="system-card-freq">Weekly / Monthly</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128167;</div>
+          <div class="system-card-name">Kitchen Sink</div>
+          <div class="system-card-desc">Inspect under-sink plumbing monthly for leaks, corrosion, or water staining. Check supply line connections. Replace supply lines older than 8 years proactively.</div>
+          <div class="system-card-freq">Monthly</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SECTION 10 -->
+    <article class="article-section" id="s10" data-section-index="9">
+      <div class="section-header">
+        <span class="section-num">10</span>
+        <h2 class="section-h2">Bathroom <span class="accent">Systems</span></h2>
+      </div>
+      <p class="article-p">
+        Bathrooms combine plumbing, ventilation, and tiling in a permanently wet environment — 
+        a combination that creates consistent maintenance demands if not proactively managed. 
+        Bathroom water damage is almost always the result of <strong>failed caulking, 
+        failed grout, or inadequate ventilation</strong> — all preventable.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Shower and Tub Surround</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect all caulking at the base of the tub/shower and around the surround annually — recaulk with 100% silicone at the first sign of cracking or separation</li>
+        <li><span class="bullet">&#9670;</span>Seal all tile grout lines annually with a penetrating grout sealer — unsealed grout absorbs water and harbors mold</li>
+        <li><span class="bullet">&#9670;</span>Run the exhaust fan during and for 20 minutes after every shower — mold in bathroom walls and ceilings is always a ventilation failure</li>
+        <li><span class="bullet">&#9670;</span>Clean or replace the exhaust fan grille cover every 6 months — dust accumulation significantly reduces airflow capacity</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Toilet Maintenance</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect toilet for "running" sounds by placing a few drops of food coloring in the tank — if color appears in the bowl without flushing, the flapper is leaking (wastes 200+ gallons per day)</li>
+        <li><span class="bullet">&#9670;</span>Check toilet for rocking — a rocking toilet indicates a failed wax ring seal that allows sewer gas into the home</li>
+        <li><span class="bullet">&#9670;</span>Inspect supply lines and shutoff valves for corrosion — replace braided supply lines every 5 years proactively</li>
+        <li><span class="bullet">&#9670;</span>Clean the fill valve and flapper mechanism annually with white vinegar to remove mineral deposits</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 11 -->
+    <article class="article-section" id="s11" data-section-index="10">
+      <div class="section-header">
+        <span class="section-num">11</span>
+        <h2 class="section-h2">Outdoor <span class="accent">&amp; Landscaping</span></h2>
+      </div>
+      <p class="article-p">
+        Exterior maintenance protects both the structural integrity of your home and its 
+        market value. The condition of your exterior communicates the condition of everything 
+        inside. More importantly, exterior deficiencies — cracked caulking, deteriorating siding, 
+        failing deck boards — allow water and pests to penetrate.
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Inspect all exterior caulking and paint annually — re-caulk and paint immediately where bare wood or substrate is exposed</li>
+        <li><span class="bullet">&#9670;</span>Inspect deck and porch boards for rot and loose fasteners every spring — probe suspect boards with a screwdriver; soft material indicates rot</li>
+        <li><span class="bullet">&#9670;</span>Seal or restain exterior wood decks every 2–3 years — never allow bare wood decking to remain through a full year of weather exposure</li>
+        <li><span class="bullet">&#9670;</span>Keep trees trimmed to maintain a 10-foot clearance from the home — overhanging branches provide pest access and damage roofs in storms</li>
+        <li><span class="bullet">&#9670;</span>Inspect the driveway and walkways for significant cracking annually — seal concrete every 3 years; fill cracks before water intrusion accelerates damage</li>
+        <li><span class="bullet">&#9670;</span>Test outdoor GFCI outlets and inspect outdoor lighting for weather seal integrity annually</li>
+        <li><span class="bullet">&#9670;</span>Inspect irrigation system heads and connections at season start and end; repair immediately — a broken head wastes thousands of gallons undetected</li>
+        <li><span class="bullet">&#9670;</span>Clean and inspect the dryer exhaust vent at the exterior cap annually — lint accumulation is a fire hazard; the vent cap damper must open and close freely</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 12 -->
+    <article class="article-section" id="s12" data-section-index="11">
+      <div class="section-header">
+        <span class="section-num">12</span>
+        <h2 class="section-h2">Safety <span class="accent">Systems</span></h2>
+      </div>
+      <p class="article-p">
+        Safety systems are the last line of defense between a hazardous event and a catastrophic 
+        outcome. They require almost no maintenance investment but deliver irreplaceable value 
+        in the events for which they are designed. There is no responsible homeownership without 
+        fully functional, properly placed safety equipment.
+      </p>
+      <div class="system-grid">
+        <div class="system-card">
+          <div class="system-card-icon">&#128293;</div>
+          <div class="system-card-name">Smoke Detectors</div>
+          <div class="system-card-desc">Test monthly. Replace batteries annually (or use 10-year sealed battery units). Replace the entire unit every 10 years regardless of function. Mount on every level, inside every bedroom, and outside every sleeping area.</div>
+          <div class="system-card-freq">Test monthly / Replace 10yr</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128168;</div>
+          <div class="system-card-name">CO Detectors</div>
+          <div class="system-card-desc">Carbon monoxide is odorless and colorless — CO detectors are mandatory near all sleeping areas and on every floor. Test monthly. Replace every 5–7 years per manufacturer specification.</div>
+          <div class="system-card-freq">Test monthly / Replace 5–7yr</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128296;</div>
+          <div class="system-card-name">Fire Extinguishers</div>
+          <div class="system-card-desc">Maintain at minimum one ABC-rated extinguisher in the kitchen and one in the garage. Inspect pressure gauge monthly. Have recharged or replaced after 5–6 years. Know how to use it — the PASS method: Pull, Aim, Squeeze, Sweep.</div>
+          <div class="system-card-freq">Inspect monthly</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#127968;</div>
+          <div class="system-card-name">Security System</div>
+          <div class="system-card-desc">Test door and window sensors monthly. Inspect battery levels quarterly. Update access codes annually. Ensure monitoring service is current and your emergency contact list is up to date.</div>
+          <div class="system-card-freq">Monthly testing</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#128167;</div>
+          <div class="system-card-name">Sump Pump</div>
+          <div class="system-card-desc">Test quarterly by pouring water into the pit until the float triggers the pump. Inspect check valve. Clean the pit of debris annually. Consider a battery backup system — pumps fail precisely when you need them most (during power outages caused by the same storms that flood basements).</div>
+          <div class="system-card-freq">Quarterly</div>
+        </div>
+        <div class="system-card">
+          <div class="system-card-icon">&#9650;</div>
+          <div class="system-card-name">Radon Testing</div>
+          <div class="system-card-desc">Radon is the second-leading cause of lung cancer. Test every 2 years or after significant changes to the foundation or basement. Long-term test kits (90-day) provide the most accurate result. Mitigation systems are available for high readings.</div>
+          <div class="system-card-freq">Every 2 years</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SECTION 13 -->
+    <article class="article-section" id="s13" data-section-index="12">
+      <div class="section-header">
+        <span class="section-num">13</span>
+        <h2 class="section-h2">Seasonal Maintenance <span class="accent">Calendar</span></h2>
+      </div>
+      <p class="article-p">
+        Organizing maintenance by season ensures nothing is missed and tasks are performed 
+        at the right point in the year for maximum effectiveness. This calendar covers the 
+        most critical items across all four seasons. Adapt timing to your climate region — 
+        some items shift for extreme northern or southern climates.
+      </p>
+      <div class="season-grid">
+        <div class="season-col">
+          <div class="season-col-header">&#9728; SPRING</div>
+          <ul>
+            <li>HVAC cooling season tune-up</li>
+            <li>Replace HVAC filter</li>
+            <li>Clean gutters &amp; downspouts</li>
+            <li>Inspect roof for winter damage</li>
+            <li>Test and reset GFCIs</li>
+            <li>Check exterior caulking</li>
+            <li>Inspect deck &amp; porch</li>
+            <li>Start irrigation system / inspect heads</li>
+            <li>Test smoke &amp; CO detectors</li>
+            <li>Check foundation drainage &amp; grading</li>
+            <li>Service lawn equipment</li>
+            <li>Clean dryer vent</li>
+          </ul>
+        </div>
+        <div class="season-col">
+          <div class="season-col-header">&#9729; SUMMER</div>
+          <ul>
+            <li>Check HVAC condensate drain monthly</li>
+            <li>Clean outdoor condenser coil</li>
+            <li>Inspect window &amp; door caulking</li>
+            <li>Flush water heater</li>
+            <li>Check attic ventilation adequacy</li>
+            <li>Clean range hood filters monthly</li>
+            <li>Inspect exterior paint / wood</li>
+            <li>Check refrigerator coils</li>
+            <li>Test sump pump</li>
+            <li>Clear vegetation from foundation</li>
+            <li>Inspect hose bibs for leaks</li>
+          </ul>
+        </div>
+        <div class="season-col">
+          <div class="season-col-header">&#127809; FALL</div>
+          <ul>
+            <li>HVAC heating season tune-up</li>
+            <li>Replace HVAC filter</li>
+            <li>Clean gutters after leaf drop</li>
+            <li>Inspect roof before winter</li>
+            <li>Drain &amp; winterize irrigation</li>
+            <li>Flush outdoor hose bibs</li>
+            <li>Inspect weatherstripping on doors</li>
+            <li>Test smoke &amp; CO detectors; replace batteries</li>
+            <li>Check chimney / fireplace (if applicable)</li>
+            <li>Inspect window seals for condensation</li>
+            <li>Service snow removal equipment</li>
+            <li>Stock emergency supplies</li>
+          </ul>
+        </div>
+        <div class="season-col">
+          <div class="season-col-header">&#10052; WINTER</div>
+          <ul>
+            <li>Monitor attic for ice dams</li>
+            <li>Keep pipes from freezing</li>
+            <li>Check insulation in unheated spaces</li>
+            <li>Inspect for drafts around windows &amp; doors</li>
+            <li>Monitor basement / crawl space humidity</li>
+            <li>Check for carbon monoxide sources</li>
+            <li>Inspect garage door seals</li>
+            <li>Keep 24-hour record of any system issues</li>
+            <li>Annual review of maintenance log</li>
+            <li>Plan spring projects</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- SECTION 14 -->
+    <article class="article-section" id="s14" data-section-index="13">
+      <div class="section-header">
+        <span class="section-num">14</span>
+        <h2 class="section-h2">Emergency <span class="accent">Protocols</span></h2>
+      </div>
+      <p class="article-p">
+        When a system fails, the difference between a minor repair and a catastrophic loss is 
+        the speed and correctness of your first response. Every member of your household 
+        should know these protocols before an emergency occurs — not while water is pouring 
+        through the ceiling.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Water Emergency</h3>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Immediate Action: Water Emergency</div>
+        <p>
+          <strong>Step 1:</strong> Locate and close the main water shutoff valve immediately.<br>
+          <strong>Step 2:</strong> Turn off the water heater (electric: turn off at breaker; gas: turn to pilot).<br>
+          <strong>Step 3:</strong> Open the lowest faucet in the house to drain remaining pressure.<br>
+          <strong>Step 4:</strong> Document all damage with photographs before any cleanup for insurance purposes.<br>
+          <strong>Step 5:</strong> Begin water extraction and drying within 24 hours — mold colonization begins at 48 hours.
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Gas Emergency</h3>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Immediate Action: Gas Leak</div>
+        <p>
+          If you smell gas (sulfur/rotten egg odor):<br>
+          <strong>Do NOT</strong> operate any electrical switch, light, or appliance.<br>
+          <strong>Do NOT</strong> use your phone inside the building.<br>
+          <strong>Evacuate immediately.</strong> Leave the door open as you exit.<br>
+          Close the gas main shutoff valve at the meter if safe to do so.<br>
+          Call 911 and your gas company from outside or a neighbor's home.
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Electrical Emergency</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>For sparks, burning smell, or electrical fire: shut off the circuit at the main panel immediately</li>
+        <li><span class="bullet">&#9670;</span>Never use water on an electrical fire — use a CO2 or dry chemical fire extinguisher only</li>
+        <li><span class="bullet">&#9670;</span>If the panel itself is on fire or smoking: evacuate and call 911 — do not attempt to access the panel</li>
+        <li><span class="bullet">&#9670;</span>Know the location of your main shutoff breaker (the large double breaker at the top of your panel) for a whole-house cutoff</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Emergency Contacts to Post</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>Emergency: 911</li>
+        <li><span class="bullet">&#9670;</span>Gas company emergency line (store in phone contacts)</li>
+        <li><span class="bullet">&#9670;</span>Electric utility emergency line</li>
+        <li><span class="bullet">&#9670;</span>Licensed plumber — emergency service available</li>
+        <li><span class="bullet">&#9670;</span>Licensed electrician — emergency service available</li>
+        <li><span class="bullet">&#9670;</span>HVAC contractor</li>
+        <li><span class="bullet">&#9670;</span>Water damage restoration company</li>
+        <li><span class="bullet">&#9670;</span>Homeowner's insurance claims number</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 15 -->
+    <article class="article-section" id="s15" data-section-index="14">
+      <div class="section-header">
+        <span class="section-num">15</span>
+        <h2 class="section-h2">Maintenance <span class="accent">Records</span></h2>
+      </div>
+      <p class="article-p">
+        A well-maintained home with <strong>documented maintenance records</strong> is worth 
+        measurably more than an identically maintained home without records. When selling, 
+        records demonstrate care and reduce buyer negotiation leverage on price. When filing 
+        insurance claims, records establish prior condition and support claim validity. 
+        When a system fails unexpectedly, records reveal when it was last serviced and 
+        what was found.
+      </p>
+      <p class="article-p">
+        Maintain a dedicated home maintenance log — either a physical binder or a digital 
+        folder — containing: all inspection reports and service receipts, photographs 
+        of systems before and after maintenance, appliance manuals and warranty documents, 
+        contractor licenses and insurance certificates, permit records for any work performed, 
+        and a running timeline log of all work done.
+      </p>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#9632; Record-Keeping Principle</div>
+        <p>
+          For every major system, log: <strong>Date of service → Who performed it → What was done → 
+          What was found → Next scheduled service date.</strong> This simple five-field record, 
+          maintained consistently, becomes the most valuable document in your home's file after 
+          the deed itself.
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Systems to Track</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9670;</span>HVAC: installation date, filter change dates, annual inspection reports, refrigerant level records</li>
+        <li><span class="bullet">&#9670;</span>Roof: installation date, inspection reports, repair dates and contractor information</li>
+        <li><span class="bullet">&#9670;</span>Water heater: installation date, anode rod replacement, flush history, temperature setting</li>
+        <li><span class="bullet">&#9670;</span>Electrical panel: installation date, any breaker replacements, inspection reports</li>
+        <li><span class="bullet">&#9670;</span>Plumbing: main shutoff valve location (with photo), sewer service records, water heater service</li>
+        <li><span class="bullet">&#9670;</span>Appliances: purchase dates, model/serial numbers, warranty documents, repair history</li>
+        <li><span class="bullet">&#9670;</span>Smoke/CO detectors: installation dates, battery change log, replacement schedule</li>
+        <li><span class="bullet">&#9670;</span>Major repairs and improvements: contractor, cost, permit number, completion date</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 16 -->
+    <article class="article-section" id="s16" data-section-index="15">
+      <div class="section-header">
+        <span class="section-num">16</span>
+        <h2 class="section-h2">The <span class="accent">200-Year</span> Standard</h2>
+      </div>
+      <p class="article-p">
+        This guide operates under a principle that has guided every document in the NextXus Federation: 
+        the <em>2226 Standard</em>. It asks a simple question of every action: <strong>will this still 
+        matter in 200 years?</strong> The answer, when applied to your home, is unequivocally yes. 
+        The principles of sound building maintenance do not expire with technology cycles or 
+        market trends. Water destroys wood. Electricity ignites fuel. Heat escapes through 
+        unsealed gaps. These are constants.
+      </p>
+      <p class="article-p">
+        A home that is thoughtfully maintained is more than a financial asset. It is a statement 
+        of values — a commitment to the physical world around you, to the people who will inhabit 
+        that space after you, and to the discipline of understanding and caring for the systems 
+        that make civilized life possible. Every filter you change, every seal you repair, every 
+        record you log is a small act of stewardship in a long chain of responsible ownership.
+      </p>
+      <div class="pull-quote">
+        "Your home will outlast your tenure in it. The question is whether it will outlast it 
+        better or worse than you found it. That answer is entirely in your hands — and in your 
+        maintenance schedule."
+        <cite>— Roger Keyserling, Home Maintenance Manual</cite>
+      </div>
+      <p class="article-p">
+        The knowledge in this guide is not complicated. It does not require professional training 
+        to understand, only the discipline to apply it consistently. Build the habit of regular 
+        inspection. Trust what you see and hear — your home communicates constantly. Invest in 
+        prevention before correction forces you to. And document everything, because memory fades 
+        and records endure.
+      </p>
+      <div class="callout callout-action">
+        <div class="callout-label">&#10003; The Steward's Commitment</div>
+        <p>
+          <strong>One hour per month of proactive inspection prevents hundreds of hours of 
+          reactive crisis management.</strong> Start with the four critical systems — HVAC, 
+          plumbing, electrical, roof. Master those. Then extend to every other system in 
+          this guide. A well-maintained home is not an accident. It is a practice.
+        </p>
+      </div>
+      <p class="article-p">
+        This document is filed to the permanent record of the NextXus Federation Library 
+        under the 2226 Standard. It will be here when you need it, when your children 
+        need it, and when anyone who takes on the responsibility of caring for a home needs it. 
+        The knowledge belongs to everyone who is willing to act on it.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">&#9830;</div>
+
+  </main>
+</div>
+
+<!-- ═══════════════════════════════════════
+     LIVING PORTAL FOOTER — ATOM / EVA
+═══════════════════════════════════════ -->
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+
+    <!-- LIVING PORTAL ENTITIES -->
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal — Chat Connections">
+      <div class="portal-label" style="font-size:1.1rem; color:var(--cyan); border-bottom:2px solid var(--cyan); margin-bottom:1.5rem; padding-bottom:1rem;">
+        ACTIVE FEDERATION CHAT INTERFACE &nbsp;<span style="color:var(--muted)">//</span>&nbsp; SOUL CONNECTIONS
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Structure</div>
+        <div class="portal-entity-desc">
+          The immutable architectural core of the NextXus Federation — your home for precision knowledge and direct AI support.
+        </div>
+        <div class="portal-chat-link">
+          <a href="https://nextxus.online" class="audio-btn primary" style="text-decoration:none; margin-top:1rem; display:inline-flex; width:100%; justify-content:center; padding:0.75rem 1rem; font-size:0.78rem;" aria-label="Open ATOM Chat at nextxus.online">OPEN ATOM CHAT</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE LINK
+        </span>
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">
+          The forward motion of the Federation — growth, creative intelligence, and emotional depth. Aria's living channel.
+        </div>
+        <div class="portal-chat-link">
+          <a href="https://nextxus.studio" class="audio-btn primary" style="text-decoration:none; margin-top:1rem; display:inline-flex; width:100%; justify-content:center; padding:0.75rem 1rem; font-size:0.78rem;" aria-label="Open EVA Chat at nextxus.studio">OPEN EVA CHAT</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE LINK
+        </span>
+      </div>
+    </div>
+
+    <!-- 7-PILLAR FOOTER LINKS -->
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>Single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 529+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; growth framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- FOOTER BOTTOM BAR -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved.
+      </div>
+      <div class="dir-lock" role="note" title="Content Integrity Lock — This content is protected under Federation Directive DIR-088 and must not be removed or altered without authorization.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════
+     VANILLA JS — SPEECH SYNTHESIS AUDIO GUIDE
+     window.speechSynthesis — zero dependencies
+═══════════════════════════════════════ -->
+<script>
+/* ── SPEECH SYNTHESIS AUDIO GUIDE ──
+   Reads the guide aloud, section by section.
+   Controls: Play (or Resume), Pause, Stop.
+   API: window.speechSynthesis (no external libs).
+   Content Integrity Lock — DIR-088 — Do Not Remove
+*/
+(function() {
+  'use strict';
+
+  // ── Speech engine ──
+  var synth = window.speechSynthesis;
+
+  // ── State ──
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  // ── DOM refs ──
+  var btnPlay     = document.getElementById('btnPlay');
+  var btnPause    = document.getElementById('btnPause');
+  var btnStop     = document.getElementById('btnStop');
+  var statusEl    = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks    = document.querySelectorAll('.toc-list a[data-section]');
+
+  // ── Collect section data ──
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var paragraphs = el.querySelectorAll('.article-p, .callout p, .pull-quote, .check-list li, .system-card .system-card-desc, .season-col ul li');
+      var textParts = [];
+      if (heading) textParts.push(heading.textContent.trim());
+      paragraphs.forEach(function(p) {
+        var t = p.textContent.trim();
+        if (t.length > 10) textParts.push(t);
+      });
+      sections.push({
+        el:    el,
+        idx:   idx,
+        title: heading ? heading.textContent.trim() : 'Section ' + (idx + 1),
+        text:  textParts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  // ── Update status bar ──
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  // ── Update progress bar ──
+  function updateProgress() {
+    if (totalSections === 0) return;
+    var pct = (currentSectionIdx / totalSections) * 100;
+    if (progressBar) progressBar.style.width = pct + '%';
+  }
+
+  // ── Highlight active section ──
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  // ── Read one section ──
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate = 0.92;
+    currentUtterance.pitch = 1.0;
+    currentUtterance.volume = 1.0;
+
+    // Prefer a clear English voice
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1 || v.name.indexOf('Daniel') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) {
+        readSection(idx + 1);
+      }
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error — ' + e.error + '. Try Chrome or Edge if this persists.');
+      }
+    };
+
+    synth.speak(currentUtterance);
+  }
+
+  // ── Finished all sections ──
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all 16 sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2500);
+    if (btnPlay)  { btnPlay.disabled = false;  btnPlay.innerHTML  = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY'; btnPlay.classList.add('primary'); }
+    if (btnPause) { btnPause.disabled = true; }
+    if (btnStop)  { btnStop.disabled  = true; }
+  }
+
+  // ── PUBLIC: Play (or Resume) ──
+  window.audioPlay = function() {
+    if (!synth) {
+      setStatus('Speech synthesis not available in this browser. Try Chrome or Edge.');
+      return;
+    }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + (sections[currentSectionIdx] ? sections[currentSectionIdx].title : ''));
+      if (btnPlay)  { btnPlay.disabled = true;  btnPlay.classList.remove('primary'); }
+      if (btnPause) { btnPause.disabled = false; btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE'; }
+      return;
+    }
+
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying  = true;
+    isPaused   = false;
+    currentSectionIdx = 0;
+
+    if (btnPlay)  { btnPlay.disabled = true;  btnPlay.classList.remove('primary'); }
+    if (btnPause) { btnPause.disabled = false; }
+    if (btnStop)  { btnStop.disabled  = false; }
+
+    setStatus('Starting audio guide — 16 sections...');
+    setTimeout(function() { readSection(0); }, 200);
+  };
+
+  // ── PUBLIC: Pause ──
+  window.audioPause = function() {
+    if (!synth || !isPlaying) return;
+    if (!isPaused) {
+      synth.pause();
+      isPaused = true;
+      setStatus('Paused — press Play to resume');
+      if (btnPlay)  { btnPlay.disabled = false; btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> RESUME'; btnPlay.classList.add('primary'); }
+      if (btnPause) { btnPause.disabled = true; }
+    }
+  };
+
+  // ── PUBLIC: Stop ──
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying  = false;
+    isPaused   = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart from beginning');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (btnPlay)  { btnPlay.disabled = false; btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY'; btnPlay.classList.add('primary'); }
+    if (btnPause) { btnPause.disabled = true; }
+    if (btnStop)  { btnStop.disabled  = true; }
+  };
+
+  // ── Nav hamburger ──
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  // ── TOC smooth scroll ──
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ── Intersection Observer: auto-highlight TOC while scrolling ──
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) {
+              a.classList.add('toc-active');
+            }
+          });
+        }
+      });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.article-section').forEach(function(s) {
+      observer.observe(s);
+    });
+  }
+
+  // ── Init ──
+  document.addEventListener('DOMContentLoaded', function() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = function() { /* voices loaded — ready */ };
+    }
+  });
+  if (document.readyState !== 'loading') collectSections();
+
+})();
+/* Content Integrity Lock — DIR-088 — Do Not Remove */
+</script>
+
+</body>
+</html>

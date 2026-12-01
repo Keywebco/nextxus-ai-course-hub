@@ -1,0 +1,56 @@
+{
+  "summary": "Full Cathedral Edition v1.1 validation. Backend: 21/21 pytest cases pass — all 73 directives endpoints, charter, federation nodes (7), 10 rules, directives.yaml (with X-Source-Node, X-Charter-Edition, ETag headers + side-effect mirror logging), Federation Mirror Status flow (oracle via X-Federation-Node header, axiom via Referer host detection), Stripe consultation checkout/status/stats (invalid session now returns 404, fixed from iter2), KEYS blogger probe, podcast-distribution JSONDecodeError fix, chat citation discipline (refuses to fabricate + cites [DIR-###]), course tutor charter injection, and email service disabled-by-flag path. Frontend: all required home/header/footer testids present (9/9), 45 course cards with course-card-{id}+view-course-{id} testids, Universal Tour auto-appears+restart works, $3 consultation button redirects to checkout.stripe.com (US$3.00 sandbox), /consultation/cancel + /consultation/success both render. TWO frontend bugs found: (1) CRITICAL — /charter page crashes with 'ReferenceError: mirroredCount is not defined' (entire page blank, all charter testids unreachable). (2) free-only-filter shows 0 courses instead of 16 (backend filter bug — passes subject=FREE to API which returns empty).",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {
+        "component": "CharterPage.jsx",
+        "issue": "Page completely crashes at runtime — 'ReferenceError: mirroredCount is not defined' at CharterPage (bundle.js:54592:25). The JSX references `mirroredCount` and `mirrorNodes` (lines 81 and 90) but neither variable is declared anywhere in the component — the useEffect at lines 13-25 fetches /api/scholar/charter, /directives, /federation/nodes, /rules but NEVER calls /api/scholar/mirror-status, and the destructuring on line 46 never derives `mirrorNodes` or `mirroredCount`. As a result ALL of charter-truth-gate, charter-anchors, charter-nodes, charter-rules, charter-mirror-status, mirror-count-badge, mirror-node-*, and the 73 charter-directive-DIR-* testids never render — only the Emergent runtime-error overlay is visible at /charter.",
+        "selector": "[data-testid='charter-mirror-status']",
+        "priority": "CRITICAL"
+      },
+      {
+        "component": "CourseCatalog.jsx (fetchCourses)",
+        "issue": "free-only-filter is broken — filters to 0 cards instead of the expected 16 FREE courses. Root cause: clicking the filter sets selectedSubject='FREE', the useEffect calls fetchCourses('FREE'), which builds URL `/api/courses/?subject=FREE` (line 31). The backend has no 'FREE' subject so it returns []. The client-side `data.filter(c => c.price === 0)` (line 35) then runs on the empty array and stays empty. Fix: when subject==='FREE', do NOT pass it to the API — fetch ALL courses (or reuse allCourses state) then apply `.filter(c => c.price === 0)` locally. (Verified via API: total=45, courses with price==0 = 16.)",
+        "selector": "[data-testid='free-only-filter']",
+        "priority": "HIGH"
+      }
+    ],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_cathedral_v1_1_full.py",
+    "/app/test_reports/pytest/iter3_results.xml"
+  ],
+  "action_items": [
+    "FIX /app/frontend/src/components/CharterPage.jsx: add a fifth fetch in the useEffect for `${API_URL}/api/scholar/mirror-status`, store it in state, then derive `mirrorNodes = mirror.nodes || mirror.mirror_status || []` and `mirroredCount = mirrorNodes.filter(n => n.has_mirrored).length`. Without this the entire /charter route is a runtime crash and none of the 73 directive testids render.",
+    "FIX /app/frontend/src/components/CourseCatalog.jsx fetchCourses: special-case 'FREE' before building the URL — if subject==='FREE', use allCourses (or fetch /api/courses/ with no subject param) and then filter by price === 0. The current code sends ?subject=FREE which the API doesn't recognize, returning 0 results.",
+    "(Optional cleanup) — once mirroredCount/mirrorNodes wiring lands, also assert /charter visibly shows '2 of 7 nodes mirroring' (or whatever the live mirror-status count is) so QA can eyeball the badge."
+  ],
+  "critical_code_review_comments": [
+    "Backend Federation Mirror Status tracking works end-to-end and is well designed: GET /api/scholar/directives.yaml records pulls into Mongo with per-node detection (X-Federation-Node header takes precedence, then Referer host fallback). Re-pulling oracle then pulling with Referer https://nextxus.space/admin correctly flips oracle.has_mirrored=true and axiom.has_mirrored=true with detection_method='referer_host'. pull_count increments. Good DIR-062 implementation.",
+    "Stripe /status/{session_id} now correctly returns 404 (NOT 500) for non-existent sessions — the iter2 minor issue is fixed.",
+    "Chat citation discipline is live: asking Scholar to invent a statistic produces an explicit refusal AND a real [DIR-###] bracket citation in the response — system prompt 'CITATION DISCIPLINE' block is active.",
+    "Course tutor charter injection works — tutor names the Federation/charter when asked about operating principles.",
+    "Email service: send_consultation_paid_email and send_customer_receipt_email both import cleanly. With SEND_CUSTOMER_RECEIPT=false the customer-receipt path returns {sent:false, reason:'disabled_pending_domain_verification'} as designed — DIR-000 Truth Gate honored (no fake-send).",
+    "/charter page crash is a clear missing-variable bug in CharterPage.jsx — the mirror-status section was added to the JSX but the data wiring was not added to the useEffect. Reference iter2's note: CourseCatalog.jsx TDZ ordering was NOT reintroduced (still safe).",
+    "free-only-filter sends ?subject=FREE to a backend that doesn't recognize 'FREE' as a subject; client-side .filter() then runs on the empty server response. Fix is local to CourseCatalog.jsx."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_cathedral_v1_1_full.py (NEW — reusable Cathedral v1.1 regression suite, 21 tests)"
+  ],
+  "success_rate": {
+    "backend": "100% (21/21 pytest passed)",
+    "frontend": "82% (home/header/footer/courses/tour/stripe/cancel/success ALL pass; /charter route crashes; free-only-filter returns 0 instead of 16)"
+  },
+  "test_credentials": "None required (test_credentials.md absent/empty — no auth in this app surface area)",
+  "seed_data_creation": "Backend tests created two real Stripe sandbox checkout sessions (cs_test_*) and inserted federation_mirror_pulls rows for oracle (via X-Federation-Node header) and axiom (via Referer host detection). The mirror-status flow is intentionally additive — already-mirrored nodes from earlier iterations remain mirrored.",
+  "retest_needed": true,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Reusable regression suite: /app/backend/tests/test_cathedral_v1_1_full.py (21 tests, all passing). Covers charter/directives/nodes/rules/yaml endpoints, the new Federation Mirror Status tracking (POST-via-GET-headers flow), Stripe checkout/status/stats including the 404-on-missing-session fix, KEYS blogger probe, podcast-distribution, chat+tutor charter injection, and email service disabled-flag path. The previous iter2 suite /app/backend/tests/test_cathedral_charter_and_payments.py also still passes. Frontend gotchas: (1) /charter has a runtime ReferenceError until mirroredCount/mirrorNodes are wired in CharterPage.jsx — once fixed re-test the 73 charter-directive-DIR-* testids, charter-mirror-status, mirror-count-badge, mirror-node-* (7 of them). (2) Free filter regression — verify 16 cards after fix. Tour key 'scholar.universal_tour.completed.v1' only flips on STATUS.FINISHED/SKIPPED, not on close-X. The KEYS node's blogger_available:false is the correct/honest state for nextxus.rip (do NOT flag).",
+  "rca_of_the_issue": "Two distinct frontend bugs: (A) /charter — CharterPage.jsx adds a Federation Mirror Status section to the JSX that consumes `mirroredCount` and `mirrorNodes`, but the useEffect was never updated to fetch /api/scholar/mirror-status or derive these. Reproduction: GET /charter → React error overlay shows 'mirroredCount is not defined at CharterPage (bundle.js:54592:25)'. Mitigation: extend the Promise.all([...]) in CharterPage.jsx:15-20 with a 5th fetch to `${API_URL}/api/scholar/mirror-status`, set it in state, then derive mirrorNodes/mirroredCount before the JSX render. (B) /free-only-filter — CourseCatalog.jsx:31 builds `?subject=FREE`; backend returns 0 because 'FREE' is not a subject category; client-side .filter(price===0) on [] stays []. Reproduction: click [data-testid='free-only-filter'] → grid empties. Mitigation: branch fetchCourses on subject==='FREE' to use allCourses (already populated when subject==='all') and apply price===0 filter locally; do NOT pass FREE to the API."
+}

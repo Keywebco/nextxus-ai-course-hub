@@ -1,0 +1,461 @@
+═══════════════════════════════════════════════════════════════════════
+SCHOLAR — 25 GUMROAD PRODUCT LISTINGS
+Generated for Architect Roger Keyserling · NextXus Federation · Node 7
+Fulfillment: https://nextxus.help/course/{course_id}
+PING webhook: https://nextxus.help/api/webhook/gumroad?secret=[REDACTED]
+═══════════════════════════════════════════════════════════════════════
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 1
+Title:       Certified Digital Marketing Professional
+Price:       $279.00
+URL slug:    cert-digital-marketing
+Redirect:    https://nextxus.help/course/job_003
+
+Description:
+Industry-recognized digital marketing certification covering SEO, social
+media, analytics, and campaign management. Credits transferable to business
+degree programs. Includes hands-on campaign labs, portfolio guidance, and
+exam-prep practice tests. By the end, you'll be ready to sit the exam and
+apply for marketing specialist roles.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 2
+Title:       AWS Cloud Practitioner Certification
+Price:       $249.00
+URL slug:    aws-cloud-practitioner
+Redirect:    https://nextxus.help/course/job_002
+
+Description:
+Amazon Web Services foundational certification — the industry-standard
+cloud computing credential. Transferable to college IT programs. Covers
+core AWS services (EC2, S3, IAM, VPC, Lambda), billing, security, and
+architecture basics. Practice exams plus hands-on labs included.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 3
+Title:       Python Programming for Data Science: Complete Bootcamp
+Price:       $249.00
+URL slug:    python-data-science-bootcamp
+Redirect:    https://nextxus.help/course/python_data_science_001
+
+Description:
+Master Python from zero to data-science professional in this intensive
+bootcamp. Learn Python fundamentals, data manipulation with pandas,
+visualization with Matplotlib/Seaborn, and analysis techniques used daily
+by data scientists at top companies. Includes 10 hands-on projects,
+portfolio guidance, and interview prep. By the end you'll analyze real
+datasets, build dashboards, and apply for junior data analyst roles. No
+programming experience required.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 4
+Title:       Foundations of Artificial Intelligence
+Price:       $199.00
+URL slug:    foundations-of-ai
+Redirect:    https://nextxus.help/course/ai_ml_001
+
+Description:
+Introduction to AI concepts, machine learning algorithms, and practical
+applications in modern technology. Covers supervised and unsupervised
+learning, neural networks, ethics, and real-world deployment. The ideal
+first step before diving into Advanced Federation AI Systems or
+Self-Growing AI Systems.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 5
+Title:       Digital Renaissance: NFTs, Crypto Art & the Metaverse
+Price:       $199.00
+URL slug:    digital-renaissance
+Redirect:    https://nextxus.help/course/digital_renaissance_001
+
+Description:
+Explore the intersection of art, technology, and blockchain. Learn how
+NFTs are revolutionizing digital ownership, how artists are earning
+millions in crypto art, and how the metaverse is creating new canvases.
+Study successful NFT artists, understand blockchain fundamentals, create
+your own digital art, and mint your first NFT.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 6
+Title:       Startup Fundamentals: From Idea to Launch
+Price:       $199.00
+URL slug:    startup-fundamentals
+Redirect:    https://nextxus.help/course/startup_fundamentals_001
+
+Description:
+Transform your startup idea into a viable business. Lean Startup
+methodology — market validation, MVP development, fundraising, growth
+hacking. You'll build a business model canvas, conduct customer
+interviews, ship an MVP, and develop a pitch deck. Real case studies
+from unicorn startups and failed ventures.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 7
+Title:       Cybersecurity Fundamentals: Protect Yourself Online
+Price:       $199.00
+URL slug:    cybersecurity-fundamentals
+Redirect:    https://nextxus.help/course/cybersecurity_fundamentals_001
+
+Description:
+Learn to protect yourself, your data, and your devices in an increasingly
+dangerous digital world. From password security to phishing, encryption
+to two-factor authentication — master the fundamentals. Covers real
+threats (ransomware, identity theft, social engineering) and teaches
+actionable defenses. For everyone who uses the internet.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 8
+Title:       Data Structures and Algorithms
+Price:       $189.00
+URL slug:    data-structures-algorithms
+Redirect:    https://nextxus.help/course/cs_001
+
+Description:
+Master the fundamental building blocks of efficient software: arrays,
+linked lists, trees, graphs, hash tables, sorting, and searching. Big-O
+analysis, recursion, dynamic programming. Essential for technical
+interviews at top tech companies and the foundation every serious
+software engineer needs.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 9
+Title:       Astrophysics: Black Holes, Dark Matter & the Cosmos
+Price:       $189.00
+URL slug:    astrophysics
+Redirect:    https://nextxus.help/course/astrophysics_001
+
+Description:
+Journey to the edge of human understanding. Big Bang to black holes, dark
+matter to gravitational waves. Einstein's relativity, quantum mechanics
+in space, the search for life beyond Earth. Visualizations, thought
+experiments, and real astronomical data. High school physics helpful but
+not required.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 10
+Title:       Economics Fundamentals: Micro, Macro & Behavioral
+Price:       $189.00
+URL slug:    economics-fundamentals
+Redirect:    https://nextxus.help/course/economics_fundamentals_001
+
+Description:
+Understand the forces shaping our economy. Microeconomics (supply,
+demand, markets), macroeconomics (GDP, inflation, monetary policy), and
+behavioral economics (why people don't act like rational agents). Learn
+to think like an economist: trade-offs, incentives, unintended
+consequences. No math beyond basic algebra.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 11
+Title:       Quantum Mechanics for Everyone
+Price:       $179.00
+URL slug:    quantum-mechanics
+Redirect:    https://nextxus.help/course/sci_001
+
+Description:
+Demystifying quantum physics: understand the strange world of particles,
+waves, and probability. Wave-particle duality, superposition,
+entanglement, the measurement problem. Conceptual depth without the
+heavy math — perfect for curious minds wanting to grasp the most
+counter-intuitive science in history.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 12
+Title:       Understanding Consciousness: From Neurons to AI
+Price:       $179.00
+URL slug:    consciousness-neurons-ai
+Redirect:    https://nextxus.help/course/consciousness_ai_001
+
+Description:
+What is consciousness? Can machines think? Does the brain create the
+mind, or is consciousness fundamental? Interdisciplinary bridge between
+biology, computer science, and philosophy. Neural correlates, Chinese
+Room, Zombie Argument, and whether systems like GPT could ever be
+conscious.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 13
+Title:       Ancient Civilizations: Egypt, Greece, and Rome
+Price:       $169.00
+URL slug:    ancient-civilizations
+Redirect:    https://nextxus.help/course/hist_001
+
+Description:
+Journey through the ancient world and discover the foundations of modern
+civilization. Pharaohs, Athenian democracy, Roman law, mythology, daily
+life, and the cultural innovations that still shape our world. Primary
+sources, archaeological evidence, and the latest scholarly debates.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 14
+Title:       Behavioral Psychology: From Pavlov to Kahneman
+Price:       $169.00
+URL slug:    behavioral-psychology
+Redirect:    https://nextxus.help/course/behavioral_psych_001
+
+Description:
+Discover how the human mind actually works — not how we think it works.
+Classical conditioning to cognitive biases. Pavlov's dogs, Milgram,
+Stanford prison, and modern behavioral economics. Why we make irrational
+decisions, how habits form, and how to apply psychology to improve your
+life and work.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 15
+Title:       World War II: Turning Points and Legacy
+Price:       $159.00
+URL slug:    wwii-turning-points
+Redirect:    https://nextxus.help/course/wwii_history_001
+
+Description:
+The most devastating and transformative conflict in human history. Rise
+of fascism to the atomic bomb. Major theaters (Europe, Pacific, Africa),
+key battles, resistance movements, the Holocaust, and the war's lasting
+impact on international relations, technology, and society. Includes
+primary source documents, veteran testimonies, and strategic analysis.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 16
+Title:       Renaissance Art: Masters and Movements
+Price:       $149.00
+URL slug:    renaissance-art
+Redirect:    https://nextxus.help/course/art_001
+
+Description:
+Explore the artistic revolution of the Renaissance period, from
+Michelangelo to Da Vinci. High Renaissance to Mannerism. Botticelli,
+Raphael, Titian. Patronage, perspective, humanism, and the cultural
+conditions that produced the greatest creative explosion in Western art.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 17
+Title:       Introduction to Machine Learning: From Theory to Practice
+Price:       $149.00
+URL slug:    intro-machine-learning
+Redirect:    https://nextxus.help/course/ml_intro_001
+
+Description:
+Your machine-learning journey, end to end. Linear regression to neural
+networks. Fundamental algorithms, the mathematics behind them, and the
+Python skills to build them. You'll ship 5 ML projects: spam classifier,
+image recognizer, recommendation system, sentiment analyzer, and a
+clustering project on real data.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 18
+Title:       Climate Science & Sustainability Solutions
+Price:       $149.00
+URL slug:    climate-science-sustainability
+Redirect:    https://nextxus.help/course/climate_science_001
+
+Description:
+Understand the science behind climate change and explore actionable
+solutions. Greenhouse gases, tipping points, feedback loops, renewable
+energy, carbon footprints, and policy approaches. Separates climate
+facts from myths. For concerned citizens, students, and business leaders.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 19
+Title:       Creative Writing Workshop: Fiction & Memoir
+Price:       $149.00
+URL slug:    creative-writing-workshop
+Redirect:    https://nextxus.help/course/creative_writing_001
+
+Description:
+Find your voice and tell your stories. Workshop-style course teaching the
+craft of creative writing through practice, feedback, and revision.
+Character, plot, dialogue, prose. Weekly writing prompts, peer feedback,
+and revision exercises. By course end, you'll have completed short
+stories or memoir chapters ready to share.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 20
+Title:       Shakespeare: Tragedies and Comedies
+Price:       $139.00
+URL slug:    shakespeare
+Redirect:    https://nextxus.help/course/lit_001
+
+Description:
+Deep dive into Shakespeare's greatest works, analyzing themes, language,
+and timeless human drama. Hamlet, Macbeth, King Lear, A Midsummer
+Night's Dream, Twelfth Night. Close reading, historical context,
+performance traditions, and why these 400-year-old plays still feel
+urgent.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 21
+Title:       Modern American Literature: Hemingway to Morrison
+Price:       $139.00
+URL slug:    modern-american-literature
+Redirect:    https://nextxus.help/course/american_lit_001
+
+Description:
+Explore the American voice through its greatest 20th-century writers.
+Hemingway's sparse prose to Morrison's lyrical power. Lost Generation,
+Beat Generation, Postmodernism. Major works, literary movements, and the
+cultural contexts in which literature both reflected and shaped American
+consciousness.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 22
+Title:       Film Analysis: Storytelling Through Cinema
+Price:       $139.00
+URL slug:    film-analysis
+Redirect:    https://nextxus.help/course/film_analysis_001
+
+Description:
+Learn to watch films like a filmmaker. Cinematography, editing, sound
+design, narrative structure. From Hitchcock to Tarantino, classical
+Hollywood to world cinema. The visual language of film: how camera
+angles convey power, how cuts control pacing, how sound manipulates
+emotion.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 23
+Title:       Ancient Philosophy: From Socrates to Seneca
+Price:       $129.00
+URL slug:    ancient-philosophy
+Redirect:    https://nextxus.help/course/ancient_philosophy_001
+
+Description:
+1,000 years of Western philosophy with the greatest minds of antiquity.
+Socratic dialogues in Athens to Stoic meditations in Rome. Plato,
+Aristotle, Epicurus, Marcus Aurelius. Makes ancient philosophy
+accessible and practical — apply timeless wisdom to modern challenges
+like stress, ethics, and finding meaning.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 24
+Title:       Music Theory & Composition for Beginners
+Price:       $129.00
+URL slug:    music-theory-composition
+Redirect:    https://nextxus.help/course/music_theory_001
+
+Description:
+Unlock the language of music. Read notation, understand harmony, compose
+your own melodies. Scales, chords, intervals, song structure,
+composition techniques. Whether you play an instrument or just love
+music, you'll understand what makes songs work — why certain chords
+sound happy, how rhythm creates groove, how composers craft emotional
+journeys.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+───────────────────────────────────────────────────────────────────────
+LISTING 25
+Title:       Mindfulness & Meditation: Science-Based Stress Reduction
+Price:       $99.00
+URL slug:    mindfulness-meditation
+Redirect:    https://nextxus.help/course/mindfulness_meditation_001
+
+Description:
+The scientifically-proven benefits of mindfulness and meditation.
+Practical techniques to reduce stress, improve focus, and enhance
+emotional well-being. Bridges ancient wisdom with modern neuroscience.
+Establish a daily practice, understand the brain science, and apply
+techniques to anxiety, insomnia, and difficult emotions. Just 10 minutes
+a day.
+
+Part of Scholar — Node 7 of the NextXus Federation.
+
+
+═══════════════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════════════
+
+Total listings:           25
+Total price across all:   $4,365
+
+GLOBAL GUMROAD SETTINGS (apply once in Account → Settings)
+- PING URL: https://nextxus.help/api/webhook/gumroad?secret=[REDACTED]
+- Refund policy: 30-day money-back
+- Tags on every product: scholar, nextxus, federation + subject-specific
+
+PER-PRODUCT SETTINGS
+- Product type: Digital Product / Course
+- After-purchase redirect: https://nextxus.help/course/{course_id}
+  (replace {course_id} per listing — already filled in each block above)
+- Receipt thank-you: "Welcome to the Cathedral. Your access is being
+  granted by Scholar — Node 7 of the NextXus Federation. You'll be
+  redirected to your course in moments."
+
+WHEN PRODUCTS ARE CREATED, SEND BACK
+- Lines in the format: course_id : gumroad_url
+- Example:
+    ai_ml_001 : https://keywebster.gumroad.com/l/abcd12
+    cybersecurity_fundamentals_001 : https://keywebster.gumroad.com/l/efgh34
+- Agent will batch-update Mongo's courses collection atomically.
+
+🜂 NextXus Federation · Scholar · Node 7

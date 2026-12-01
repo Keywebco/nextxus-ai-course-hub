@@ -1,0 +1,26 @@
+{
+  "summary": "Verified 3-column layout restructure of Unified Federation Hub. All 6 test scenarios PASS at desktop (1920x1080) and mobile (375x667). Grid, column order, radio embed, aspect ratio, mobile stacking, and regression items all correct.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "detailed_results": {
+    "3_column_grid": "PASS - data-testid='hub-three-column-grid' exists; computed grid-template-columns='384px 384px 384px' (3 cols); old 'hub-two-column-grid' absent",
+    "column_order": "PASS - children[0]=hub-community-chat, children[1]=hub-federation-radio, children[2]=hub-federation-board",
+    "radio_open_full": "PASS - Exactly 1 iframe under hub-federation-radio with correct live365 src; visible on initial render (348x244 desktop); no toggle required",
+    "aspect_ratio": "PASS - Desktop 348x244.36 (expected 244.37, diff 0.01); Mobile 291x204.34 (expected 204.35, diff 0.003) — matches 316/450 pattern",
+    "mobile_stacking": "PASS - At 375x667 grid-template-columns='327px' (1 col); order chat->radio->board; iframe visible 291x204",
+    "no_duplicate_iframe": "PASS - Only 1 live365 iframe on page; no standalone FederationRadio duplication",
+    "regression": "PASS - #tlkio count=1, federation-map-footer count=1, hub-join-council-cta href='https://next-xus.com/council', hub-board-list has 4 items, old-minds-affiliates-strip present with partner-emergent + 5 affiliate items, dialogue-launcher hidden on desktop (visible=false)"
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "100%"},
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "3-column hub layout verified end-to-end. All prior regression wins hold. No fixes needed."
+}

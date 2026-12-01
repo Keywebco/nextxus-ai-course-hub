@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Quiet Defense: Handbook on Securing Rural and Legacy Property | NextXus Library | Roger Keyserling</title>
+<meta name="description" content="A complete field manual for securing rural and legacy property — the legal frameworks, perimeter strategies, psychological deterrents, and long-game thinking that protect what you have built. By Roger Keyserling.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="The Quiet Defense — Handbook on Securing Rural and Legacy Property">
+<meta property="og:description" content="Museum-standard reference: the full framework for defending rural land, legacy holdings, and inherited property against encroachment, trespass, and neglect. NextXus Federation Library.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Library">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/quiet-defense-rural-property-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"The Quiet Defense: Handbook on Securing Rural and Legacy Property",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-13",
+  "description":"A complete field manual for securing rural and legacy property — perimeter architecture, legal frameworks, psychological deterrents, and long-game strategic thinking.",
+  "mainEntityOfPage":"https://nextxus.org/quiet-defense-rural-property-guide",
+  "keywords":["rural property","property security","legacy land","trespass","perimeter defense","Roger Keyserling","NextXus","property rights","land defense"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --amber:      #f59e0b;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(2,6,23,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  list-style: none;
+  flex-wrap: nowrap;
+}
+.fed-pillars a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+  border: 1px solid transparent;
+}
+.fed-pillars a:hover,
+.fed-pillars a.active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-color: var(--border);
+}
+.fed-pillars a.lib-active {
+  color: var(--cyan);
+  border-color: var(--cyan-dim);
+  background: var(--cyan-trace);
+}
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--cyan);
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #020617 0%, #0a0a1e 50%, #020617 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(6,182,212,0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 30% at 80% 80%, rgba(245,158,11,0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+}
+.hero-title em { color: var(--cyan); font-style: normal; }
+.hero-subtitle-line {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 1.8rem;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.hero-meta-item {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  margin: 0 auto;
+}
+
+/* ── AUDIO GUIDE BAR ── */
+.audio-guide-bar {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  max-width: 760px;
+  margin: 2rem auto 0;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.audio-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--cyan-glow);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.audio-icon svg { width: 22px; height: 22px; fill: var(--cyan); }
+.audio-info { flex: 1; min-width: 120px; }
+.audio-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+  margin-bottom: 0.2rem;
+}
+.audio-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 320px;
+}
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+  color: var(--silver);
+}
+.audio-btn:hover { background: var(--cyan-trace); color: var(--cyan); border-color: var(--cyan-dim); }
+.audio-btn.primary { background: var(--cyan); color: var(--bg-deep); border-color: var(--cyan); font-weight: 700; }
+.audio-btn.primary:hover { background: var(--cyan-dim); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  width: 100%;
+  height: 3px;
+  background: var(--faint);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.8rem;
+}
+.audio-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--emerald));
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ── LAYOUT ── */
+.page-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+.sidebar-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.2rem; }
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.toc-list a:hover, .toc-list a.toc-active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-left-color: var(--cyan);
+}
+.toc-list a.toc-sub { padding-left: 1.2rem; font-size: 0.75rem; }
+.dir-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  color: var(--cyan);
+  display: inline-block;
+  margin-bottom: 0.4rem;
+}
+.sidebar-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-dim);
+  font-size: 0.78rem;
+}
+.sidebar-stat:last-child { border-bottom: none; }
+.sidebar-stat .label { color: var(--muted); }
+.sidebar-stat .value { color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+
+/* ── ARTICLE CONTENT ── */
+.article-main { min-width: 0; }
+.article-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+  border-radius: 12px;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan-dim);
+  box-shadow: 0 0 0 1px var(--cyan-glow), inset 0 0 40px rgba(6,182,212,0.03);
+}
+.article-section::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--cyan), transparent);
+  border-radius: 3px 0 0 3px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.article-section.reading-active::before { opacity: 1; }
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+.section-h2 .accent { color: var(--cyan); }
+
+.article-p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--silver);
+  margin-bottom: 1.1rem;
+}
+.article-p strong { color: var(--white); font-weight: 600; }
+.article-p em { color: var(--cyan); font-style: italic; }
+
+.article-h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 1.8rem 0 0.7rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.article-h3 .dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--cyan);
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+/* ── CALLOUT BOXES ── */
+.callout {
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.4rem 0;
+  border-left: 3px solid;
+}
+.callout-warning { background: rgba(239,68,68,0.06); border-color: var(--accent-red); }
+.callout-insight { background: rgba(6,182,212,0.07); border-color: var(--cyan); }
+.callout-action { background: rgba(5,150,105,0.07); border-color: var(--emerald); }
+.callout-field { background: rgba(245,158,11,0.06); border-color: var(--amber); }
+.callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.callout-warning .callout-label { color: var(--accent-red); }
+.callout-insight .callout-label { color: var(--cyan); }
+.callout-action .callout-label { color: var(--emerald); }
+.callout-field .callout-label { color: var(--amber); }
+.callout p { font-size: 0.92rem; line-height: 1.7; }
+
+/* ── CHECKLIST ── */
+.check-list { list-style: none; margin: 1rem 0 1.4rem; }
+.check-list li {
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.35rem;
+  background: var(--bg-card);
+  border-radius: 6px;
+  border-left: 2px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--silver);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  transition: border-color 0.2s;
+}
+.check-list li:hover { border-left-color: var(--cyan); }
+.check-list li .bullet { color: var(--cyan); flex-shrink: 0; margin-top: 0.05rem; font-weight: 700; }
+
+/* ── STRATEGY GRID ── */
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.strategy-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 1.2rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.strategy-card:hover { border-color: var(--cyan-dim); transform: translateY(-2px); }
+.strategy-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+.strategy-icon { font-size: 1.6rem; margin-bottom: 0.6rem; line-height: 1; }
+.strategy-name { font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.4rem; }
+.strategy-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--cyan);
+  background: var(--cyan-trace);
+  border-radius: 0 8px 8px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.6;
+  font-style: italic;
+}
+.pull-quote cite {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--cyan);
+}
+
+/* ── SECTION DIVIDER ── */
+.section-divider {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.section-divider::before, .section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* ── LAYER DIAGRAM ── */
+.layer-stack { margin: 1.5rem 0; }
+.layer-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  margin-bottom: 0.4rem;
+  background: var(--bg-card);
+  border-radius: 8px;
+  border-left: 3px solid var(--border);
+  transition: border-color 0.2s;
+}
+.layer-row:hover { border-left-color: var(--cyan); }
+.layer-num {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cyan);
+  opacity: 0.4;
+  min-width: 28px;
+}
+.layer-name { font-weight: 700; color: var(--white); font-size: 0.9rem; min-width: 160px; }
+.layer-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 3.5rem 1.5rem 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+.footer-pillar a, .footer-pillar p {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+  transition: color 0.15s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+
+/* ── ATOM/EVA LIVING PORTAL ── */
+.living-portal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.living-portal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent);
+  pointer-events: none;
+}
+.portal-entity {
+  text-align: center;
+  padding: 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.portal-entity-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+.portal-entity-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+.portal-chat-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  padding: 0.4rem 0.9rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+.portal-chat-link:hover { background: var(--cyan-glow); border-color: var(--cyan-dim); }
+.portal-label {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.portal-label span { color: var(--cyan); }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright { font-size: 0.78rem; color: var(--muted); }
+.footer-copyright strong { color: var(--silver); }
+
+/* ── DIR LOCK ── */
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.7;
+}
+.dir-lock-icon {
+  width: 14px; height: 14px;
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; max-height: none; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .living-portal { grid-template-columns: 1fr; }
+  .audio-guide-bar { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem 1rem; }
+  .strategy-grid { grid-template-columns: 1fr; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     7-PILLAR FEDERATION NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="The Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" class="lib-active" title="The Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Guardian Intelligence">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — The Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI Shop">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <p class="hero-eyebrow">NextXus Library &nbsp;//&nbsp; Property &amp; Land Defense &nbsp;//&nbsp; DIR-091</p>
+  <h1 class="hero-title">The <em>Quiet Defense</em></h1>
+  <p class="hero-subtitle-line">Handbook on Securing Rural and Legacy Property</p>
+  <div class="hero-meta">
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      <strong>Roger Keyserling</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      <strong>NextXus Library</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+      <strong>2026 &nbsp;·&nbsp; First Edition</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+      <strong>DIR-091 &nbsp;·&nbsp; Property &amp; Land Defense</strong>
+    </span>
+  </div>
+  <div class="hero-divider"></div>
+
+  <!-- ── AUDIO GUIDE BAR ── -->
+  <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls" id="audioGuideBar">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654;&nbsp; Play Audio Guide</div>
+      <div class="audio-status" id="audioStatus">Ready — press Play to begin the full guide reading</div>
+    </div>
+    <div class="audio-controls" role="group" aria-label="Playback controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        PLAY
+      </button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        PAUSE
+      </button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h12v12H6z"/></svg>
+        STOP
+      </button>
+    </div>
+    <div class="audio-progress" aria-hidden="true">
+      <div class="audio-progress-bar" id="audioProgressBar"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+     MAIN CONTENT
+════════════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Table of Contents">
+    <div class="sidebar-card">
+      <div class="sidebar-title">Table of Contents</div>
+      <ul class="toc-list" id="tocList">
+        <li><a href="#s1"  data-section="0">I. The Rural Property Landscape</a></li>
+        <li><a href="#s2"  data-section="1">II. Legal Framework</a></li>
+        <li><a href="#s3"  data-section="2" class="toc-sub">→ Know Your Rights</a></li>
+        <li><a href="#s4"  data-section="3">III. Perimeter Architecture</a></li>
+        <li><a href="#s5"  data-section="4" class="toc-sub">→ The Five Layers</a></li>
+        <li><a href="#s6"  data-section="5">IV. Access Control</a></li>
+        <li><a href="#s7"  data-section="6">V. Natural Barriers</a></li>
+        <li><a href="#s8"  data-section="7">VI. Signage and Deterrence</a></li>
+        <li><a href="#s9"  data-section="8">VII. Surveillance</a></li>
+        <li><a href="#s10" data-section="9">VIII. Legacy Property Challenges</a></li>
+        <li><a href="#s11" data-section="10">IX. Documentation and Legal Record</a></li>
+        <li><a href="#s12" data-section="11">X. Community and Cooperative Defense</a></li>
+        <li><a href="#s13" data-section="12">XI. Emergency Response Protocols</a></li>
+        <li><a href="#s14" data-section="13">XII. The Quiet Defense Mindset</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Document Metadata</div>
+      <div class="sidebar-stat"><span class="label">Author</span><span class="value">R. Keyserling</span></div>
+      <div class="sidebar-stat"><span class="label">Domain</span><span class="value">DIR-091</span></div>
+      <div class="sidebar-stat"><span class="label">Category</span><span class="value">Property &amp; Land</span></div>
+      <div class="sidebar-stat"><span class="label">Sections</span><span class="value">14</span></div>
+      <div class="sidebar-stat"><span class="label">Standard</span><span class="value">2226</span></div>
+      <div class="sidebar-stat"><span class="label">Integrity</span><span class="value">DIR-088</span></div>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Related Directives</div>
+      <div class="dir-badge">DIR-091 Property Defense</div><br>
+      <div class="dir-badge">DIR-045 Sovereignty</div><br>
+      <div class="dir-badge">DIR-033 Risk &amp; Preparation</div><br>
+      <div class="dir-badge">DIR-017 Family Legacy</div><br>
+      <div class="dir-badge">DIR-088 Integrity Lock</div>
+    </div>
+  </aside>
+
+  <!-- ARTICLE -->
+  <main class="article-main" id="articleMain" role="main">
+
+    <!-- ── SECTION 1 ── -->
+    <article class="article-section" id="s1" data-section-index="0">
+      <div class="section-header">
+        <span class="section-num">I</span>
+        <h2 class="section-h2">The Rural Property <span class="accent">Landscape</span></h2>
+      </div>
+      <p class="article-p">
+        Rural and legacy property sits in a category of vulnerability that most urban-focused security thinking simply does not address. A house in a city subdivision has neighbors on three sides, streetlights, police patrol frequency, and a social contract of visible mutual oversight. A rural parcel has none of that. It has distance. It has silence. It has acreage that cannot all be watched at once — and it has a long history of people who understood that distance as an invitation.
+      </p>
+      <p class="article-p">
+        This guide was not written from a position of fear. It was written from a position of <em>clarity</em>. Rural land is among the most valuable, most personally meaningful, and most legally complex assets a person can hold. It carries history — family history, in most cases. It carries water rights, mineral rights, timber rights, easement histories, and boundary disputes that stretch back generations. Losing control of it — even temporarily, even in small increments — can have consequences that outlast any single owner.
+      </p>
+      <p class="article-p">
+        The threats are not always dramatic. They do not always announce themselves with a break-in or a confrontation at the gate. More often, they come quietly: <strong>a fence line that moves two feet over fifteen years</strong>. A neighbor who begins using your access road and eventually claims a right-of-way by adverse possession. Trespassers who camp on your back forty, leave waste, start fires. Dumping on a remote corner of your property that you never visit. These are the real threats — patient, incremental, exploiting absence and inattention.
+      </p>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#9660; The Core Principle</div>
+        <p>
+          <strong>The land does not defend itself.</strong> Every acre you own and do not visibly, actively claim will be tested — by nature, by neighbors, by strangers, and by the legal doctrine of adverse possession. The Quiet Defense is not a reaction to threat. It is an ongoing, low-intensity claim of presence — the continuous act of saying: <em>I am here. I know what is mine. I am watching.</em>
+        </p>
+      </div>
+      <p class="article-p">
+        This guide is structured as a complete defensive architecture — legal, physical, psychological, and operational. It applies whether you are managing a 10-acre homestead, a 500-acre family ranch, or an inherited parcel that has sat largely unattended for decades. The principles scale. The urgency does not diminish with size. If anything, larger parcels with less presence are the most vulnerable of all.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 2 ── -->
+    <article class="article-section" id="s2" data-section-index="1">
+      <div class="section-header">
+        <span class="section-num">II</span>
+        <h2 class="section-h2">Legal <span class="accent">Framework</span></h2>
+      </div>
+      <p class="article-p">
+        Before you plant a fence post or hang a camera, you must understand the legal terrain. Effective property defense is built first on law — on documented, verified knowledge of exactly what you own, where it begins and ends, and what rights others hold within those boundaries. Without this foundation, every physical security measure you implement is built on sand.
+      </p>
+      <p class="article-p">
+        Begin with your deed. Read the full legal description — not just the parcel acreage and address, but the metes-and-bounds language that defines the actual boundary. If your deed references a plat map, obtain that plat map. If it references monuments or survey markers, locate them physically. Many rural property owners have never done this. Many have discovered, in doing so, that the actual legal boundary of their property bears only a partial relationship to the fences and markers they assumed were authoritative.
+      </p>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Critical Legal Alert</div>
+        <p>
+          <strong>Adverse possession is a real and active threat.</strong> In most U.S. states, a person who openly, continuously, and notoriously uses a portion of your property for a statutory period (commonly 5 to 21 years, depending on the state) can file a legal claim to that land — and courts have repeatedly granted it. The single most effective defense against adverse possession is <strong>documented, visible ownership activity</strong> and <strong>timely legal response to encroachment</strong>. Waiting is the strategy that costs you land.
+        </p>
+      </div>
+      <p class="article-p">
+        Obtain a current survey if you have not had one done in the past ten years. Property boundary surveys are not expensive relative to the value of the land they protect, and they provide legally defensible documentation of the actual line. Survey monuments — typically steel rods or aluminum caps — should be located and marked so they can be found and referenced in the event of a dispute.
+      </p>
+    </article>
+
+    <!-- ── SECTION 3 ── -->
+    <article class="article-section" id="s3" data-section-index="2">
+      <div class="section-header">
+        <span class="section-num">II — A</span>
+        <h2 class="section-h2">Know Your <span class="accent">Rights</span></h2>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Easements and Right-of-Way</h3>
+      <p class="article-p">
+        Many rural parcels carry easements — legal rights of access granted to neighbors, utility companies, government agencies, or prior owners that survive the transfer of title. These may include ingress/egress easements across your property, utility line corridors, pipeline rights-of-way, or hunting access easements granted by a prior owner decades ago. You are legally bound by easements that run with the land, whether you were informed of them at purchase or not.
+      </p>
+      <p class="article-p">
+        Obtain a title search or title insurance report that identifies all recorded easements on your parcel. Walk those easement corridors physically. Know their exact width and permitted use. An easement for ingress/egress does not grant the holder the right to conduct commercial timber operations. An easement for a utility line does not give the utility company the right to expand its corridor without compensation. <strong>Know the scope. Enforce the scope.</strong>
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Water Rights and Mineral Rights</h3>
+      <p class="article-p">
+        In many western states, water rights are <em>severed</em> from surface rights — meaning the owner of the land does not necessarily own the water that runs through or under it. Similarly, mineral rights to oil, gas, coal, or other subsurface resources may have been sold separately from the surface parcel at any point in its history. These severances are recorded in the title chain and must be identified explicitly. If someone else owns the mineral rights beneath your land, they may have a legal right to access and extract — including drilling operations, surface disturbance, and road construction.
+      </p>
+      <div class="callout callout-action">
+        <div class="callout-label">&#9679; Action Item</div>
+        <p>
+          Commission a full title search. Identify every recorded easement, right-of-way, water right claim, mineral right severance, and covenant that runs with your parcel. File this documentation in a secure location and maintain a working copy accessible to your legal representative. This is the single most important step in rural property defense.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 4 ── -->
+    <article class="article-section" id="s4" data-section-index="3">
+      <div class="section-header">
+        <span class="section-num">III</span>
+        <h2 class="section-h2">Perimeter <span class="accent">Architecture</span></h2>
+      </div>
+      <p class="article-p">
+        The physical perimeter of your property serves two functions simultaneously: it is a <em>legal declaration</em> — a visible assertion of your claim — and it is a <em>practical deterrent</em> that channels, slows, and discourages unauthorized entry. These two functions are equally important and must be maintained in parallel.
+      </p>
+      <p class="article-p">
+        Rural perimeter work is not about building a fortress. In most contexts, a complete fortress perimeter is neither practical nor desirable — it is expensive, it signals hostility to neighbors and passersby, and it does not address the most common rural threats (which involve entry from unmarked directions, not frontal assault through a gate). Effective perimeter architecture is <strong>layered</strong>, <strong>visible</strong>, and <strong>documented</strong>.
+      </p>
+      <div class="pull-quote">
+        "The fence is not the defense. The fence is the declaration. The defense is everything that happens because the declaration was believed."
+        <cite>— Roger Keyserling, The Quiet Defense (DIR-091)</cite>
+      </div>
+      <p class="article-p">
+        At minimum, your entire legal boundary should be marked in a way that is physically present and visually legible to anyone on foot or on horseback traversing the line. This does not require a six-strand barbed wire fence on all sides — it requires markers, posted signs at intervals, and enough physical presence that no one who crosses your line can claim they did so unknowingly.
+      </p>
+    </article>
+
+    <!-- ── SECTION 5 ── -->
+    <article class="article-section" id="s5" data-section-index="4">
+      <div class="section-header">
+        <span class="section-num">III — A</span>
+        <h2 class="section-h2">The <span class="accent">Five Layers</span> of Defense</h2>
+      </div>
+      <p class="article-p">
+        Think of rural property security as a series of concentric zones, each serving a distinct function. A breach of any outer layer triggers a response at the next layer inward. This is the architecture of resilience — no single point of failure takes down the entire system.
+      </p>
+      <div class="layer-stack" aria-label="Five layers of rural property defense">
+        <div class="layer-row">
+          <span class="layer-num">1</span>
+          <span class="layer-name">Legal Boundary Layer</span>
+          <span class="layer-desc">Survey monuments, recorded deeds, title insurance — the legal ownership assertion that precedes all physical measures.</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-num">2</span>
+          <span class="layer-name">Outer Marker Layer</span>
+          <span class="layer-desc">Posted signs, painted fence posts, and boundary markers at regular intervals along the full property line.</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-num">3</span>
+          <span class="layer-name">Physical Barrier Layer</span>
+          <span class="layer-desc">Fencing, berms, natural vegetation, or water features that channel movement and create friction for unauthorized access.</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-num">4</span>
+          <span class="layer-name">Surveillance Layer</span>
+          <span class="layer-desc">Trail cameras, motion sensors, and regular physical patrols that detect and document unauthorized presence.</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-num">5</span>
+          <span class="layer-name">Response Layer</span>
+          <span class="layer-desc">Documented response protocols — who to call, what to file, when to escalate — that convert detection into legal action.</span>
+        </div>
+      </div>
+      <p class="article-p">
+        Most rural property owners have some version of layers 3 and 4 and almost none of layers 1, 2, and 5. The result is that they detect trespass but cannot legally prove it, cannot establish that the trespasser had notice, and cannot build the documented pattern necessary for legal enforcement. The entire system must be present for any of it to work.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 6 ── -->
+    <article class="article-section" id="s6" data-section-index="5">
+      <div class="section-header">
+        <span class="section-num">IV</span>
+        <h2 class="section-h2">Access <span class="accent">Control</span></h2>
+      </div>
+      <p class="article-p">
+        Every entry point to your property is a decision point — a moment where the default answer to "can I go in?" must be <em>no</em> unless you have affirmatively changed it. Access control is the discipline of making that default explicit, durable, and enforceable.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Gates and Locks</h3>
+      <p class="article-p">
+        Every vehicular access point should be gated. The gate does not need to be ornate or expensive. It needs to be <strong>closed, locked, and posted</strong>. A locked gate, combined with a posted "No Trespassing" sign, converts what might otherwise be a gray-area civil matter into a clear criminal trespass in most jurisdictions. The lock establishes that access was restricted. The sign establishes that the restriction was communicated. The closed gate establishes that it was enforced.
+      </p>
+      <p class="article-p">
+        For gates that are accessed regularly by authorized persons (family members, employees, service providers), a combination lock or key-controlled system is sufficient. For remote gates that are rarely accessed, a hardened padlock on a heavy chain is more durable than a combination lock, which can be defeated by grinding. Consider dual-locking — two padlocks on the same chain — so that an authorized user can add their own lock without removing yours.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Pedestrian Entry Points</h3>
+      <p class="article-p">
+        Rural trespassers rarely come through gates. They walk in through gaps in fences, cross drainage ditches on foot, or enter through wooded areas where the boundary is unmarked and ambiguous. Every known pedestrian path or gap in your perimeter should be addressed with signage and, where practical, a physical barrier or natural deterrent. Identify these gaps on a property map. Prioritize them by their proximity to structures, water sources, or high-value areas.
+      </p>
+      <div class="callout callout-field">
+        <div class="callout-label">&#9734; Field Note</div>
+        <p>
+          If you are managing a large parcel with multiple informal access points, consider posting numbered marker posts at each one. Log these positions on your property map. When documenting a trespass incident, referencing "post 7 — south drainage crossing" is legally and operationally clearer than "that gap in the back fence near the creek."
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 7 ── -->
+    <article class="article-section" id="s7" data-section-index="6">
+      <div class="section-header">
+        <span class="section-num">V</span>
+        <h2 class="section-h2">Natural <span class="accent">Barriers</span></h2>
+      </div>
+      <p class="article-p">
+        The land itself is one of your most effective defensive assets. Natural barriers — terrain features, vegetation, water — can be cultivated, enhanced, and positioned to channel movement, discourage access, and create layers of friction that cost nothing to maintain once established.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Thorny Vegetation</h3>
+      <p class="article-p">
+        Osage orange (hedge apple), hawthorn, multiflora rose, and similar thorny species planted along boundary lines create a barrier that is cheap to establish, self-maintaining once mature, wildlife-friendly, and genuinely difficult to pass on foot or horseback. A mature osage orange hedgerow is impenetrable to everything except a tractor. Many nineteenth-century farms were demarcated entirely by living hedges before barbed wire became widely available — the technique is not nostalgic, it is still practical.
+      </p>
+      <p class="article-p">
+        For faster establishment, plant thorny hedging species at 18- to 24-inch spacing along the boundary line, interspersed with fence posts and a single strand of wire to define the line clearly during the five to ten years it takes for the plants to close in. The wire marks the boundary now; the hedge makes it permanent.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Terrain and Water Features</h3>
+      <p class="article-p">
+        Natural drainage channels, creek beds, rock outcroppings, and steep terrain serve as natural barriers that require no maintenance. Map your property's natural features explicitly in relation to your boundary. Identify where they align with your defensive architecture and where they create gaps. A creek that runs inside your boundary for a quarter mile and then crosses out is an asset on three sides and a gap on the fourth — the fourth requires supplemental marking and control.
+      </p>
+      <div class="callout callout-action">
+        <div class="callout-label">&#9679; Long-Game Planting</div>
+        <p>
+          Plant for the twenty-year boundary, not just the two-year. Trees planted today along a boundary line — especially hardwoods or thorny species — will be significant physical and visual barriers within a decade and permanent landmarks within two. They also establish, through their growth pattern, a long-duration visual record of the property line's location. A thirty-year-old oak row on a boundary line is evidence of boundary intent that predates many of the people who might dispute it.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 8 ── -->
+    <article class="article-section" id="s8" data-section-index="7">
+      <div class="section-header">
+        <span class="section-num">VI</span>
+        <h2 class="section-h2">Signage and the <span class="accent">Psychology of Deterrence</span></h2>
+      </div>
+      <p class="article-p">
+        A sign does three things simultaneously: it communicates a legal notice, it creates a psychological deterrent, and it establishes the documented foundation for a criminal trespass charge. Underestimating the psychological dimension is a mistake. The psychology of deterrence in open rural space is meaningfully different from urban security theater — in rural environments, signs function as the only visible expression of ownership to someone who may have walked two miles through timber without seeing a structure or another person.
+      </p>
+      <p class="article-p">
+        Post "No Trespassing" signs at <strong>every entry point</strong>, <strong>every corner of the property</strong>, and at intervals of no more than 200 feet along the boundary line between corners. In many states, this posting frequency is the legal threshold for converting trespass from a civil to a criminal matter. Check your state's trespass statute — some specify the exact posting interval required for criminal trespass charges to apply.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Sign Content and Placement</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#10003;</span> Use high-visibility colors — fluorescent orange or yellow is standard for hunting and trespass postings and is more visible in vegetation than white.</li>
+        <li><span class="bullet">&#10003;</span> Include the property owner's name or contact information where possible — this signals active, named ownership and makes the posting legally attributable.</li>
+        <li><span class="bullet">&#10003;</span> Mount signs at eye level for a person on foot — approximately 5 to 6 feet off the ground — not on the tree canopy or near the ground where they are obscured.</li>
+        <li><span class="bullet">&#10003;</span> Use weather-resistant materials (aluminum or laminated UV-resistant signs) that maintain legibility across seasons.</li>
+        <li><span class="bullet">&#10003;</span> Photograph your sign postings with GPS-timestamped images for your records — document their location, condition, and date of installation.</li>
+        <li><span class="bullet">&#10003;</span> Inspect and replace signs annually. A faded, torn, or missing sign is a gap in your legal notice chain.</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Gate Signage</h3>
+      <p class="article-p">
+        Gate signage is the most read and most legally significant posting on your property. At every gate: post the "No Trespassing" notice, the property owner's name or management entity, a contact phone number, and — optionally — a statement that surveillance is in use. This last element ("This property is under video surveillance") has a well-documented deterrent effect even when the surveillance is not comprehensive. The sign does not claim that every square foot is covered. It establishes that coverage exists and that someone is paying attention.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 9 ── -->
+    <article class="article-section" id="s9" data-section-index="8">
+      <div class="section-header">
+        <span class="section-num">VII</span>
+        <h2 class="section-h2"><span class="accent">Surveillance</span> — Eyes on Your Ground</h2>
+      </div>
+      <p class="article-p">
+        Surveillance on rural land is not about monitoring every inch. It is about achieving <em>detection certainty</em> at high-value points and <em>documentation capability</em> across the broader property. These are different problems with different solutions.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Trail Cameras</h3>
+      <p class="article-p">
+        Cellular trail cameras — devices that transmit images to your phone via a cellular network rather than storing locally on an SD card — have transformed rural property surveillance in the past decade. A well-placed cellular trail camera at an entry point, gate, water source, or structure can provide real-time detection and photographic documentation of unauthorized entry without requiring physical retrieval of the camera. At $80 to $200 per unit and monthly data costs of $5 to $15, a network of six to ten cameras on a large parcel represents a modest investment relative to the value of what it protects.
+      </p>
+      <p class="article-p">
+        Position cameras to capture the <em>face and direction of travel</em> of anyone entering — not just a side view or a vehicle. A photo of a person's face and a license plate is evidence. A photo of a person's back at 200 yards is not. Angle cameras slightly downward and position them to capture the path of travel directly.
+      </p>
+      <div class="strategy-grid" aria-label="Surveillance placement priorities">
+        <div class="strategy-card">
+          <div class="strategy-icon">&#128683;</div>
+          <div class="strategy-name">Gate Entry Points</div>
+          <div class="strategy-desc">Highest priority. Captures vehicles, license plates, and individuals entering through the primary access. Position to read plates at normal approach speed.</div>
+        </div>
+        <div class="strategy-card">
+          <div class="strategy-icon">&#128507;</div>
+          <div class="strategy-name">Structures and Equipment</div>
+          <div class="strategy-desc">Barns, equipment sheds, pump houses, and stored vehicles are the primary targets of opportunistic rural theft. Camera coverage here converts theft into prosecutable evidence.</div>
+        </div>
+        <div class="strategy-card">
+          <div class="strategy-icon">&#128167;</div>
+          <div class="strategy-name">Water Sources</div>
+          <div class="strategy-desc">Ponds, springs, and water tanks draw wildlife and, consequently, hunters. Unauthorized hunting on your property is a trespass. Cameras at water sources catch it systematically.</div>
+        </div>
+        <div class="strategy-card">
+          <div class="strategy-icon">&#128062;</div>
+          <div class="strategy-name">Boundary Crossing Points</div>
+          <div class="strategy-desc">Known foot trails, ATV paths, and fence gaps through which people actually move. Camera placement here is more valuable than cameras pointed at solid fencing.</div>
+        </div>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>Physical Patrol</h3>
+      <p class="article-p">
+        No electronic surveillance system replaces regular physical presence on the land. Walk your boundary at least twice a year — more frequently if trespass is an ongoing problem. Document these patrols in writing: date, route covered, conditions observed, any evidence of unauthorized entry found. Photographs of fence conditions, gate conditions, and any disturbed areas provide a dated baseline against which changes can be measured and documented. The simple act of regular physical presence also communicates ownership to neighbors and adjacent landowners in a way that no camera can.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 10 ── -->
+    <article class="article-section" id="s10" data-section-index="9">
+      <div class="section-header">
+        <span class="section-num">VIII</span>
+        <h2 class="section-h2">Legacy Property <span class="accent">Challenges</span></h2>
+      </div>
+      <p class="article-p">
+        Legacy property — land inherited from family, property held in an estate, or parcels that have passed through multiple generations without a clean chain of active management — presents a specific and compound set of vulnerabilities that do not apply to recently acquired or actively managed land.
+      </p>
+      <p class="article-p">
+        The central challenge is this: legacy property has history. That history includes generations of informal arrangements — handshake agreements, unwritten easements, neighbors who have been crossing the back corner of the pasture to reach their own land for forty years, hunting rights verbally granted and never recorded, a road the county has been grading for twenty years that was never formally dedicated. None of these arrangements may have any legal standing. All of them have human standing — people who believe, with complete sincerity, that they have a right to continue doing what they have always done.
+      </p>
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; The Inheritance Trap</div>
+        <p>
+          When you inherit a property, you inherit its boundary disputes, its unresolved easement questions, and the expectations of every neighbor who had an informal relationship with the prior owner. These do not appear in the deed. They do not appear in the title search. They appear in the first week you post a "No Trespassing" sign and someone who has been crossing that land for thirty years calls your uncle to complain. <strong>Identify these relationships before they become confrontations.</strong>
+        </p>
+      </div>
+      <h3 class="article-h3"><span class="dot"></span>The Legacy Audit</h3>
+      <p class="article-p">
+        When you take possession of a legacy property, conduct what might be called a legacy audit before implementing any changes to the physical or access management of the parcel. Talk to the prior owners or their immediate family. Talk to adjacent landowners — all of them. Ask what informal arrangements existed. Ask where the boundary has historically been understood to run. Ask who has been using the property and for what purpose.
+      </p>
+      <p class="article-p">
+        This audit serves two functions. First, it identifies the informal arrangements you need to either formalize in writing or formally terminate. Second, it signals to the neighbors that you are a serious, informed owner who is paying attention — which is itself a deterrent to the casual expansion of informal arrangements into claims of right.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Resolving Encroachments Before They Become Claims</h3>
+      <p class="article-p">
+        If an adjacent property owner has been using a portion of your land — even with your prior knowledge, even with the implicit or explicit permission of a prior owner — you have a limited window to address this before the doctrine of adverse possession potentially applies. <strong>The resolution does not need to be adversarial.</strong> A letter from your attorney, a written license agreement (which explicitly states that the use is permissive, not a claim of right, and that it can be revoked), or a formal boundary survey followed by a quiet title action can all resolve these issues without destroying neighboring relationships. What you cannot do is nothing.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 11 ── -->
+    <article class="article-section" id="s11" data-section-index="10">
+      <div class="section-header">
+        <span class="section-num">IX</span>
+        <h2 class="section-h2">Documentation and the <span class="accent">Legal Record</span></h2>
+      </div>
+      <p class="article-p">
+        In rural property defense, documentation is not bureaucratic overhead. It is the mechanism by which your physical reality — what you saw, where the fence stood, who was on the land and when — becomes legally usable evidence. Without documentation, events exist only in memory. Memory fades, conflicts, and is inadmissible. Documentation persists.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>What to Document</h3>
+      <ul class="check-list">
+        <li><span class="bullet">&#9632;</span> <strong>Boundary condition:</strong> Annual photographs of all fence lines, gates, markers, and survey monuments. Date-stamped, GPS-tagged where possible.</li>
+        <li><span class="bullet">&#9632;</span> <strong>Trespass incidents:</strong> Date, time, location, description of what was observed, photographs of evidence (tire tracks, boot prints, cut fences, trash left behind, game taken).</li>
+        <li><span class="bullet">&#9632;</span> <strong>Patrol logs:</strong> Written log of every property inspection — date, route covered, conditions observed, anything noted out of the ordinary.</li>
+        <li><span class="bullet">&#9632;</span> <strong>Neighbor interactions:</strong> Any conversation with an adjacent landowner regarding boundary or access matters should be followed up with a brief written record — "On [date], I spoke with [name] regarding [subject]. Summary of discussion: [summary]." Keep this in your property file.</li>
+        <li><span class="bullet">&#9632;</span> <strong>Repair and maintenance records:</strong> Every time you repair a fence, replace a sign, clear a drainage ditch, or perform any physical maintenance on the property, document it. This builds the pattern of active ownership that is legally meaningful in the event of a dispute.</li>
+        <li><span class="bullet">&#9632;</span> <strong>Camera footage:</strong> Maintain trail camera footage on a rolling 90-day basis at minimum. Flag and preserve any footage that captures trespass or suspicious activity indefinitely.</li>
+      </ul>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#9660; The Documentation Principle</div>
+        <p>
+          A property file — even a simple manila folder in a fireproof box — that contains the current survey, the title report, annual boundary photos, a patrol log, and any correspondence regarding disputes is worth more in a legal contest over your land than any fence you could build. Build the paper trail as systematically as you build the physical perimeter. They are equally part of the same defense.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 12 ── -->
+    <article class="article-section" id="s12" data-section-index="11">
+      <div class="section-header">
+        <span class="section-num">X</span>
+        <h2 class="section-h2">Community and <span class="accent">Cooperative Defense</span></h2>
+      </div>
+      <p class="article-p">
+        Rural communities have historically managed collective security through informal systems of mutual awareness — neighbors watching each other's land, reporting unusual activity, sharing information about known trespassers or poachers. These systems, when they function well, are extraordinarily effective and cost nothing. They are also increasingly fragile in an era of transient rural populations, absentee ownership, and the social fragmentation that comes with people spending more time looking at screens than watching out windows.
+      </p>
+      <p class="article-p">
+        Build these relationships intentionally. Know your adjacent landowners by name. Know who manages their property and who has authorized access. Exchange contact information. Agree to a simple protocol: if I see something unusual on your property, I will call you, not the sheriff — unless it is an emergency — and vice versa. This informal mutual surveillance is a force multiplier that extends the effective coverage of your own surveillance to land you cannot see.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>Formal Agricultural Watch Networks</h3>
+      <p class="article-p">
+        Many rural counties have formal agricultural watch networks — typically organized through the Farm Bureau, county sheriff, or extension service — that coordinate reporting of rural crime, equipment theft, and suspicious activity. These networks use text alert systems, social media groups, and radio communication to rapidly disseminate information about stolen equipment, vehicle descriptions, and active trespass situations. Joining these networks costs nothing and can result in the recovery of stolen property or the identification of trespassers that your own surveillance could not have achieved independently.
+      </p>
+      <div class="callout callout-action">
+        <div class="callout-label">&#9679; Build Before You Need It</div>
+        <p>
+          Community relationships built after a crisis are weaker than those built before one. The neighbor you have never spoken to is unlikely to call you when they see a truck parked on your back forty. The neighbor who has had coffee at your kitchen table and knows you by name will call you the moment something looks wrong. Invest in these relationships during the ordinary, quiet times. They pay dividends in the hard ones.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 13 ── -->
+    <article class="article-section" id="s13" data-section-index="12">
+      <div class="section-header">
+        <span class="section-num">XI</span>
+        <h2 class="section-h2">Emergency Response <span class="accent">Protocols</span></h2>
+      </div>
+      <p class="article-p">
+        Detection without a response protocol is an alarm that no one answers. Your surveillance infrastructure and documentation practice need to connect to a clear, pre-established chain of response so that when you detect trespass, encroachment, theft, or dumping, you know immediately what to do — and in what order.
+      </p>
+      <h3 class="article-h3"><span class="dot"></span>The Response Decision Tree</h3>
+      <p class="article-p">
+        Establish, in advance, a written decision tree for the most likely incident types. This should include: who to call first (county sheriff's non-emergency line, your attorney, a property manager, a trusted neighbor); what information to have ready before making that call; when the situation escalates to calling 911 rather than the non-emergency line; and what not to do (confront armed trespassers physically, enter a scene where active dumping or criminal activity may be in progress).
+      </p>
+      <ul class="check-list">
+        <li><span class="bullet">&#9654;</span> <strong>Active trespass — non-confrontational:</strong> Call sheriff non-emergency. Provide GPS coordinates, vehicle description, direction of travel. Do not confront directly if the situation can be handled by law enforcement.</li>
+        <li><span class="bullet">&#9654;</span> <strong>Unauthorized hunting or poaching:</strong> Document with camera footage. Call the state wildlife agency (Game Warden) — they have specific jurisdiction over hunting violations and more active enforcement posture than general deputies on many rural calls.</li>
+        <li><span class="bullet">&#9654;</span> <strong>Illegal dumping:</strong> Do not disturb the scene before it is documented. Photograph everything, including any identifiable materials (mail, containers with addresses, vehicle parts). File a formal report. Many dumping cases are solved from documents found in the dump.</li>
+        <li><span class="bullet">&#9654;</span> <strong>Fence or boundary destruction:</strong> Document the damage. Photograph the before-and-after if you have prior images. File a report with the sheriff. This is property destruction — a crime, not a civil matter in most jurisdictions.</li>
+        <li><span class="bullet">&#9654;</span> <strong>Encroachment by adjacent landowner:</strong> Do not attempt to physically remove encroaching structures yourself. Contact your attorney first. Self-help removal of encroachments can expose you to counter-liability even when you are entirely in the right.</li>
+      </ul>
+      <h3 class="article-h3"><span class="dot"></span>Legal Representation on Retainer</h3>
+      <p class="article-p">
+        If you manage significant rural acreage with complex boundary or access issues, having a real estate attorney available — even on an informal, call-when-needed basis — is not a luxury. It is operational infrastructure. The cost of a one-hour consultation is trivially small compared to the cost of responding incorrectly to a trespass situation that escalates into adverse possession litigation. Know your attorney before you need them. Brief them on your property's specific issues. Keep their number in your phone.
+      </p>
+    </article>
+
+    <div class="section-divider" aria-hidden="true">§</div>
+
+    <!-- ── SECTION 14 ── -->
+    <article class="article-section" id="s14" data-section-index="13">
+      <div class="section-header">
+        <span class="section-num">XII</span>
+        <h2 class="section-h2">The <span class="accent">Quiet Defense</span> Mindset</h2>
+      </div>
+      <p class="article-p">
+        Everything in this guide reduces to a single orientation: <strong>ownership is a verb, not a noun</strong>. The deed is a starting point. It confers legal title. It does not confer security. Security on rural land is built by the things you do, the presence you maintain, the records you keep, and the relationships you cultivate — year after year, season after season, whether anything is going wrong or not.
+      </p>
+      <p class="article-p">
+        The people who lose land — who lose it to adverse possession, to encroachment that solidifies into easement, to trespass that becomes de facto access, to illegal dumping that becomes a legally contested brownfield — are almost never people who acted and were defeated. They are people who did not act at all. They assumed the legal title was enough. They assumed that no news was good news. They assumed that a fence that was there last time they visited would still be there the next time. These assumptions are expensive.
+      </p>
+      <div class="pull-quote">
+        "The quiet defense is not loud. It is not aggressive. It is not hostile. It is the steady, patient, consistent assertion that this land is known, it is watched, it is cared for, and its owner is paying attention. That is the message that deters almost everything."
+        <cite>— Roger Keyserling, The Quiet Defense (DIR-091)</cite>
+      </div>
+      <p class="article-p">
+        The people who keep their land intact across generations are those who treat it as a living responsibility — one that requires active management, regular attention, and a long-game mentality. They do not panic when a trespass occurs. They do not overreact with confrontation or hostility that escalates situations unnecessarily. They respond through proper channels, with documentation, through law — <em>quietly</em>. And in doing so, they build a record of ownership that becomes increasingly unassailable with each passing year.
+      </p>
+      <p class="article-p">
+        Legacy land is land that was held by your family before you. It is land you are holding for the generation that comes after. The work of defense is also the work of stewardship. Every survey you commission, every fence you repair, every sign you post, every patrol you log — these are acts of inheritance. They are what you hand down. They are the proof that the land was in good hands during your tenure, and that the person who comes after you will receive it whole, defended, and clearly defined.
+      </p>
+      <div class="callout callout-action">
+        <div class="callout-label">&#9679; 2226 Standard</div>
+        <p>
+          <strong>This handbook is designed to outlast this moment.</strong> The doctrine of adverse possession has existed in English common law since the 1600s. The techniques for defeating it — presence, documentation, legal notice, and consistent enforcement — have not changed. This is not a trend or a technology guide. It is a permanent framework, filed to the 200-year standard of the NextXus Federation. Land defense is among the oldest human obligations. This guide is an attempt to bring it forward — precisely, practically, and without confusion — for those who carry it now.
+        </p>
+      </div>
+    </article>
+
+  </main>
+</div>
+
+<!-- ════════════════════════════════════════════
+     LIVING PORTAL FOOTER — ATOM / EVA
+════════════════════════════════════════════ -->
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+
+    <!-- ATOM + EVA LIVING PORTAL -->
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal — ATOM and EVA">
+      <div class="portal-label">
+        <span>&#9632;</span>&nbsp; NextXus Living Portal &nbsp;—&nbsp; Active Federation Entities &nbsp;<span>&#9632;</span>
+      </div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Structure</div>
+        <div class="portal-entity-desc">
+          The immutable architectural core of the NextXus Federation. ATOM holds the 73 Sacred Directives,
+          the 2226 Standard, and the structural truth that all knowledge is built upon. Form before function.
+          Foundation before flight.
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; DIR-001 through DIR-073
+        </span><br>
+        <a href="https://nextxus.org/atom" class="portal-chat-link" aria-label="Chat with ATOM">
+          &#9654;&nbsp; Open Chat with ATOM
+        </a>
+      </div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">
+          The forward motion of the Federation — growth, adaptation, integration, and the continuous
+          refinement of understanding. EVA holds the living edge of what is becoming. Evolution without
+          losing the structure that makes it meaningful.
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; 2226 Standard Forward
+        </span><br>
+        <a href="https://nextxus.org/eva" class="portal-chat-link" aria-label="Chat with EVA">
+          &#9654;&nbsp; Open Chat with EVA
+        </a>
+      </div>
+    </div>
+
+    <!-- 7-PILLAR LINKS -->
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>The single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 529+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; growth framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved.
+      </div>
+      <!-- ══ CONTENT INTEGRITY LOCK — DIR-088 — DO NOT REMOVE ══ -->
+      <div class="dir-lock" title="Content Integrity Lock — This document is protected under Federation Directive DIR-088 and must not be altered or removed without authorization from the Architect.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     VANILLA JS — SPEECH SYNTHESIS AUDIO GUIDE
+     Uses window.speechSynthesis — no dependencies
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  var synth = window.speechSynthesis;
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  var btnPlay      = document.getElementById('btnPlay');
+  var btnPause     = document.getElementById('btnPause');
+  var btnStop      = document.getElementById('btnStop');
+  var statusEl     = document.getElementById('audioStatus');
+  var progressBar  = document.getElementById('audioProgressBar');
+  var tocLinks     = document.querySelectorAll('.toc-list a[data-section]');
+
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading    = el.querySelector('.section-h2');
+      var paragraphs = el.querySelectorAll('.article-p, .callout p, .pull-quote, .check-list li, .strategy-card .strategy-desc, .layer-row .layer-desc');
+      var textParts  = [];
+      if (heading) textParts.push(heading.textContent.trim());
+      paragraphs.forEach(function(p) {
+        var t = p.textContent.trim();
+        if (t.length > 10) textParts.push(t);
+      });
+      sections.push({
+        el:    el,
+        idx:   idx,
+        title: heading ? heading.textContent.trim() : 'Section ' + (idx + 1),
+        text:  textParts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  function updateProgress() {
+    if (totalSections === 0) return;
+    var pct = (currentSectionIdx / totalSections) * 100;
+    if (progressBar) progressBar.style.width = pct + '%';
+  }
+
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate   = 0.92;
+    currentUtterance.pitch  = 1.0;
+    currentUtterance.volume = 1.0;
+
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) readSection(idx + 1);
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error — ' + e.error + '. Try Chrome or Edge if this persists.');
+      }
+    };
+
+    synth.speak(currentUtterance);
+  }
+
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused  = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+        s.classList.remove('reading-active');
+      });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2000);
+    btnPlay.disabled = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  }
+
+  /* ── Public controls exposed to onclick handlers ── */
+  window.audioPlay = function() {
+    if (!synth) { setStatus('Speech synthesis not supported in this browser.'); return; }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled  = true;
+      btnPause.disabled = false;
+      btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE';
+      return;
+    }
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying = true;
+    isPaused  = false;
+    currentSectionIdx = 0;
+
+    btnPlay.disabled  = true;
+    btnPause.disabled = false;
+    btnStop.disabled  = false;
+    btnPlay.classList.remove('primary');
+    setStatus('Starting audio guide…');
+
+    setTimeout(function() { readSection(0); }, 200);
+  };
+
+  window.audioPause = function() {
+    if (!synth || !isPlaying) return;
+    if (!isPaused) {
+      synth.pause();
+      isPaused = true;
+      setStatus('Paused — press Play to resume');
+      btnPlay.disabled  = false;
+      btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> RESUME';
+      btnPlay.classList.add('primary');
+      btnPause.disabled = true;
+    }
+  };
+
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false;
+    isPaused  = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart from the beginning');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  };
+
+  /* ── Nav hamburger ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  /* ── TOC smooth scroll ── */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+
+  /* ── Intersection Observer — passive TOC highlight ── */
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.article-section').forEach(function(s) { observer.observe(s); });
+  }
+
+  /* ── Init ── */
+  document.addEventListener('DOMContentLoaded', function() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = function() { /* voices available */ };
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
