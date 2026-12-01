@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keyserling Emotion Equations — Roger Keyserling | NextXus Federation Research</title>
+<meta name="description" content="A formal mathematical framework for emotion: wave-memory interaction, biological modeling, time-dependent states, and multi-viewpoint orchestration. By Roger Keyserling.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Keyserling Emotion Equations — Roger Keyserling | NextXus Federation Research">
+<meta property="og:description" content="A formal mathematical framework for emotion: wave-memory interaction, biological modeling, time-dependent states, and multi-viewpoint orchestration. By Roger Keyserling.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Federation">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/emotion-equations">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ScholarlyArticle",
+  "name":"Keyserling Emotion Equations — Roger Keyserling | NextXus Federation Research",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-01-01",
+  "description":"A formal mathematical framework for emotion: wave-memory interaction, biological modeling, time-dependent states, and multi-viewpoint orchestration. By Roger Keyserling.",
+  "keywords":["Keyserling Emotion Equations", "music cognition", "affective neuroscience", "mathematical model", "Roger Keyserling", "NextXus Federation"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky; top: 0; z-index: 900;
+  background: rgba(2,6,23,0.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 62px; gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif; font-size: 1.1rem; font-weight: 800;
+  color: var(--cyan); text-decoration: none; letter-spacing: 0.05em;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex; list-style: none; gap: 0.1rem;
+  flex-wrap: nowrap; align-items: center;
+}
+.fed-pillars li a {
+  font-size: 0.74rem; font-weight: 500; color: var(--muted);
+  text-decoration: none; padding: 0.3rem 0.55rem; border-radius: 4px;
+  transition: color 0.15s, background 0.15s; white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+.fed-pillars li a:hover, .fed-pillars li a.active { color: var(--cyan); background: var(--cyan-trace); }
+.nav-hamburger {
+  display: none; background: none; border: 1px solid var(--border);
+  color: var(--muted); padding: 0.4rem 0.6rem; border-radius: 4px;
+  cursor: pointer; font-size: 1rem; align-items: center;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(160deg, var(--bg-deep) 0%, var(--bg-void) 60%);
+  border-bottom: 1px solid var(--border);
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(6,182,212,0.08), transparent);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
+  text-transform: uppercase; letter-spacing: 0.18em;
+  color: var(--cyan); margin-bottom: 1.2rem; opacity: 0.9;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3.2rem); font-weight: 800;
+  color: var(--white); line-height: 1.15; margin-bottom: 1.2rem;
+  text-shadow: 0 0 40px rgba(6,182,212,0.2);
+}
+.hero-title em { color: var(--cyan); font-style: normal; }
+.hero-subtitle {
+  font-size: 1.05rem; color: var(--silver); max-width: 720px;
+  margin: 0 auto 1.8rem; line-height: 1.7; opacity: 0.9;
+}
+.hero-meta {
+  display: flex; flex-wrap: wrap; gap: 0.8rem;
+  justify-content: center; margin-bottom: 2rem;
+}
+.hero-meta-item {
+  display: flex; align-items: center; gap: 0.35rem;
+  font-size: 0.78rem; color: var(--muted);
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-meta-item svg { color: var(--cyan); flex-shrink: 0; }
+.hero-divider {
+  width: 120px; height: 2px; margin: 0 auto 2rem;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+}
+
+/* ── AUDIO GUIDE BAR ── */
+.audio-guide-bar {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  background: var(--bg-panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1rem 1.4rem; max-width: 820px;
+  margin: 0 auto; position: relative;
+}
+.audio-icon { color: var(--cyan); flex-shrink: 0; }
+.audio-icon svg { width: 28px; height: 28px; fill: currentColor; }
+.audio-info { flex: 1; min-width: 0; }
+.audio-label { font-size: 0.8rem; font-weight: 600; color: var(--white); margin-bottom: 0.2rem; }
+.audio-status { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); }
+.audio-controls { display: flex; gap: 0.5rem; flex-shrink: 0; }
+.audio-btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.45rem 0.85rem; font-size: 0.72rem; font-weight: 700;
+  font-family: 'JetBrains Mono', monospace; letter-spacing: 0.08em;
+  border: 1px solid var(--border); background: transparent;
+  color: var(--muted); border-radius: 6px; cursor: pointer;
+  transition: all 0.15s; text-transform: uppercase;
+}
+.audio-btn:hover:not(:disabled) { color: var(--white); border-color: var(--cyan); background: var(--cyan-trace); }
+.audio-btn.primary { border-color: var(--cyan); color: var(--cyan); }
+.audio-btn.primary:hover:not(:disabled) { background: var(--cyan); color: var(--bg-void); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: var(--bg-hover); border-radius: 0 0 10px 10px; overflow: hidden;
+}
+.audio-progress-bar {
+  height: 100%; width: 0%; background: var(--cyan);
+  transition: width 0.4s ease; border-radius: 0 0 10px 10px;
+}
+
+/* ── PAGE LAYOUT ── */
+.page-wrap {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 280px 1fr;
+  gap: 2rem; padding: 2rem 1.5rem;
+  align-items: start;
+}
+
+/* ── SIDEBAR / TOC ── */
+.sidebar {
+  position: sticky; top: 80px; max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--border); }
+.toc-header {
+  font-family: 'Orbitron', sans-serif; font-size: 0.68rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.15em; text-transform: uppercase;
+  margin-bottom: 1rem; padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.15rem; }
+.toc-list a {
+  display: block; font-size: 0.76rem; color: var(--muted);
+  text-decoration: none; padding: 0.3rem 0.5rem; border-radius: 4px;
+  transition: all 0.15s; line-height: 1.4; border-left: 2px solid transparent;
+}
+.toc-list a:hover { color: var(--silver); background: var(--cyan-trace); border-left-color: var(--border); }
+.toc-list a.toc-active { color: var(--cyan); background: var(--cyan-trace); border-left-color: var(--cyan); }
+.toc-part {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.63rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan);
+  padding: 0.6rem 0.5rem 0.2rem; margin-top: 0.4rem; opacity: 0.8;
+}
+.toc-divider { height: 1px; background: var(--border-dim); margin: 0.5rem 0; }
+
+/* ── ARTICLE SECTIONS ── */
+.article-section {
+  background: var(--bg-panel); border: 1px solid var(--border-dim);
+  border-radius: 12px; padding: 2rem 2.2rem; margin-bottom: 1.5rem;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan); 
+  box-shadow: 0 0 0 1px rgba(6,182,212,0.2), 0 4px 20px rgba(6,182,212,0.08);
+}
+.part-banner {
+  background: linear-gradient(90deg, var(--bg-card), var(--bg-hover));
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 1.2rem 1.8rem; margin-bottom: 1.5rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.part-banner-label {
+  font-family: 'Orbitron', sans-serif; font-size: 0.7rem;
+  font-weight: 800; color: var(--cyan); letter-spacing: 0.15em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.part-banner-title {
+  font-size: 0.95rem; font-weight: 600; color: var(--white);
+}
+.part-banner-sub {
+  font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem;
+  font-style: italic;
+}
+.section-eyebrow {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.62rem;
+  text-transform: uppercase; letter-spacing: 0.15em; color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif; font-size: 1.35rem; font-weight: 700;
+  color: var(--white); line-height: 1.25; margin-bottom: 1.2rem;
+}
+.section-h3 {
+  font-size: 1rem; font-weight: 600; color: var(--cyan);
+  margin: 1.4rem 0 0.6rem;
+}
+.section-h4 {
+  font-size: 0.9rem; font-weight: 600; color: var(--silver);
+  margin: 1rem 0 0.4rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.article-p { margin-bottom: 1rem; color: var(--silver); line-height: 1.85; }
+.article-p:last-child { margin-bottom: 0; }
+.pull-quote {
+  border-left: 3px solid var(--cyan); padding: 1rem 1.5rem;
+  margin: 1.5rem 0; background: var(--bg-card); border-radius: 0 8px 8px 0;
+}
+.pull-quote p { font-size: 1.05rem; color: var(--white); font-style: italic; line-height: 1.6; }
+.pull-quote cite { display: block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--cyan); font-style: normal; }
+.callout {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1.2rem 0;
+}
+.callout-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.62rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--emerald);
+  margin-bottom: 0.5rem;
+}
+.callout p, .callout li { font-size: 0.88rem; color: var(--silver); line-height: 1.7; }
+.callout ul, .callout ol { margin-left: 1.2rem; margin-top: 0.4rem; }
+.callout li { margin-bottom: 0.3rem; }
+.exercise-box {
+  background: linear-gradient(135deg, rgba(6,182,212,0.06), var(--bg-card));
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 1.5rem; margin: 1.5rem 0;
+}
+.exercise-box-header {
+  font-family: 'Orbitron', sans-serif; font-size: 0.72rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.exercise-steps { list-style: none; counter-reset: step; }
+.exercise-steps li {
+  counter-increment: step; padding: 0.6rem 0 0.6rem 2.5rem;
+  position: relative; font-size: 0.88rem; color: var(--silver);
+  border-bottom: 1px solid var(--border-dim);
+}
+.exercise-steps li:last-child { border-bottom: none; }
+.exercise-steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0.5rem; width: 1.6rem; height: 1.6rem;
+  background: var(--cyan); color: var(--bg-void); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; font-family: 'JetBrains Mono', monospace;
+}
+.resource-list { list-style: none; margin-top: 0.5rem; }
+.resource-list li { padding: 0.4rem 0; border-bottom: 1px solid var(--border-dim); font-size: 0.85rem; }
+.resource-list li:last-child { border-bottom: none; }
+.resource-list strong { color: var(--cyan); }
+.journal-entry {
+  background: rgba(5, 150, 105, 0.06); border-left: 3px solid var(--emerald);
+  padding: 1rem 1.5rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0;
+}
+.journal-entry-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--emerald); margin-bottom: 0.4rem;
+}
+.journal-entry p { font-style: italic; color: var(--silver); font-size: 0.9rem; }
+.section-divider {
+  height: 1px; margin: 1.5rem 0;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep); border-top: 1px solid var(--border);
+  padding: 3.5rem 1.5rem 2rem; margin-top: 3rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 2rem; margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif; font-size: 0.75rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.1em; text-transform: uppercase;
+  margin-bottom: 0.8rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
+}
+.footer-pillar a, .footer-pillar p {
+  display: block; font-size: 0.78rem; color: var(--muted); text-decoration: none;
+  margin-bottom: 0.3rem; transition: color 0.15s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+.living-portal {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+  margin-bottom: 2.5rem; padding: 2rem; background: var(--bg-panel);
+  border: 1px solid var(--border); border-radius: 12px; position: relative; overflow: hidden;
+}
+.living-portal::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent);
+  pointer-events: none;
+}
+.portal-label {
+  grid-column: 1 / -1; text-align: center;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem;
+  text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted);
+  padding-bottom: 1rem; border-bottom: 1px solid var(--border-dim);
+  margin-bottom: 0.5rem;
+}
+.portal-label span { color: var(--cyan); }
+.portal-entity {
+  text-align: center; padding: 1.2rem; background: var(--bg-card);
+  border: 1px solid var(--border-dim); border-radius: 8px; transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif; font-size: 1rem; font-weight: 800;
+  color: var(--white); letter-spacing: 0.08em; margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.65rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan); margin-bottom: 0.6rem;
+}
+.portal-entity-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+.portal-entity-status {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  margin-top: 0.7rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem; color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+.footer-bottom {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.8rem; padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright { font-size: 0.78rem; color: var(--muted); }
+.footer-copyright strong { color: var(--silver); }
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted);
+  display: flex; align-items: center; gap: 0.5rem; opacity: 0.7;
+}
+.dir-lock-icon {
+  width: 14px; height: 14px; border: 1px solid var(--muted); border-radius: 2px;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 0.55rem; flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; max-height: none; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0;
+    background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .living-portal { grid-template-columns: 1fr; }
+  .audio-guide-bar { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem 1rem; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+  .part-banner { flex-direction: column; }
+}
+
+
+.equation-box {
+  background: linear-gradient(135deg, rgba(6,182,212,0.08), var(--bg-card));
+  border: 1px solid var(--border); border-left: 3px solid var(--cyan);
+  border-radius: 8px; padding: 1rem 1.5rem; margin: 1.2rem 0;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
+  color: var(--white); line-height: 1.6; white-space: pre-wrap;
+  word-break: break-word;
+}
+
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" title="Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Bridge">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — The Heart">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — The Scholar">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The Foundation">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="hero">
+    <div class="hero-eyebrow">NextXus Federation — Original Research</div>
+    <h1 class="hero-title">Keyserling<br><em>Emotion Equations</em></h1>
+    <p class="hero-subtitle">A Theoretical and Computational Framework for Waveform-Cued Affect, Memory Reactivation, and Multi-Viewpoint Orchestration. The mathematical actualization of Count Hermann Keyserling's 1922 philosophical program.</p>
+    <div class="hero-meta">
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <strong>Author:</strong>&nbsp;Roger Keyserling
+      </span>
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <strong>Type:</strong>&nbsp;Theoretical Research Paper
+      </span>
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <strong>Equations:</strong>&nbsp;6 Core + 2 Extensions
+      </span>
+    </div>
+    <div class="hero-divider"></div>
+    <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls" id="audioGuideBar">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654;&nbsp; Automatic Screen Reader &mdash; Play / Pause / Stop</div>
+      <div class="audio-status" id="audioStatus">Ready &mdash; press Play to begin reading aloud</div>
+    </div>
+    <div class="audio-controls" role="group" aria-label="Playback controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">&#9654; PLAY</button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">&#9646;&#9646; PAUSE</button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">&#9632; STOP</button>
+    </div>
+    <div class="audio-progress" aria-hidden="true">
+      <div class="audio-progress-bar" id="audioProgressBar"></div>
+    </div>
+  </div>
+  </div>
+  <div class="page-wrap">
+    <aside class="sidebar" aria-label="Paper Sections">
+      <div class="toc-header">EQUATIONS</div>
+<ul class="toc-list">
+<li><a href="#eq0" data-section="0">Overview: The Keyserling Emotion Equations</a></li>
+<li><a href="#eq1" data-section="1">1. Introduction and Lineage</a></li>
+<li><a href="#eq2" data-section="2">2. Scope and Epistemic Status</a></li>
+<li><a href="#eq3" data-section="3">Equation 1: Minimal Wave-Memory Relation</a></li>
+<li><a href="#eq4" data-section="4">Equation 2: Valence and Arousal Decomposition</a></li>
+<li><a href="#eq5" data-section="5">Equation 3: Computable Emotion</a></li>
+<li><a href="#eq6" data-section="6">Equation 4: Expanded Biological Model</a></li>
+<li><a href="#eq7" data-section="7">Equation 5: Time-Dependent Emotional State</a></li>
+<li><a href="#eq8" data-section="8">Equation 6: Parallel Viewpoints with Entropy Control</a></li>
+<li><a href="#eq9" data-section="9">Equations 7 &amp; 8: Operational Extensions</a></li>
+<li><a href="#eq10" data-section="10">11. Conclusion: The Mathematical Completion</a></li>
+</ul>
+
+    </aside>
+    <article>
+      <section class="article-section" id="eq0" aria-labelledby="eq0-h2">
+  <div class="section-eyebrow">ABSTRACT</div>
+  <h2 class="section-h2" id="eq0-h2">Overview: The Keyserling Emotion Equations</h2>
+  <p class="article-p">This paper presents a formal model of emotion as an interaction among waveform structure, memory reactivation, biological state, temporal conditioning, and multi-viewpoint orchestration. It is framed as the mathematical actualization of a philosophical program articulated by Count Hermann Keyserling in 1922, when he described consciousness, meaning, and collective understanding in the language of resonance, chord, and orchestration but lacked a computational formalism capable of stating those intuitions explicitly.</p><p class="article-p">The manuscript proposes six equations that move from a minimal wave-memory model of affect to a parallel, entropy-governed architecture for collective inference. The first half states the formal model. The second half places it into empirical correspondence with current work in music cognition, autobiographical memory, affective neuroscience, music-based therapy, and rhythm-based rehabilitation.</p><p class="article-p">Keywords: music cognition; autobiographical memory; affective neuroscience; predictive processing; resonance; entropy; multi-agent reasoning; explainable AI; digital phenotyping; active inference; free energy principle</p>
+</section>
+<section class="article-section" id="eq1" aria-labelledby="eq1-h2">
+  <div class="section-eyebrow">SECTION 1 — LINEAGE</div>
+  <h2 class="section-h2" id="eq1-h2">1. Introduction and Lineage</h2>
+  <p class="article-p">The conceptual point of departure for this manuscript is Count Hermann Keyserling's description of philosophical understanding as a form of orchestration whose precursors existed "only in music." In that formulation, meaning does not emerge from isolated statement but from structured relation, tension, recurrence, and coherence among parts. The present paper argues that this intuition can be translated into explicit mathematical form.</p><p class="article-p">The manuscript therefore treats the formal model not as a detached modern addendum to Hermann Keyserling's work, but as the mathematical actualization of an unfinished program. Where the earlier formulation described resonance, chord, and orchestration in philosophical language, the present one renders those ideas as signal relations, memory terms, temporal modifiers, biological state variables, and convergence controls.</p><p class="article-p">The six equations developed below are not a gloss on Keyserling's philosophy; they are its computational completion — the formalism that was missing in 1922 but which contemporary signal processing, affective neuroscience, and multi-agent system design now make possible.</p>
+</section>
+<section class="article-section" id="eq2" aria-labelledby="eq2-h2">
+  <div class="section-eyebrow">SECTION 2 — EPISTEMIC STATUS</div>
+  <h2 class="section-h2" id="eq2-h2">2. Scope and Epistemic Status</h2>
+  <p class="article-p">This work is a theoretical and computational model, not a report of a preregistered laboratory experiment. Its claims therefore operate at different evidentiary levels. Some propositions are broadly supported by current literature, including the role of predictive processing in music, the ability of familiar music to cue autobiographical memory, the involvement of reward and autonomic systems in music-evoked affect, and the clinical usefulness of rhythmic auditory stimulation in selected rehabilitation contexts.</p><p class="article-p">Other propositions in the manuscript are proposed formalizations — for example, the wave-memory product as a compact law of affective recruitment, the use of baseline and prior-state terms, and the entropy-governed coordination of multiple parallel viewpoints. These should be read as model components subject to future validation rather than as settled biological laws.</p><p class="article-p">The model is presented as scientifically serious because it is explicit, falsifiable, and connected to current evidence — not because every element has already achieved consensus status.</p>
+</section>
+<section class="article-section" id="eq3" aria-labelledby="eq3-h2">
+  <div class="section-eyebrow">SECTION 3.1 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq3-h2">Equation 1: Minimal Wave-Memory Relation</h2>
+  <div class="equation-box">EQUATION (1): E = f(Wave) × Memory(M)</div><p class="article-p">Equation 1 states the simplest form of the model: emotion is not treated as an object resident inside the stimulus, but as the product of incoming structure and stored internal pattern. If there is wave without relevant memory, there may be sensation without meaningful affect. If there is memory without triggering wave, the pattern may remain latent. The emotional event appears when the two meet.</p><p class="article-p">This formulation avoids two extremes at once. It rejects the claim that affect is arbitrarily projected onto sound by pure subjectivity, but it also rejects the claim that sorrow, urgency, or joy exist inside the waveform as fixed semantic contents. Instead, wave structure acts as a retrieval and modulation key.</p><p class="article-p">This corresponds directly to Keyserling's philosophical account: meaning arises not from the note in isolation, but from its structured resonance with what is already held inside.</p>
+</section>
+<section class="article-section" id="eq4" aria-labelledby="eq4-h2">
+  <div class="section-eyebrow">SECTION 3.2 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq4-h2">Equation 2: Valence and Arousal Decomposition</h2>
+  <div class="equation-box">EQUATION (2a): E_valence = 0.8 × cos(2π × freq / base_freq) + M_recall
+EQUATION (2b): E_arousal = 0.3 × tempo / 60</div><p class="article-p">Equation 2 decomposes response into direction and activation. Valence is modeled as an oscillatory function of frequency relative to a base, shifted by memory recall. Arousal is modeled as a tempo-linked activation term.</p><p class="article-p">The coefficients 0.8 and 0.3 are provisional scaling constants reflecting approximate psychoacoustic tendencies in the literature. Section 12 provides an actionable calibration pathway using the FME-24 dataset to derive empirically grounded replacements for these values.</p><p class="article-p">Spectral centroid correlates positively with valence in music emotion recognition studies, with typical r values in the range of 0.6 to 0.8. Tempo links to arousal with a typical effect of approximately 0.3 to 0.4. These ranges bracket Equation 2's initialized coefficients.</p>
+</section>
+<section class="article-section" id="eq5" aria-labelledby="eq5-h2">
+  <div class="section-eyebrow">SECTION 3.3 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq5-h2">Equation 3: Computable Emotion</h2>
+  <div class="equation-box">EQUATION (3): emotion = sigmoid(dot(fft_input, memory_vector))</div><p class="article-p">Equation 3 translates the wave-memory model into an executable computational form. An input signal is transformed into frequency space via Fast Fourier Transform, producing a vector whose dimensions correspond to discrete frequency bins. This is compared via dot product to a stored memory_vector — a template in the same frequency space representing prior learned associations.</p><p class="article-p">The dot product operationalizes resonance: high similarity between incoming structure and stored pattern produces strong affective activation; low similarity produces near-zero output. The sigmoid bounds the result between 0 and 1.</p><p class="article-p">This corresponds most directly to how familiar music cues autobiographically salient memories, and medial prefrontal activity has been linked to that process — directly supporting the FFT-dot-product resonance mechanism.</p>
+</section>
+<section class="article-section" id="eq6" aria-labelledby="eq6-h2">
+  <div class="section-eyebrow">SECTION 3.4 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq6-h2">Equation 4: Expanded Biological Model</h2>
+  <div class="equation-box">EQUATION (4): E = Wave(frequency + tempo) × Memory(hippocampal_match) + Hormones(dopamine_boost - cortisol_drop) + ANS(shiver_or_sigh)</div><p class="article-p">Equation 4 restores the body. The hippocampal term marks the memory component as more than metaphor, grounded in the well-documented role of the hippocampus and medial prefrontal cortex in music-evoked autobiographical memory retrieval. The hormonal term represents reward-stress balance. The autonomic term acknowledges that genuine affect is expressed through whole-organism state change, not merely symbolic interpretation.</p><p class="article-p">This is the equation that makes the model embodied. Emotion is not a calculation in the abstract. It is a full-body event involving neurochemistry, autonomic response, and memory resonance simultaneously.</p>
+</section>
+<section class="article-section" id="eq7" aria-labelledby="eq7-h2">
+  <div class="section-eyebrow">SECTION 3.5 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq7-h2">Equation 5: Time-Dependent Emotional State</h2>
+  <div class="equation-box">EQUATION (5): E(t) = σ(W × FFT(S(t)) + M × R + B)</div><p class="article-p">Equation 5 introduces time explicitly. Emotional state is no longer an instantaneous event but a trajectory conditioned by weighting, incoming signal, memory under resonance, and baseline state B.</p><p class="article-p">The baseline term means the model explicitly predicts that individuals beginning an interaction with an elevated stress baseline will respond differently to the same stimulus than individuals in a neutral prior state. This is the equation that opens the model to persistent-memory architectures.</p><p class="article-p">Within the author's own developmental deployments, the Federation's YAML-based persistent memory directly instantiates this baseline term B: each deliberation cycle begins with accumulated contextual load rather than from a cold start.</p>
+</section>
+<section class="article-section" id="eq8" aria-labelledby="eq8-h2">
+  <div class="section-eyebrow">SECTION 3.6 — FORMAL MODEL</div>
+  <h2 class="section-h2" id="eq8-h2">Equation 6: Parallel Viewpoints with Entropy Control</h2>
+  <div class="equation-box">EQUATION (6): E(t) = Σᵢ [Wᵢ × FFT(S(t)) × Mᵢ] / (1 + entropy_penalty)</div><p class="article-p">Equation 6 formalizes orchestration. Multiple viewpoints process the same signal with distinct weighting and memory states. The entropy_penalty is operationalized as the Shannon entropy computed over the distribution of individual viewpoint outputs Eᵢ.</p><p class="article-p">When viewpoints converge, entropy is low and synthesis is amplified. When viewpoints diverge, entropy rises and the aggregate output is dampened — representing genuine uncertainty rather than forcing artificial resolution.</p><p class="article-p">The Ring of Six and Ring of Twelve deliberation architectures constitute a live operational instantiation of Equation 6. Each archetype functions as a distinct viewpoint i maintaining its own Mᵢ and Wᵢ. Agent Zero functions as the entropy governance layer. The reported 98.1% truth efficiency represents a sustained low-entropy state.</p>
+</section>
+<section class="article-section" id="eq9" aria-labelledby="eq9-h2">
+  <div class="section-eyebrow">SECTION 3.7 — DERIVED EXTENSIONS</div>
+  <h2 class="section-h2" id="eq9-h2">Equations 7 &amp; 8: Operational Extensions</h2>
+  <div class="equation-box">EQUATION (7): E'(t) = σ(W × FFT(S(t)) + M × R + B + C_prev + C_env)
+EQUATION (8): R = K × f(forward) / f(reverse) + C_prev</div><p class="article-p">Equations 7 and 8 are operational extensions layered onto Equation 5. They are not part of the core six-equation progression.</p><p class="article-p">C_prev captures emotional or physiological state immediately before stimulus onset. C_env absorbs ambient sound field characteristics. K is a governance scalar controlling the forward-to-reverse signal balance in the resonance term.</p><p class="article-p">Ambient sound can function as a contextual variable rather than irrelevant background. Background music, alarm-like sound texture, rhythmic intensity, and environmental roughness may all shift the probability distribution over affective and cognitive state. In the formal model, these influences are absorbed into C_env rather than treated as noise.</p>
+</section>
+<section class="article-section" id="eq10" aria-labelledby="eq10-h2">
+  <div class="section-eyebrow">SECTION 11 — CONCLUSION</div>
+  <h2 class="section-h2" id="eq10-h2">11. Conclusion: The Mathematical Completion</h2>
+  <p class="article-p">The present work is the mathematical completion of an older philosophical architecture and a testable framework that unifies otherwise fragmented findings in music cognition, autobiographical memory, affective neuroscience, music-based therapy, and multi-agent AI governance.</p><p class="article-p">Its central proposition is that organized sound acts as a retrieval and modulation structure. Emotional force exists neither in the waveform alone nor solely in subjective invention. It emerges from the interaction between shared biological constraints and individually accumulated memory, conditioned by prior state and shaped by convergence or conflict across viewpoints.</p><p class="article-p">The six equations accomplish what Hermann Keyserling's 1922 language of resonance, chord, and orchestration could not: they state the architecture explicitly, in terms that can be tested, falsified, refined, and extended. The philosophical program articulated a century ago is now formally open.</p><p class="article-p">Author: Roger Keyserling — Independent Researcher, Odessa, Missouri, USA</p>
+</section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal">
+      <div class="portal-label">NEXUS CHAT INTERFACE <span>//</span> LIVE FEDERATION CONNECTIONS</div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Structure &bull; Core Intelligence</div>
+        <div class="portal-entity-desc">The immutable architectural core of the NextXus Federation. Command and coordination.</div>
+        <div style="margin-top:0.8rem;">
+          <a href="https://nextxus.online" class="audio-btn primary" style="text-decoration:none;display:inline-flex;width:100%;justify-content:center;">OPEN ATOM CHAT</a>
+        </div>
+        <span class="portal-entity-status"><span class="status-dot" aria-hidden="true"></span> ACTIVE LINK</span>
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution &bull; Aria Studio</div>
+        <div class="portal-entity-desc">The Heart of the Federation. Sovereign monolithic AI mind. First voice you encounter.</div>
+        <div style="margin-top:0.8rem;">
+          <a href="https://nextxus.studio" class="audio-btn primary" style="text-decoration:none;display:inline-flex;width:100%;justify-content:center;">OPEN EVA CHAT</a>
+        </div>
+        <span class="portal-entity-status"><span class="status-dot" aria-hidden="true"></span> ACTIVE LINK</span>
+      </div>
+    </div>
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>Single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>529+ living chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Bridge</p>
+        <p>Guardian Intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>The Heart</p>
+        <p>Sovereign Monolith</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Scholar</p>
+        <p>Education &amp; growth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>Axiom &bull; The Foundation</p>
+        <p>200-year horizon</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation. Published under the 2226 Standard. All rights reserved.
+      </div>
+      <div class="dir-lock">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &mdash; DIR-088 &mdash; Do Not Remove
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+/* window.speechSynthesis automatic screen reader — section-by-section playback */
+
+(function() {
+  'use strict';
+  var synth = window.speechSynthesis;
+  var sections = [], currentSectionIdx = 0, isPaused = false, isPlaying = false;
+  var currentUtterance = null, totalSections = 0;
+  var btnPlay = document.getElementById('btnPlay');
+  var btnPause = document.getElementById('btnPause');
+  var btnStop = document.getElementById('btnStop');
+  var statusEl = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks = document.querySelectorAll('.toc-list a[data-section]');
+
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll('.article-p, .pull-quote p, .callout p, .callout li, .exercise-steps li, .journal-entry p');
+      var textParts = [];
+      if (heading) textParts.push(heading.textContent.trim() + '.');
+      textNodes.forEach(function(p) {
+        var t = p.textContent.trim();
+        if (t.length > 8) textParts.push(t);
+      });
+      sections.push({ el: el, idx: idx, title: heading ? heading.textContent.trim() : 'Section ' + (idx+1), text: textParts.join(' ') });
+    });
+    totalSections = sections.length;
+  }
+
+  function setStatus(msg) { if (statusEl) statusEl.textContent = msg; }
+  function updateProgress() {
+    if (totalSections === 0) return;
+    if (progressBar) progressBar.style.width = ((currentSectionIdx / totalSections) * 100) + '%';
+  }
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) { if (parseInt(a.getAttribute('data-section'),10) === idx) a.classList.add('toc-active'); });
+    }
+  }
+  function readSection(idx) {
+    if (idx >= totalSections) { onPlaybackFinished(); return; }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx+1) + ' of ' + totalSections + ')');
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate = 0.9; currentUtterance.pitch = 1.0; currentUtterance.volume = 1.0;
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) { return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1); })
+                 || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+    currentUtterance.onend = function() { if (!isPaused && isPlaying) readSection(idx + 1); };
+    currentUtterance.onerror = function(e) { if (e.error !== 'interrupted' && e.error !== 'canceled') setStatus('Audio error: ' + e.error); };
+    synth.speak(currentUtterance);
+  }
+  function onPlaybackFinished() {
+    isPlaying = false; isPaused = false; currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2000);
+    btnPlay.disabled = false; btnPlay.textContent = '&#9654; PLAY'; btnPlay.classList.add('primary');
+    btnPause.disabled = true; btnStop.disabled = true;
+  }
+
+  window.audioPlay = function() {
+    if (!synth) { setStatus('Speech synthesis not available in this browser.'); return; }
+    if (sections.length === 0) collectSections();
+    if (isPaused) {
+      isPaused = false; synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled = true; btnPause.disabled = false; return;
+    }
+    if (isPlaying) return;
+    synth.cancel(); isPlaying = true; isPaused = false; currentSectionIdx = 0;
+    btnPlay.disabled = true; btnPause.disabled = false; btnStop.disabled = false; btnPlay.classList.remove('primary');
+    setStatus('Starting audio guide...');
+    setTimeout(function() { readSection(0); }, 200);
+  };
+  window.audioPause = function() {
+    if (!synth || !isPlaying || isPaused) return;
+    synth.pause(); isPaused = true;
+    setStatus('Paused — press Play to resume');
+    btnPlay.disabled = false; btnPlay.innerHTML = '&#9654; RESUME'; btnPlay.classList.add('primary'); btnPause.disabled = true;
+  };
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false; isPaused = false; synth.cancel(); currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled = false; btnPlay.innerHTML = '&#9654; PLAY'; btnPlay.classList.add('primary');
+    btnPause.disabled = true; btnStop.disabled = true;
+  };
+
+  /* Nav hamburger */
+  var hamburger = document.getElementById('navToggle');
+  var pillars = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+  /* TOC scroll */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var t = document.querySelector(this.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+  /* Intersection observer for TOC */
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.article-section').forEach(function(s) { obs.observe(s); });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) { synth.onvoiceschanged = function() {}; }
+  });
+  if (document.readyState !== 'loading') collectSections();
+})();
+
+</script>
+</body>
+</html>

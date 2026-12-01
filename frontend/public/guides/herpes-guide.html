@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understanding Herpes: Why Pointing Fingers Doesn't Help | NextXus Library | Roger Keyserling</title>
+<meta name="description" content="A medically grounded, stigma-dissolving guide to understanding herpes — what it is, how it spreads, and why blame is the wrong response. By Roger Keyserling. NextXus Federation Library.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Understanding Herpes: Why Pointing Fingers Doesn't Help — Roger Keyserling">
+<meta property="og:description" content="Museum-standard health reference: the complete guide to herpes — biology, transmission, stigma, disclosure, and a better way forward. NextXus Federation.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Library">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/understanding-herpes-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Understanding Herpes: Why Pointing Fingers Doesn't Help",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-13",
+  "description":"A medically grounded, stigma-dissolving guide to understanding herpes — biology, transmission, stigma, and why blame is the wrong response.",
+  "mainEntityOfPage":"https://nextxus.org/understanding-herpes-guide",
+  "keywords":["herpes","HSV-1","HSV-2","sexual health","stigma","disclosure","Roger Keyserling","NextXus","herpes education"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --amber:      #f59e0b;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(2,6,23,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  list-style: none;
+  flex-wrap: nowrap;
+}
+.fed-pillars a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+  border: 1px solid transparent;
+}
+.fed-pillars a:hover,
+.fed-pillars a.active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-color: var(--border);
+}
+.fed-pillars a.lib-active {
+  color: var(--cyan);
+  border-color: var(--cyan-dim);
+  background: var(--cyan-trace);
+}
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--cyan);
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #020617 0%, #0a0a1e 50%, #020617 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(6,182,212,0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 30% at 80% 80%, rgba(5,150,105,0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+}
+.hero-title em {
+  color: var(--cyan);
+  font-style: normal;
+}
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 680px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.hero-meta-item {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  margin: 0 auto;
+}
+
+/* ── AUDIO GUIDE ── */
+.audio-guide-bar {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  max-width: 780px;
+  margin: 2rem auto 0;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.audio-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--cyan-glow);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.audio-icon svg { width: 22px; height: 22px; fill: var(--cyan); }
+.audio-info { flex: 1; min-width: 120px; }
+.audio-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+  margin-bottom: 0.2rem;
+}
+.audio-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 320px;
+}
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+  color: var(--silver);
+}
+.audio-btn:hover { background: var(--cyan-trace); color: var(--cyan); border-color: var(--cyan-dim); }
+.audio-btn.primary { background: var(--cyan); color: var(--bg-deep); border-color: var(--cyan); font-weight: 700; }
+.audio-btn.primary:hover { background: var(--cyan-dim); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  width: 100%;
+  height: 3px;
+  background: var(--faint);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.8rem;
+}
+.audio-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--emerald));
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ── LAYOUT ── */
+.page-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+.sidebar-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.2rem; }
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.toc-list a:hover, .toc-list a.toc-active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-left-color: var(--cyan);
+}
+.toc-list a.toc-sub { padding-left: 1.2rem; font-size: 0.75rem; }
+.dir-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  color: var(--cyan);
+  display: inline-block;
+  margin-bottom: 0.4rem;
+}
+.sidebar-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-dim);
+  font-size: 0.78rem;
+}
+.sidebar-stat:last-child { border-bottom: none; }
+.sidebar-stat .label { color: var(--muted); }
+.sidebar-stat .value { color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+
+/* ── ARTICLE CONTENT ── */
+.article-main { min-width: 0; }
+.article-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+  border-radius: 12px;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan-dim);
+  box-shadow: 0 0 0 1px var(--cyan-glow), inset 0 0 40px rgba(6,182,212,0.03);
+}
+.article-section::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--cyan), transparent);
+  border-radius: 3px 0 0 3px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.article-section.reading-active::before { opacity: 1; }
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+.section-h2 .accent { color: var(--cyan); }
+
+.article-p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--silver);
+  margin-bottom: 1.1rem;
+}
+.article-p strong { color: var(--white); font-weight: 600; }
+.article-p em { color: var(--cyan); font-style: italic; }
+.article-p:last-child { margin-bottom: 0; }
+
+.article-h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 1.8rem 0 0.7rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.article-h3 .dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--cyan);
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+/* ── CALLOUT BOXES ── */
+.callout {
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.4rem 0;
+  border-left: 3px solid;
+}
+.callout-warning {
+  background: rgba(239,68,68,0.06);
+  border-color: var(--accent-red);
+}
+.callout-insight {
+  background: rgba(6,182,212,0.07);
+  border-color: var(--cyan);
+}
+.callout-liberation {
+  background: rgba(5,150,105,0.07);
+  border-color: var(--emerald);
+}
+.callout-amber {
+  background: rgba(245,158,11,0.07);
+  border-color: var(--amber);
+}
+.callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.callout-warning .callout-label { color: var(--accent-red); }
+.callout-insight .callout-label { color: var(--cyan); }
+.callout-liberation .callout-label { color: var(--emerald); }
+.callout-amber .callout-label { color: var(--amber); }
+.callout p { font-size: 0.92rem; line-height: 1.75; color: var(--silver); }
+.callout p strong { color: var(--white); }
+
+/* ── STAT CARDS ── */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  transition: border-color 0.2s, transform 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.stat-card:hover {
+  border-color: var(--cyan-dim);
+  transform: translateY(-2px);
+}
+.stat-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+.stat-number {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--cyan);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ── TRAIT / CHECK LIST ── */
+.trait-list {
+  list-style: none;
+  margin: 1rem 0 1.4rem;
+}
+.trait-list li {
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.35rem;
+  background: var(--bg-card);
+  border-radius: 6px;
+  border-left: 2px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--silver);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  transition: border-color 0.2s;
+}
+.trait-list li:hover { border-left-color: var(--cyan); }
+.trait-list li .bullet { color: var(--cyan); flex-shrink: 0; margin-top: 0.05rem; }
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--cyan);
+  background: var(--cyan-trace);
+  border-radius: 0 8px 8px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.65;
+  font-style: italic;
+}
+.pull-quote cite {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--cyan);
+}
+
+/* ── TRANSMISSION TABLE ── */
+.tx-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.88rem;
+}
+.tx-table th {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+}
+.tx-table td {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border-dim);
+  color: var(--silver);
+  vertical-align: top;
+  line-height: 1.55;
+}
+.tx-table tr:hover td { background: var(--cyan-trace); }
+.tx-table .risk-high { color: var(--accent-red); font-weight: 600; }
+.tx-table .risk-med { color: var(--amber); font-weight: 600; }
+.tx-table .risk-low { color: var(--emerald); font-weight: 600; }
+
+/* ── SECTION DIVIDER ── */
+.section-divider {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.section-divider::before, .section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 3.5rem 1.5rem 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+.footer-pillar a, .footer-pillar p {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+  transition: color 0.15s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+
+/* ── ATOM/EVA LIVING PORTAL ── */
+.living-portal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.living-portal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent);
+  pointer-events: none;
+}
+.portal-label {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.portal-label span { color: var(--cyan); }
+.portal-entity {
+  text-align: center;
+  padding: 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.portal-entity-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-bottom: 0.4rem;
+}
+.portal-entity-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--cyan);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+  transition: background 0.2s;
+}
+.portal-entity-link:hover { background: var(--cyan-trace); }
+.portal-entity-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ── FOOTER BOTTOM ── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.footer-copyright strong { color: var(--silver); }
+
+/* ── DIR LOCK ── */
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.8;
+}
+.dir-lock-icon {
+  width: 14px; height: 14px;
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; max-height: none; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; z-index: 899; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .living-portal { grid-template-columns: 1fr; }
+  .audio-guide-bar { flex-direction: column; align-items: flex-start; }
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem 1rem; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+  .tx-table { font-size: 0.78rem; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     CONTENT INTEGRITY LOCK — DIR-088 — DO NOT REMOVE
+     Document: Understanding Herpes: Why Pointing Fingers Doesn't Help
+     Author: Roger Keyserling — NextXus Federation Library
+     Registered: 2026-07-13
+════════════════════════════════════════════ -->
+
+<!-- ════════════════════════════════════════════
+     7-PILLAR FEDERATION NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo" title="NextXus Federation Core">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="The Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" class="lib-active" title="The Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Guardian Intelligence">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — The Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI Shop">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <p class="hero-eyebrow">NextXus Library &nbsp;//&nbsp; Health &amp; Human Experience &nbsp;//&nbsp; DIR-088</p>
+  <h1 class="hero-title">
+    Understanding <em>Herpes</em>:<br>Why Pointing Fingers <em>Doesn't Help</em>
+  </h1>
+  <p class="hero-subtitle">
+    A medically grounded, stigma-dissolving guide to one of the most misunderstood viruses on Earth — 
+    what it actually is, how it really spreads, and why blame is the wrong response.
+  </p>
+  <div class="hero-meta">
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      <strong>Roger Keyserling</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm2 13H10v-1c0-1.1.9-2 2-2s2 .9 2 2v1z"/></svg>
+      <strong>NextXus Library</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+      <strong>2026 &nbsp;·&nbsp; Health Education Series</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+      <strong>DIR-088 &nbsp;·&nbsp; Health &amp; Human Experience</strong>
+    </span>
+  </div>
+  <div class="hero-divider"></div>
+
+  <!-- AUDIO GUIDE BAR — window.speechSynthesis -->
+  <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls" id="audioGuideBar">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654;&nbsp; Play Audio Guide</div>
+      <div class="audio-status" id="audioStatus">Ready — press Play to hear the full article read aloud</div>
+    </div>
+    <div class="audio-controls" role="group" aria-label="Playback controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        PLAY
+      </button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        PAUSE
+      </button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h12v12H6z"/></svg>
+        STOP
+      </button>
+    </div>
+    <div class="audio-progress" aria-hidden="true">
+      <div class="audio-progress-bar" id="audioProgressBar"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+     MAIN CONTENT — 2-COLUMN LAYOUT
+════════════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar" aria-label="Table of contents and guide metadata">
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Guide Contents</div>
+      <ul class="toc-list" role="list">
+        <li><a href="#sec-intro" data-section="0">Introduction</a></li>
+        <li><a href="#sec-what" data-section="1">What Is Herpes, Actually?</a></li>
+        <li><a href="#sec-howcommon" data-section="2">How Common Is It?</a></li>
+        <li><a href="#sec-transmission" data-section="3">How Herpes Really Spreads</a></li>
+        <li><a href="#sec-symptoms" data-section="4">Symptoms &amp; Silent Carriers</a></li>
+        <li><a href="#sec-stigma" data-section="5">The Stigma Problem</a></li>
+        <li><a href="#sec-blame" data-section="6">Why Pointing Fingers Doesn't Help</a></li>
+        <li><a href="#sec-disclosure" data-section="7">Disclosure: How to Talk About It</a></li>
+        <li><a href="#sec-treatment" data-section="8">Treatment &amp; Management</a></li>
+        <li><a href="#sec-livingwell" data-section="9">Living Well With Herpes</a></li>
+        <li><a href="#sec-conclusion" data-section="10">A Better Way Forward</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="dir-badge">DIR-088</div>
+      <div class="sidebar-title">Document Metadata</div>
+      <div class="sidebar-stat">
+        <span class="label">Author</span>
+        <span class="value">R. Keyserling</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Category</span>
+        <span class="value">Health / Education</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Sections</span>
+        <span class="value">11</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Published</span>
+        <span class="value">2026-07-13</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Library</span>
+        <span class="value">nextxus.org</span>
+      </div>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Key Statistics</div>
+      <div class="sidebar-stat">
+        <span class="label">HSV-1 global prevalence</span>
+        <span class="value">67%</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">HSV-2 global prevalence</span>
+        <span class="value">11%</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Asymptomatic cases</span>
+        <span class="value">~80%</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">People who know they have it</span>
+        <span class="value">&lt;30%</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Effective antiviral reduction</span>
+        <span class="value">~50%</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ── ARTICLE ── -->
+  <main class="article-main" aria-label="Article content">
+
+    <!-- INTRO -->
+    <article class="article-section" id="sec-intro">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-h2">Introduction: <span class="accent">A Virus We Got Wrong</span></h2>
+      </div>
+      <p class="article-p">
+        Somewhere between the late-night punchlines, the scarlet-letter whispers in clinic hallways, and the dramatic TV reveals, 
+        we collectively built a story around herpes that has very little to do with what it actually is. We turned a common, manageable 
+        skin condition — one that about <strong>two out of every three people on Earth carry in some form</strong> — into a moral verdict.
+      </p>
+      <p class="article-p">
+        That story costs people enormously. It delays testing, silences disclosure, destroys otherwise good relationships, and causes 
+        more psychological harm than the virus itself ever does for most people. I've seen it. I've lived through conversations 
+        on every side of the table — as someone trying to help people navigate sexual health with honesty, and as a man who has 
+        watched stigma do more damage than any pathogen ever could.
+      </p>
+      <p class="article-p">
+        This guide is not a medical textbook. It is a <em>human document</em> — an attempt to tell the truth about herpes clearly, 
+        without shame, without agenda, and without the finger-pointing that has defined public discourse about it for 40 years. 
+        We're going to look at what it actually is biologically, why it's so wildly prevalent, how it actually spreads (which is 
+        not the way most people think), and why the instinct to find someone to blame — while deeply human — is also exactly 
+        the wrong response.
+      </p>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; Foundation Premise</div>
+        <p>Herpes is a virus. Viruses do not carry moral weight. They replicate. They spread. They are managed. 
+        What carries moral weight is <strong>how we treat each other in the presence of that biological reality</strong> — 
+        and that is where we have the most room to do better.</p>
+      </div>
+    </article>
+
+    <div class="section-divider">HSV — BIOLOGICAL REALITY</div>
+
+    <!-- WHAT IS HERPES -->
+    <article class="article-section" id="sec-what">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-h2">What Is Herpes, <span class="accent">Actually?</span></h2>
+      </div>
+      <p class="article-p">
+        The herpes simplex virus comes in two primary strains: <strong>HSV-1</strong> and <strong>HSV-2</strong>. Both belong to 
+        the same viral family (Herpesviridae), both can infect the mouth and genitals, and both are permanent once acquired — 
+        the virus integrates itself into nerve tissue (specifically the sensory nerve ganglia) and stays there for life, cycling 
+        between dormancy and occasional reactivation.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>HSV-1 — The Oral Strain (Mostly)</h3>
+      <p class="article-p">
+        HSV-1 is classically associated with cold sores — the small blisters that appear on or around the lip. <strong>Most people 
+        acquire HSV-1 in childhood</strong>, not through sexual contact, but through a kiss from a parent, sibling, or relative who 
+        carries it and is having an active (or even asymptomatic) shedding episode. This is not scandalous. It is an ordinary 
+        transmission event between people who love each other, with no one at fault.
+      </p>
+      <p class="article-p">
+        HSV-1 can also establish itself genitally — typically through oral-to-genital contact. Genital HSV-1 tends to have 
+        milder recurrences than genital HSV-2 because the oral site is the "home territory" for HSV-1; it recurs less frequently 
+        in a location that is, biologically, less natural for it.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>HSV-2 — The Genital Strain (Mostly)</h3>
+      <p class="article-p">
+        HSV-2 is primarily transmitted through genital-to-genital contact and is more commonly associated with genital herpes. 
+        It can occasionally establish orally but does so rarely. HSV-2 tends to recur more frequently than HSV-1 in genital 
+        locations — on average, people with untreated genital HSV-2 experience four to six outbreaks per year in the first year, 
+        with frequency typically declining over time.
+      </p>
+
+      <div class="callout callout-amber">
+        <div class="callout-label">&#9888; Important Distinction</div>
+        <p>
+          Having "herpes" in common conversation most often means genital herpes. But technically, most adults who get cold sores 
+          <strong>also have herpes</strong> — oral HSV-1. The cultural decision to treat these two forms of the same virus 
+          completely differently is itself a symptom of stigma, not biology. <strong>Cold sores are not better than genital herpes. 
+          They are the same family of virus with different transmission patterns.</strong>
+        </p>
+      </div>
+
+      <p class="article-p">
+        Both strains are <em>not curable</em> in the conventional sense — there is no drug that eliminates the dormant virus 
+        from the nerve ganglia. But "not curable" does not mean "devastating." It means you will carry the viral DNA in your 
+        nervous system. Most of the time, it will do absolutely nothing.
+      </p>
+    </article>
+
+    <div class="section-divider">PREVALENCE — THE NUMBERS</div>
+
+    <!-- HOW COMMON -->
+    <article class="article-section" id="sec-howcommon">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-h2">How Common <span class="accent">Is It?</span></h2>
+      </div>
+      <p class="article-p">
+        The most important single fact about herpes — and the one that should reframe every conversation about it — 
+        is the sheer scale of its prevalence. This is not a fringe diagnosis. It is a <em>majority human condition</em>.
+      </p>
+
+      <div class="stat-grid" aria-label="Herpes prevalence statistics">
+        <div class="stat-card">
+          <div class="stat-number">67%</div>
+          <div class="stat-label">of people under 50 worldwide carry HSV-1 — oral herpes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">11%</div>
+          <div class="stat-label">of people aged 15–49 worldwide carry HSV-2 — genital herpes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">~500M</div>
+          <div class="stat-label">people globally living with genital herpes (HSV-1 or HSV-2)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">&gt;80%</div>
+          <div class="stat-label">of HSV-2 carriers are unaware they have it</div>
+        </div>
+      </div>
+
+      <p class="article-p">
+        Let that second-to-last statistic sit for a moment. <strong>More than four out of five people who carry HSV-2 do not know 
+        they have it.</strong> Not because they are irresponsible. Not because they haven't been tested. But because the virus, 
+        for most people, presents with symptoms so mild, so nonspecific, or so infrequent that they are attributed to something 
+        else entirely — a friction irritation, a pimple, mild flu symptoms, nothing at all.
+      </p>
+
+      <p class="article-p">
+        This has an enormous implication for the blame question. If the vast majority of carriers don't know they're carriers, 
+        then "who gave this to whom" is almost always an unanswerable question. Someone in a transmission chain unknowingly 
+        carried a virus they had no reason to suspect they had. No deception. No recklessness. Just biology operating in the 
+        dark because our testing culture and our stigma culture have kept it there.
+      </p>
+
+      <div class="pull-quote">
+        "You are more likely to be in a room with ten people who have herpes than to be in a room with none. 
+        This is not a fringe condition. This is a near-universal human exposure pattern. 
+        The stigma is not proportional to the biology."
+        <cite>— Roger Keyserling, NextXus Library</cite>
+      </div>
+    </article>
+
+    <div class="section-divider">TRANSMISSION — HOW IT ACTUALLY SPREADS</div>
+
+    <!-- TRANSMISSION -->
+    <article class="article-section" id="sec-transmission">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-h2">How Herpes <span class="accent">Really Spreads</span></h2>
+      </div>
+      <p class="article-p">
+        Herpes spreads through <strong>direct skin-to-skin contact</strong> with an area where the virus is present — not through 
+        toilet seats, shared cups, towels, or casual physical contact like handshakes. Understanding the actual transmission 
+        mechanics is critical to both protecting yourself and accurately assessing risk, rather than operating on fear and folklore.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Asymptomatic Viral Shedding — The Real Driver</h3>
+      <p class="article-p">
+        The vast majority of herpes transmissions occur during periods of <em>asymptomatic viral shedding</em> — when the virus is 
+        actively replicating on the skin surface and is transmissible, but <strong>no visible sore or symptom is present</strong>. 
+        Carriers shed asymptomatically on 10–20% of days for HSV-2, and on a lower but still significant percentage of days for 
+        HSV-1. This means that waiting until "there's no outbreak" before having contact is a sensible precaution but not an 
+        absolute shield.
+      </p>
+
+      <table class="tx-table" aria-label="Herpes transmission route risk table">
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Virus</th>
+            <th>Risk Level</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Genital-to-genital (vaginal/anal intercourse)</td>
+            <td>HSV-2 (primarily), HSV-1</td>
+            <td class="risk-high">Higher</td>
+            <td>Higher risk without condoms; risk reduction ~30–50% with condom use</td>
+          </tr>
+          <tr>
+            <td>Oral-to-genital (oral sex)</td>
+            <td>HSV-1 (primarily), HSV-2</td>
+            <td class="risk-med">Moderate</td>
+            <td>Common route for genital HSV-1; risk during active cold sore is highest</td>
+          </tr>
+          <tr>
+            <td>Oral-to-oral (kissing)</td>
+            <td>HSV-1</td>
+            <td class="risk-high">Common</td>
+            <td>Can occur even without visible cold sore; explains childhood acquisition</td>
+          </tr>
+          <tr>
+            <td>Genital-to-oral (rare)</td>
+            <td>HSV-2</td>
+            <td class="risk-low">Lower</td>
+            <td>HSV-2 does not thrive in oral mucosa; possible but uncommon</td>
+          </tr>
+          <tr>
+            <td>Asymptomatic shedding (any route)</td>
+            <td>HSV-1 or HSV-2</td>
+            <td class="risk-med">Significant</td>
+            <td>Responsible for most transmissions; virus present without visible signs</td>
+          </tr>
+          <tr>
+            <td>Casual contact (toilet, surfaces, touch)</td>
+            <td>Neither</td>
+            <td class="risk-low">None</td>
+            <td>HSV does not survive on surfaces; not a real-world transmission route</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="article-h3"><span class="dot"></span>Factors That Influence Transmission Risk</h3>
+      <ul class="trait-list" aria-label="Risk factors for herpes transmission">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Condom / barrier use</strong> — reduces but does not eliminate risk; herpes can shed on areas not covered by condoms (inner thighs, buttocks, perineum)</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Antiviral suppressive therapy</strong> — daily antivirals (valacyclovir, acyclovir) reduce shedding by approximately 50% and lower transmission risk significantly</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Active outbreak</strong> — transmissibility is highest when sores are present; avoid direct contact during this window</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Time since infection</strong> — shedding frequency typically decreases in the years following initial infection as the immune system establishes familiarity</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Gender and anatomy</strong> — women have a higher risk of acquiring HSV-2 from an infected male partner than vice versa, due to larger exposed mucous membrane surface area</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Pre-existing HSV-1 immunity</strong> — having oral HSV-1 confers partial (not complete) protection against acquiring genital HSV-2</span>
+        </li>
+      </ul>
+    </article>
+
+    <div class="section-divider">SYMPTOMS — THE INVISIBLE REALITY</div>
+
+    <!-- SYMPTOMS -->
+    <article class="article-section" id="sec-symptoms">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-h2">Symptoms &amp; <span class="accent">Silent Carriers</span></h2>
+      </div>
+      <p class="article-p">
+        What does herpes look like? The answer, in most cases, is: <strong>nothing at all</strong>. This reality is the single 
+        largest driver of both continued transmission and unwarranted blame. People imagine herpes as something unavoidably visible. 
+        The biology disagrees.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Full Spectrum of Presentation</h3>
+      <p class="article-p">
+        <strong>Primary (first) infection:</strong> When the virus enters the body for the first time, the immune system has no 
+        prior defenses. Some people experience a dramatic primary episode — flu-like symptoms (fever, swollen lymph nodes, body 
+        aches) combined with painful sores at the site of infection, lasting 2–4 weeks. But many people have a primary episode 
+        that is so mild they never notice it. And some have no symptoms whatsoever.
+      </p>
+      <p class="article-p">
+        <strong>Recurrent outbreaks:</strong> After the primary episode, the virus retreats to nerve tissue and will reactivate 
+        periodically. A typical recurrent outbreak produces a cluster of small blisters or raw sores that heal without scarring 
+        in 7–10 days. Many people notice a prodrome — a tingling, burning, or itching sensation at the site before sores appear. 
+        This prodrome window is actually when shedding begins. Recognizing it is clinically important.
+      </p>
+      <p class="article-p">
+        <strong>Asymptomatic carriage:</strong> Roughly 80% of HSV-2 carriers have either no symptoms, symptoms too mild to 
+        attribute to herpes, or symptoms they've been incorrectly attributing to other causes (yeast infections, friction, razor 
+        burn). These individuals are still capable of transmitting the virus. This is not a moral failure. It is a biological 
+        reality that demands a different framework than blame.
+      </p>
+
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; Common Misattributions</div>
+        <p>
+          Herpes outbreaks are frequently misdiagnosed or self-misdiagnosed as: <strong>ingrown hairs, razor burn, yeast infections, 
+          bacterial vaginosis, a minor skin abrasion, pimples, or jock itch</strong>. The only reliable way to know whether 
+          symptoms are herpes is a laboratory test (PCR swab of an active lesion is gold-standard; blood antibody tests have 
+          significant false-positive and false-negative rates and should be interpreted carefully).
+        </p>
+      </div>
+
+      <h3 class="article-h3"><span class="dot"></span>Triggers for Reactivation</h3>
+      <p class="article-p">
+        Outbreaks tend not to appear randomly — they are often triggered by physiological stressors that temporarily suppress 
+        immune surveillance:
+      </p>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span>Physical illness (particularly fever — hence the old name "fever blisters")</span></li>
+        <li><span class="bullet">&#9656;</span><span>Psychological stress and emotional upheaval</span></li>
+        <li><span class="bullet">&#9656;</span><span>Sleep deprivation and physical exhaustion</span></li>
+        <li><span class="bullet">&#9656;</span><span>Hormonal fluctuations (menstrual cycle timing is a consistent trigger for many women)</span></li>
+        <li><span class="bullet">&#9656;</span><span>Sun exposure and UV radiation (particularly relevant for oral HSV-1)</span></li>
+        <li><span class="bullet">&#9656;</span><span>Immunosuppressive medications or conditions</span></li>
+        <li><span class="bullet">&#9656;</span><span>Local trauma (skin irritation, friction, surgical procedures near nerve territory)</span></li>
+      </ul>
+    </article>
+
+    <div class="section-divider">STIGMA — WHERE THE REAL DAMAGE LIVES</div>
+
+    <!-- STIGMA -->
+    <article class="article-section" id="sec-stigma">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-h2">The <span class="accent">Stigma Problem</span></h2>
+      </div>
+      <p class="article-p">
+        There is no medical reason why genital herpes should carry more social weight than oral herpes. The two conditions are 
+        caused by closely related strains of the same virus. Yet society has built an elaborate architecture of shame around one 
+        and normalized the other to the point where many people who have cold sores would be offended at the suggestion that 
+        they have "herpes."
+      </p>
+      <p class="article-p">
+        Where does this asymmetry come from? Largely from the late 1970s and 1980s, when a confluence of cultural forces — 
+        the sexual revolution, the AIDS epidemic, a conservative backlash, and pharmaceutical marketing (Zovirax was approved 
+        in 1982) — created a climate in which genital herpes became a symbol for sexual "excess" and its consequences. 
+        The stigma was, from the beginning, a moral narrative draped over a biological fact.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>What Stigma Actually Does</h3>
+      <p class="article-p">
+        The measurable consequences of herpes stigma are severe and well-documented:
+      </p>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Delayed testing:</strong> People avoid getting tested because a positive result is psychologically devastating in a way that the biological reality doesn't warrant. The test-avoidance keeps transmission chains invisible.</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Non-disclosure:</strong> Fear of rejection, judgment, and loss of a relationship causes many carriers to avoid disclosing — which is both unfair to partners and ultimately more isolating than an honest conversation.</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Psychological harm disproportionate to medical harm:</strong> Studies consistently show that psychological distress following diagnosis (depression, shame, anxiety, relationship problems) is more clinically significant than the physical symptoms for most patients.</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Relationship destruction:</strong> Herpes diagnoses destroy otherwise functional, loving relationships — not because the biology demands it, but because the cultural narrative says it should.</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Medical access avoidance:</strong> People avoid gynecological and sexual health appointments because they fear a positive result and the conversation that follows. This delays diagnosis of other, more medically serious conditions.</span></li>
+      </ul>
+
+      <div class="callout callout-liberation">
+        <div class="callout-label">&#10003; Proportionality Check</div>
+        <p>
+          For most immunocompetent adults, genital herpes is a recurring skin condition with manageable symptoms, no long-term 
+          systemic health consequences, and excellent pharmacological suppression options. It does not affect fertility, it does 
+          not shorten life expectancy, and it does not define what kind of person you are. <strong>The stigma is dramatically 
+          disproportionate to the medical reality.</strong>
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">THE BLAME QUESTION</div>
+
+    <!-- BLAME / WHY POINTING FINGERS -->
+    <article class="article-section" id="sec-blame">
+      <div class="section-header">
+        <span class="section-num">07</span>
+        <h2 class="section-h2">Why Pointing Fingers <span class="accent">Doesn't Help</span></h2>
+      </div>
+      <p class="article-p">
+        When someone receives a herpes diagnosis, particularly in the context of a relationship, the first question is almost 
+        always some version of: <em>"Who did this to me?"</em> This question is human and understandable. It seeks narrative 
+        clarity, a causal chain, a responsible party. And it almost never produces useful answers.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Epidemiological Reality of "Who Gave This to Whom"</h3>
+      <p class="article-p">
+        Given that the majority of carriers don't know they carry the virus, and that the virus can be transmitted weeks, 
+        months, or even years before either party is aware, tracing origin in any specific relationship is <strong>medically 
+        nearly impossible</strong>. Blood tests can detect antibodies but cannot tell you when you were infected, who infected 
+        you, or how long you've carried the virus. A diagnosis in a relationship does not mean the partner who tested positive 
+        was infected by the other. It does not mean infidelity. It does not mean negligence.
+      </p>
+      <p class="article-p">
+        In long-term relationships particularly, one partner may have carried HSV-2 for years without knowing it, shedding 
+        asymptomatically, while the other partner's immune system kept any acquired virus below the threshold of triggering 
+        an outbreak — until something changed. A stressful period. An illness. A hormonal shift. And suddenly, after years 
+        of monogamy, someone gets their first visible outbreak. The biology of this is routine. The relationship consequences, 
+        driven by blame, are not.
+      </p>
+
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; The False Accusation Pattern</div>
+        <p>
+          One of the most painful herpes-related relationship ruptures occurs when Person A gets a diagnosis after years with 
+          Person B and assumes Person B either cheated or deliberately withheld a known diagnosis. In many of these cases, 
+          <strong>Person B genuinely had no idea they were a carrier</strong>. The accusation inflicts devastating harm on 
+          an innocent person. It also destroys the trust infrastructure of the relationship at exactly the moment when 
+          honest conversation would serve both people far better.
+        </p>
+      </div>
+
+      <h3 class="article-h3"><span class="dot"></span>What Blame Produces vs. What Communication Produces</h3>
+      <p class="article-p">
+        <strong>Blame produces:</strong> defensiveness, denial, counter-accusation, shame spirals, relationship rupture, 
+        legal threats, isolation, and continued ignorance of transmission facts in both parties.
+      </p>
+      <p class="article-p">
+        <strong>Honest, non-blame conversation produces:</strong> shared information, coordinated management (both partners 
+        getting tested, understanding options, discussing antiviral strategies), maintained intimacy, and the kind of 
+        trust that actually protects a relationship long-term.
+      </p>
+      <p class="article-p">
+        None of this is to say that knowing a partner's status doesn't matter — it absolutely does. Intentional non-disclosure 
+        of a known diagnosis before sexual contact is a genuine ethical violation. In many jurisdictions it has legal 
+        consequences. <strong>The problem is not holding people accountable for deliberate deception. The problem is applying 
+        a blame framework to situations where neither party did anything wrong — which is the majority of cases.</strong>
+      </p>
+
+      <div class="pull-quote">
+        "When you point your finger at someone for giving you herpes, there's a good chance you're pointing at someone 
+        who didn't know they had it, who got it from someone else who didn't know they had it, 
+        going back further than either of you could trace. Biology doesn't care about blame. 
+        But the people in front of you do."
+        <cite>— Roger Keyserling, NextXus Library</cite>
+      </div>
+    </article>
+
+    <div class="section-divider">DISCLOSURE — HONESTY AS CARE</div>
+
+    <!-- DISCLOSURE -->
+    <article class="article-section" id="sec-disclosure">
+      <div class="section-header">
+        <span class="section-num">08</span>
+        <h2 class="section-h2">Disclosure: <span class="accent">How to Talk About It</span></h2>
+      </div>
+      <p class="article-p">
+        Disclosing a herpes diagnosis to a current or potential sexual partner is one of the hardest conversations many people 
+        will have. The fear is real — rejection is real — and the stakes feel enormous. But disclosure done well is also one 
+        of the most fundamentally respectful acts one person can offer another. It says: <em>I value your autonomy enough 
+        to give you accurate information so you can make an informed choice.</em>
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Before You Disclose: Understand the Facts Yourself</h3>
+      <p class="article-p">
+        The best disclosures come from people who have already processed the diagnosis, understand the actual risk profile 
+        of what they're disclosing, and can speak from a place of knowledge rather than shame. If you're in a shame spiral, 
+        do some reading first. Talk to a counselor if you can. Know what you're saying before you say it, because how you 
+        say it will shape how the other person receives it.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Practical Disclosure Guidance</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Choose a neutral, private, unhurried moment</strong> — not immediately before intimacy (which can feel coercive) and not in a public space (which can feel humiliating)</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Be direct and calm</strong> — "I want to tell you something about my health that's relevant to us" is a good opener; don't build up so much preamble that the other person is already frightened</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Give them accurate information</strong> — share the actual risk profile; let them know about antiviral options, condom use, avoiding contact during outbreaks, and the statistical realities</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Give them time and space to process</strong> — don't demand an immediate response; allow them to ask questions, sit with the information, and return to the conversation</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Prepare for both outcomes gracefully</strong> — a person who says no after disclosure is making an informed autonomous choice that deserves respect, not pressure or shame</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Frame it as information, not confession</strong> — you are sharing health data, not confessing a moral failing; language matters; "I have herpes" is cleaner and more dignified than an apology-laden approach</span></li>
+      </ul>
+
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; The Disclosure Paradox</div>
+        <p>
+          Many people who have lived with herpes for years report that disclosure, once they got through it, was far less 
+          catastrophic than anticipated — and that partners who responded with kindness and maturity were exactly the people 
+          worth being with. The partners who responded with cruelty or contempt revealed something important about themselves. 
+          <strong>Disclosure is a filter. It filters for the people who can meet you in truth.</strong>
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">TREATMENT — WHAT ACTUALLY WORKS</div>
+
+    <!-- TREATMENT -->
+    <article class="article-section" id="sec-treatment">
+      <div class="section-header">
+        <span class="section-num">09</span>
+        <h2 class="section-h2">Treatment &amp; <span class="accent">Management</span></h2>
+      </div>
+      <p class="article-p">
+        While there is no cure that eliminates dormant HSV from nerve tissue, herpes is one of the most effectively 
+        managed viral conditions in medicine. The antiviral pharmacological tools available are safe, inexpensive 
+        (generically), and remarkably effective.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Antiviral Medications</h3>
+      <p class="article-p">
+        Three antivirals are the current standard of care — all work by inhibiting viral DNA replication, preventing 
+        the virus from multiplying effectively during an active replication cycle:
+      </p>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Acyclovir (Zovirax)</strong> — the original antiviral, oral or topical; effective but requires more frequent dosing (3–5 times daily for treatment)</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Valacyclovir (Valtrex)</strong> — prodrug of acyclovir; better oral bioavailability; simpler dosing (once or twice daily for suppression); the most commonly prescribed for long-term suppressive therapy</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Famciclovir (Famvir)</strong> — alternative for those who don't respond well to valacyclovir; similar efficacy profile</span></li>
+      </ul>
+
+      <h3 class="article-h3"><span class="dot"></span>Two Treatment Strategies</h3>
+      <p class="article-p">
+        <strong>Episodic therapy:</strong> Taking antivirals only at the first sign of an outbreak (prodrome or lesion). 
+        This shortens outbreak duration and severity but does not substantially reduce shedding between outbreaks.
+      </p>
+      <p class="article-p">
+        <strong>Suppressive therapy:</strong> Taking a daily antiviral regardless of symptoms. This approach reduces 
+        the frequency of outbreaks by about 70–80%, reduces asymptomatic shedding by approximately 50%, and significantly 
+        lowers transmission risk to uninfected partners. The PARTNERS study (valacyclovir) demonstrated a 48% reduction 
+        in transmission risk to susceptible partners. For people in serodiscordant relationships (one partner positive, 
+        one negative), suppressive therapy combined with condom use is the standard recommendation.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Beyond Medication</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Trigger management:</strong> Identifying and mitigating personal triggers (stress, sleep deprivation, specific foods high in arginine, sun exposure) can meaningfully reduce outbreak frequency without medication</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Immune system support:</strong> Regular sleep, balanced nutrition, moderate exercise, and stress management all reduce the immunosuppressive conditions that allow reactivation</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Topical relief during outbreaks:</strong> Cool compresses, loose clothing, and avoidance of tight synthetic fabrics reduce discomfort; avoid popping or scratching lesions to prevent secondary bacterial infection</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Psychological support:</strong> Therapy, counseling, or peer support groups (ASHA, H-Opp, and similar organizations) address the psychological component that often dwarfs the physical one</span></li>
+      </ul>
+
+      <div class="callout callout-liberation">
+        <div class="callout-label">&#10003; Prognosis Reality</div>
+        <p>
+          For the vast majority of people, herpes becomes a minor background condition within a few years of diagnosis — 
+          outbreaks become less frequent, less severe, and the psychological adjustment follows as knowledge replaces fear. 
+          Many people with herpes report that they think about it rarely, that it does not define their relationships, 
+          and that with appropriate management and communication, it has had minimal impact on their quality of life. 
+          <strong>This is the most common outcome. It is simply not the story that gets told.</strong>
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">LIVING WELL — THE FULLER PICTURE</div>
+
+    <!-- LIVING WELL -->
+    <article class="article-section" id="sec-livingwell">
+      <div class="section-header">
+        <span class="section-num">10</span>
+        <h2 class="section-h2">Living Well <span class="accent">With Herpes</span></h2>
+      </div>
+      <p class="article-p">
+        Receiving a herpes diagnosis often feels, in the first days and weeks, like a permanent alteration of identity — 
+        a before and an after. This psychological experience is real and it deserves acknowledgment. What is equally real, 
+        and equally worth acknowledging, is that this feeling passes for most people, and that the life waiting on the other 
+        side of the initial grief is largely the same life.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Adjustment Arc</h3>
+      <p class="article-p">
+        Research on psychosocial adjustment after herpes diagnosis consistently shows a predictable arc: acute distress 
+        in the first weeks, followed by gradual normalization as the individual develops practical knowledge, experiences 
+        that herpes does not automatically destroy relationships, and builds a framework for managing it. The people who 
+        adjust best tend to be those who:
+      </p>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span>Seek accurate information early rather than relying on stigma-laden cultural narratives</span></li>
+        <li><span class="bullet">&#9656;</span><span>Have or find at least one person they can speak to honestly about the diagnosis</span></li>
+        <li><span class="bullet">&#9656;</span><span>Reframe the diagnosis from "I am now damaged" to "I am now managing a common virus"</span></li>
+        <li><span class="bullet">&#9656;</span><span>Recognize that disclosure conversations, while hard, also function as quality filters for partners worth having</span></li>
+        <li><span class="bullet">&#9656;</span><span>Decline to internalize the moral narrative that stigma tries to impose</span></li>
+      </ul>
+
+      <h3 class="article-h3"><span class="dot"></span>Relationships, Intimacy, and Long-Term Partnership</h3>
+      <p class="article-p">
+        People with herpes have fulfilling intimate relationships, get married, have children naturally (with appropriate 
+        obstetric management for neonatal herpes prevention), and maintain active, joyful sexual lives. None of these 
+        things are foreclosed by the diagnosis. What is required is honest communication — which, it turns out, is the 
+        same thing required for any healthy relationship, with or without herpes in the picture.
+      </p>
+      <p class="article-p">
+        For serodiscordant couples (one partner positive, one negative), the combination of suppressive antiviral therapy, 
+        barrier methods, and avoidance of contact during outbreaks provides a strong risk-mitigation framework that many 
+        couples maintain successfully for years, with the negative partner never acquiring the virus. This is a livable 
+        reality, not an unworkable one.
+      </p>
+
+      <div class="pull-quote">
+        "A condition does not determine your worth. It does not determine what you deserve. 
+        It does not determine the depth of love you are capable of giving or receiving. 
+        It is a fact about your body — no more morally significant than your blood type."
+        <cite>— Roger Keyserling, NextXus Library</cite>
+      </div>
+    </article>
+
+    <div class="section-divider">CONCLUSION — A BETTER WAY FORWARD</div>
+
+    <!-- CONCLUSION -->
+    <article class="article-section" id="sec-conclusion">
+      <div class="section-header">
+        <span class="section-num">11</span>
+        <h2 class="section-h2">A <span class="accent">Better Way Forward</span></h2>
+      </div>
+      <p class="article-p">
+        We have the information we need to treat herpes — and each other — far more humanely than we currently do. 
+        The barrier has never been scientific knowledge; the barrier is cultural narrative. And cultural narratives, 
+        unlike viruses, can actually be cured.
+      </p>
+      <p class="article-p">
+        A better way forward looks like this: We normalize testing as part of routine sexual health care — not as 
+        a punitive measure but as information-gathering that serves everyone. We teach people what herpes actually is 
+        before they encounter it in a high-stakes emotional moment. We retire the moral overlay and treat it as the 
+        skin condition it is for most people. We replace blame with conversation. We replace shame with competence.
+      </p>
+      <p class="article-p">
+        None of this erases the difficulty of disclosure. None of it removes the legitimate concern about transmission. 
+        None of it says "therefore, no precautions are necessary." What it does do is put the precautions in the hands 
+        of people who have accurate information, rather than in the hands of people operating from fear and stigma — 
+        which has never, in any domain of public health, produced better outcomes.
+      </p>
+
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; The Summary</div>
+        <p>
+          Herpes is a common, manageable, biologically ordinary viral condition carried by a majority of the human population 
+          in some form. It spreads largely asymptomatically, from people who don't know they have it, to people who won't know 
+          they received it, in a chain that blame cannot trace and shame cannot stop. The most effective responses to herpes — 
+          testing, communication, management, compassion — all require replacing the blame framework with an information 
+          framework. <strong>Pointing fingers doesn't help the person you're pointing at. It doesn't help you. And it 
+          doesn't slow the virus by a single day.</strong> What helps is truth, spoken kindly, acted on responsibly.
+        </p>
+      </div>
+
+      <p class="article-p">
+        If you've just been diagnosed, give yourself grace. The first weeks are the hardest. Get the facts from a clinician 
+        who treats herpes routinely (they will be far less dramatic than the internet). Find a community of people who 
+        have walked this road. And trust that the shape of your life — its capacity for love, connection, honesty, 
+        and meaning — has not changed because of this. 
+      </p>
+      <p class="article-p">
+        You are not what a virus says you are.
+      </p>
+    </article>
+
+  </main>
+</div>
+
+<!-- ════════════════════════════════════════════
+     FOOTER — UNIFIED ATOM/EVA LIVING PORTAL
+════════════════════════════════════════════ -->
+<footer class="federation-footer" aria-label="NextXus Federation Footer">
+  <div class="footer-inner">
+
+    <!-- ATOM / EVA LIVING PORTAL -->
+    <div class="living-portal" aria-label="ATOM and EVA living portal">
+      <div class="portal-label"><span>ATOM</span> &amp; <span>EVA</span> &mdash; The Living Portal &mdash; Federation Intelligence Network</div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Foundation</div>
+        <div class="portal-entity-desc">
+          The immovable core of the Federation — truth, structure, and the permanent record. ATOM holds the architectural 
+          memory of everything that has been built, ratified, and understood. The ground beneath all Federation knowledge.
+        </div>
+        <a href="https://nextxus.online" class="portal-entity-link">nextxus.online</a>
+        <br>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; DIR-001 through DIR-088
+        </span>
+      </div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">
+          The forward motion of the Federation — growth, adaptation, integration, and the continuous refinement of 
+          understanding. EVA holds the living edge of what is becoming. Evolution without losing the structure that 
+          makes it meaningful.
+        </div>
+        <a href="https://nextxus.studio" class="portal-entity-link">nextxus.studio</a>
+        <br>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; 2226 Standard Forward
+        </span>
+      </div>
+    </div>
+
+    <!-- 7-PILLAR LINKS -->
+    <div class="footer-pillars" aria-label="Federation pillar links">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>The single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 530+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; growth framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved. &nbsp;&middot;&nbsp;
+        <a href="https://nextxus.org" style="color:var(--muted);text-decoration:none;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--muted)'">NextXus Library</a>
+      </div>
+      <!-- CONTENT INTEGRITY LOCK — DIR-088 — DO NOT REMOVE -->
+      <div class="dir-lock" title="Content Integrity Lock — This content is protected under Federation Directive DIR-088 and must not be removed or altered without authorization.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     VANILLA JS — SPEECH SYNTHESIS AUDIO GUIDE
+     Implements window.speechSynthesis
+     Play · Pause · Stop · Section Highlight
+     No dependencies. Pure Web Speech API.
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── State ── */
+  var synth = window.speechSynthesis;
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  /* ── DOM refs ── */
+  var btnPlay     = document.getElementById('btnPlay');
+  var btnPause    = document.getElementById('btnPause');
+  var btnStop     = document.getElementById('btnStop');
+  var statusEl    = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks    = document.querySelectorAll('.toc-list a[data-section]');
+
+  /* ── Collect section text ── */
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll('.article-p, .callout p, .pull-quote, .trait-list li');
+      var parts = [];
+      if (heading) parts.push(heading.textContent.replace(/\s+/g, ' ').trim());
+      textNodes.forEach(function(node) {
+        var t = node.textContent.replace(/\s+/g, ' ').trim();
+        if (t.length > 12) parts.push(t);
+      });
+      sections.push({
+        el: el,
+        idx: idx,
+        title: heading ? heading.textContent.replace(/\s+/g, ' ').trim() : ('Section ' + (idx + 1)),
+        text: parts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  function updateProgress() {
+    if (!totalSections || !progressBar) return;
+    progressBar.style.width = ((currentSectionIdx / totalSections) * 100) + '%';
+  }
+
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate  = 0.91;
+    currentUtterance.pitch = 1.0;
+    currentUtterance.volume = 1.0;
+
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) readSection(idx + 1);
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error: ' + e.error + '. Try Chrome or Edge for best compatibility.');
+      }
+    };
+    synth.speak(currentUtterance);
+  }
+
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused  = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+        s.classList.remove('reading-active');
+      });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2500);
+    btnPlay.disabled = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  }
+
+  /* ── Public API — called by onclick handlers ── */
+  window.audioPlay = function() {
+    if (!synth) {
+      setStatus('Speech synthesis not supported in this browser.');
+      return;
+    }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled  = true;
+      btnPause.disabled = false;
+      btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE';
+      return;
+    }
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying = true;
+    isPaused  = false;
+    currentSectionIdx = 0;
+
+    btnPlay.disabled  = true;
+    btnPause.disabled = false;
+    btnStop.disabled  = false;
+    btnPlay.classList.remove('primary');
+    setStatus('Starting audio guide…');
+
+    setTimeout(function() { readSection(0); }, 220);
+  };
+
+  window.audioPause = function() {
+    if (!synth || !isPlaying || isPaused) return;
+    synth.pause();
+    isPaused = true;
+    setStatus('Paused — press Play to resume');
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> RESUME';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+  };
+
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false;
+    isPaused  = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  };
+
+  /* ── Nav hamburger ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var open = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* ── TOC smooth scroll ── */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── IntersectionObserver for TOC highlight ── */
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.article-section').forEach(function(s) { observer.observe(s); });
+  }
+
+  /* ── Init ── */
+  function init() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = function() { /* voices ready */ };
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+</script>
+
+</body>
+</html>

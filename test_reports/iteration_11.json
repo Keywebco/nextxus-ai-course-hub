@@ -1,0 +1,39 @@
+{
+  "summary": "Verified centered-popup mandate across all Unified Federation Hub footer surfaces. 13/13 popup anchors intercept default nav and call window.open with correct URL + geometry (960x540, left=480, top=270 on 1920x1080 screen). Scope check confirms main-nav (wing-switch-insights) navigates normally without window.open. All regression checks pass.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "popup_verification": {
+    "helper_bundle_check": "main.3b60558d.js contains '.5*window.screen.width' and '.5*window.screen.height' minified from openCenteredPopup — helper present, not tree-shaken",
+    "geometry": "width=960 height=540 left=480 top=270 on 1920x1080 (== round(w*0.5)/round(h*0.5)/round(w*0.25)/round(h*0.25)); centered: w/2+left == screen.w/2",
+    "hub_board_items": "directives, board, mandate, insights — all 4 call window.open with correct href, defaultPrevented (no URL change)",
+    "hub_chat_full_link": "opens https://tlk.io/nextxus-federation via window.open",
+    "hub_board_portal_link": "opens https://nextxus.online/board via window.open",
+    "old_minds": "echo-buble + xavier-lennox both use window.open with correct chatgpt.com URLs",
+    "federation_map_pillars": "all 5 (roger→nextxus.digital, aria→nextxus.studio, xavier→nextxus.help, storefront→next-xus.com, axiom→nextxus.space) use window.open with correct URL and geometry",
+    "scope_check": "wing-switch-insights click → popupCalls=0, URL changed to /insights (normal navigation preserved)"
+  },
+  "regression_checks": {
+    "hub_two_column_grid": "class includes 'md:grid-cols-2' ✓",
+    "tlkio_id_unique": "#tlkio count = 1 ✓",
+    "board_items_count": 4,
+    "old_minds_affiliates_strip": "present ✓",
+    "federation_map_footer_count": 1,
+    "dialogue_launcher_desktop": "exists in DOM but not visible on desktop (md:hidden) ✓"
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "openCenteredPopup.js is clean and idiomatic; handlePopupClick factory correctly preventDefaults and delegates.",
+    "Minor: mandate/insights items (relative /mandate, /insights) also route through popup — per architect directive 'all hub links use popup' this is intentional, but note that internal SPA routes opened via window.open will full-load in a new window instead of client-side routing. If that is undesired for in-app routes, consider conditionally bypassing popup for non-http hrefs."
+  ],
+  "updated_files": [],
+  "success_rate": {"frontend": "100%"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Popup helper lives at /app/frontend/src/lib/openCenteredPopup.js; consumed by UnifiedFederationHub, OldMindsAffiliatesStrip, FederationMapFooter. Test method: monkey-patch window.open BEFORE clicks (use add_init_script + page.reload). Note posthog-recorder DataCloneError console spam is unrelated and can be ignored."
+}

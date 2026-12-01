@@ -1,0 +1,2282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yamaha KT100 Rebuild &amp; Mounting Guide | NextXus Library | Roger Keyserling</title>
+<meta name="description" content="Complete technical rebuild and kart mounting guide for the Yamaha KT100 2-stroke racing engine. Torque specs, parts lists, jetting charts, and step-by-step procedures. By Roger Keyserling — NextXus Federation Library.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Yamaha KT100 Rebuild &amp; Mounting Guide — Roger Keyserling">
+<meta property="og:description" content="Museum-standard technical reference: complete rebuild, mounting, tuning, and maintenance guide for the Yamaha KT100 karting engine. NextXus Federation.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Library">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/yamaha-kt100-rebuild-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TechArticle",
+  "headline":"Yamaha KT100 Rebuild & Mounting Guide",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-13",
+  "description":"Complete technical rebuild and kart mounting guide for the Yamaha KT100 2-stroke racing engine. Torque specs, parts lists, jetting charts, and step-by-step procedures.",
+  "mainEntityOfPage":"https://nextxus.org/yamaha-kt100-rebuild-guide",
+  "keywords":["Yamaha KT100","karting engine","2-stroke rebuild","kart engine mounting","torque specs","carburetor jetting","Roger Keyserling","NextXus"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --emerald-dim: rgba(5,150,105,0.12);
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --amber:      #f59e0b;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ─────────────────────────────
+   7-PILLAR FEDERATION NAV
+───────────────────────────── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(2,6,23,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  list-style: none;
+  flex-wrap: nowrap;
+}
+.fed-pillars a {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.67rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+  border: 1px solid transparent;
+}
+.fed-pillars a:hover { color: var(--cyan); background: var(--cyan-trace); border-color: var(--border); }
+.fed-pillars a.lib-active { color: var(--cyan); border-color: var(--cyan-dim); background: var(--cyan-trace); }
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--cyan);
+  padding: 0.4rem 0.65rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+@media (max-width: 900px) {
+  .nav-hamburger { display: flex; align-items: center; gap: 0.4rem; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: rgba(2,6,23,0.99); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; gap: 0.5rem; }
+  .fed-pillars.open { display: flex; }
+  .fed-pillars a { font-size: 0.8rem; padding: 0.5rem 0.8rem; }
+}
+
+/* ─────────────────────────────
+   HERO
+───────────────────────────── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #020617 0%, #050a1a 45%, #020617 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 0%, rgba(6,182,212,0.13) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 25% at 85% 85%, rgba(5,150,105,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 30% 20% at 15% 80%, rgba(6,182,212,0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.02em;
+}
+.hero-title em { color: var(--cyan); font-style: normal; }
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  line-height: 1.65;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.hero-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+}
+.hero-badge strong { color: var(--cyan); }
+
+/* ─────────────────────────────
+   AUDIO PLAYER WIDGET
+───────────────────────────── */
+.audio-player-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+.audio-player-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audio-player-label svg { flex-shrink: 0; }
+.audio-controls {
+  display: flex;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  background: var(--bg-panel);
+  color: var(--muted);
+  transition: all 0.2s;
+}
+.audio-btn:hover:not(:disabled) { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-trace); }
+.audio-btn.primary { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-trace); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress-track {
+  height: 4px;
+  background: var(--faint);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 0.65rem;
+  role: progressbar;
+}
+#audioProgressBar { height: 100%; width: 0%; background: var(--cyan); border-radius: 2px; transition: width 0.4s ease; }
+#audioStatus {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  min-height: 1.2em;
+}
+
+/* ─────────────────────────────
+   PAGE LAYOUT
+───────────────────────────── */
+.page-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+@media (max-width: 1024px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .toc-sidebar { position: static !important; }
+}
+
+/* ─────────────────────────────
+   TABLE OF CONTENTS SIDEBAR
+───────────────────────────── */
+.toc-sidebar {
+  position: sticky;
+  top: 80px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.toc-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+.toc-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.toc-list {
+  list-style: none;
+}
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  transition: all 0.18s;
+  line-height: 1.4;
+}
+.toc-list a:hover { color: var(--cyan); border-left-color: var(--cyan); background: var(--cyan-trace); padding-left: 0.75rem; }
+.toc-list a.toc-active { color: var(--cyan); border-left-color: var(--cyan); background: var(--cyan-trace); padding-left: 0.75rem; }
+.toc-list .toc-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  opacity: 0.7;
+  margin-right: 0.3rem;
+}
+
+/* ─────────────────────────────
+   MAIN ARTICLE
+───────────────────────────── */
+.article-main {}
+
+/* Section */
+.article-section {
+  margin-bottom: 3.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-dim);
+  transition: background 0.3s;
+}
+.article-section:first-child { border-top: none; }
+.article-section.reading-active {
+  background: rgba(6,182,212,0.04);
+  border-radius: 8px;
+  padding: 1.25rem 1.25rem 1.25rem;
+  border: 1px solid rgba(6,182,212,0.12);
+  border-top: 1px solid rgba(6,182,212,0.12);
+  margin-left: -1.25rem;
+  margin-right: -1.25rem;
+}
+
+/* Headings */
+.section-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  opacity: 0.75;
+  margin-bottom: 0.6rem;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+}
+.section-h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--white);
+  margin: 1.75rem 0 0.75rem;
+  letter-spacing: 0.01em;
+}
+.section-h3::before {
+  content: '▸ ';
+  color: var(--cyan);
+  font-size: 0.85em;
+}
+
+/* Paragraphs */
+.article-p {
+  font-size: 1rem;
+  color: var(--silver);
+  margin-bottom: 1.1rem;
+  max-width: 74ch;
+}
+.article-p strong { color: var(--white); font-weight: 600; }
+.article-p em { color: var(--cyan); font-style: italic; }
+
+/* ─────────────────────────────
+   TECHNICAL TABLES
+───────────────────────────── */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.table-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.67rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  background: rgba(6,182,212,0.07);
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.tech-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: var(--bg-card);
+}
+.tech-table thead tr {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--border);
+}
+.tech-table th {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  padding: 0.75rem 1rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.tech-table td {
+  padding: 0.7rem 1rem;
+  color: var(--silver);
+  border-bottom: 1px solid var(--border-dim);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.tech-table tr:last-child td { border-bottom: none; }
+.tech-table tbody tr:hover { background: var(--bg-hover); }
+.tech-table td strong { color: var(--white); }
+.tech-table td .tag-critical {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+  border-radius: 3px;
+  padding: 0.1rem 0.35rem;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+.tech-table td .tag-note {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--amber);
+  border: 1px solid var(--amber);
+  border-radius: 3px;
+  padding: 0.1rem 0.35rem;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+.tech-table td .tag-ok {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
+  border-radius: 3px;
+  padding: 0.1rem 0.35rem;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+
+/* ─────────────────────────────
+   STEP CARDS
+───────────────────────────── */
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.step-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  padding: 1.2rem;
+  transition: border-color 0.2s;
+}
+.step-card:hover { border-color: var(--border); }
+.step-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.4rem;
+}
+.step-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.step-desc {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.step-desc strong { color: var(--silver); }
+
+/* ─────────────────────────────
+   CALLOUTS
+───────────────────────────── */
+.callout {
+  border-left: 3px solid var(--cyan);
+  background: var(--cyan-trace);
+  border-radius: 0 6px 6px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.callout.callout-warning {
+  border-left-color: var(--amber);
+  background: rgba(245,158,11,0.06);
+}
+.callout.callout-critical {
+  border-left-color: var(--accent-red);
+  background: rgba(239,68,68,0.06);
+}
+.callout.callout-emerald {
+  border-left-color: var(--emerald);
+  background: var(--emerald-dim);
+}
+.callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.5rem;
+}
+.callout.callout-warning .callout-label { color: var(--amber); }
+.callout.callout-critical .callout-label { color: var(--accent-red); }
+.callout.callout-emerald .callout-label { color: var(--emerald); }
+.callout p { font-size: 0.9rem; color: var(--silver); line-height: 1.65; margin: 0; }
+.callout p + p { margin-top: 0.5rem; }
+.callout p strong { color: var(--white); }
+
+/* ─────────────────────────────
+   SPEC CARD GRID
+───────────────────────────── */
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.85rem;
+  margin: 1.5rem 0;
+}
+.spec-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+.spec-val {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--cyan);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.spec-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ─────────────────────────────
+   TOOL LIST
+───────────────────────────── */
+.tool-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.5rem;
+  margin: 1.25rem 0;
+  list-style: none;
+}
+.tool-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--silver);
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 5px;
+  padding: 0.5rem 0.8rem;
+}
+.tool-list li::before {
+  content: '◈';
+  color: var(--cyan);
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────
+   NUMBERED LIST
+───────────────────────────── */
+.proc-list {
+  list-style: none;
+  counter-reset: proc;
+  margin: 1.25rem 0;
+}
+.proc-list li {
+  counter-increment: proc;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.92rem;
+  color: var(--silver);
+  line-height: 1.65;
+}
+.proc-list li::before {
+  content: counter(proc, decimal-leading-zero);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  min-width: 2rem;
+  height: 1.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+.proc-list li strong { color: var(--white); }
+
+/* ─────────────────────────────
+   PULL QUOTE
+───────────────────────────── */
+.pull-quote {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 1.25rem 0;
+  margin: 2rem 0;
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--cyan);
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+/* ─────────────────────────────
+   LIVING PORTAL FOOTER
+───────────────────────────── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 4rem 1.5rem 2rem;
+  margin-top: 4rem;
+}
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.living-portal {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2rem;
+  background: var(--bg-card);
+  margin-bottom: 3rem;
+}
+.portal-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.portal-entities {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+@media (max-width: 700px) { .portal-entities { grid-template-columns: 1fr; } }
+.portal-entity {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.85rem;
+}
+.portal-entity-desc {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+.portal-chat-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  text-decoration: none;
+  border: 1px solid var(--cyan);
+  border-radius: 5px;
+  padding: 0.45rem 1rem;
+  transition: all 0.2s;
+  background: var(--cyan-trace);
+}
+.portal-chat-link a:hover { background: rgba(6,182,212,0.15); }
+.portal-entity-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  box-shadow: 0 0 6px var(--emerald);
+  animation: pulse 2s ease-in-out infinite;
+  display: inline-block;
+}
+@keyframes pulse {
+  0%,100% { opacity:1; }
+  50%      { opacity:0.4; }
+}
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.footer-pillar {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 6px;
+  padding: 1rem;
+  transition: border-color 0.2s;
+}
+.footer-pillar:hover { border-color: var(--border); }
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.04em;
+}
+.footer-pillar a {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--cyan);
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.02em;
+}
+.footer-pillar a:hover { text-decoration: underline; }
+.footer-pillar p {
+  font-size: 0.77rem;
+  color: var(--muted);
+  line-height: 1.4;
+  margin-bottom: 0.15rem;
+}
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.footer-copyright strong { color: var(--silver); }
+.dir-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 0.4rem 0.85rem;
+  cursor: default;
+}
+.dir-lock-icon { font-size: 0.85rem; }
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     7-PILLAR FEDERATION NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="fed-nav" role="navigation" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo" aria-label="NextXus Federation Core">
+      NEXT<span>XUS</span>
+    </a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+      MENU
+    </button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="Federation Core — Command">Core</a></li>
+      <li><a href="https://nextxus.org" class="lib-active" title="Library — Knowledge Vault" aria-current="page">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — Guardian Intelligence">Roger AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Store — Federation Storefront">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <p class="hero-eyebrow">NextXus Library &nbsp;·&nbsp; Technical Reference &nbsp;·&nbsp; 2226 Standard</p>
+  <h1 class="hero-title">Yamaha <em>KT100</em> Rebuild<br>&amp; Mounting Guide</h1>
+  <p class="hero-subtitle">
+    Complete technical procedures for disassembly, inspection, rebuild, kart mounting, jetting, and ongoing maintenance of the Yamaha KT100 2-stroke racing engine.
+  </p>
+  <div class="hero-meta">
+    <span class="hero-badge">Author: <strong>Roger Keyserling</strong></span>
+    <span class="hero-badge">Published: <strong>2026-07-13</strong></span>
+    <span class="hero-badge">Engine: <strong>Yamaha KT100</strong></span>
+    <span class="hero-badge">Class: <strong>2-Stroke · 100cc Karting</strong></span>
+    <span class="hero-badge">Standard: <strong>DIR-088 · 2226</strong></span>
+  </div>
+
+  <!-- AUDIO GUIDE PLAYER -->
+  <div class="audio-player-wrap" role="region" aria-label="Audio Guide Player">
+    <div class="audio-player-label">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+      &#9632;&nbsp; Automatic Screen Reader — Play Audio Guide
+    </div>
+    <div class="audio-controls" role="group" aria-label="Audio playback controls">
+      <button id="btnPlay"  class="audio-btn primary" onclick="audioPlay()"  aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> PLAY
+      </button>
+      <button id="btnPause" class="audio-btn" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE
+      </button>
+      <button id="btnStop"  class="audio-btn" onclick="audioStop()"  disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg> STOP
+      </button>
+    </div>
+    <div class="audio-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Audio progress">
+      <div id="audioProgressBar"></div>
+    </div>
+    <span id="audioStatus">Press PLAY to begin the automatic audio guide — reads every section aloud.</span>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+     PAGE BODY — SIDEBAR + MAIN CONTENT
+════════════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- ── TABLE OF CONTENTS SIDEBAR ── -->
+  <aside class="toc-sidebar" aria-label="Table of Contents">
+    <div class="toc-card">
+      <p class="toc-title">&#9632; Table of Contents</p>
+      <ul class="toc-list" role="list">
+        <li><a href="#s01" data-section="0"><span class="toc-num">01</span>Engine Overview &amp; History</a></li>
+        <li><a href="#s02" data-section="1"><span class="toc-num">02</span>Technical Specifications</a></li>
+        <li><a href="#s03" data-section="2"><span class="toc-num">03</span>Required Tools</a></li>
+        <li><a href="#s04" data-section="3"><span class="toc-num">04</span>Parts List — Rebuild Kit</a></li>
+        <li><a href="#s05" data-section="4"><span class="toc-num">05</span>Safety Precautions</a></li>
+        <li><a href="#s06" data-section="5"><span class="toc-num">06</span>Engine Disassembly</a></li>
+        <li><a href="#s07" data-section="6"><span class="toc-num">07</span>Inspection Procedures</a></li>
+        <li><a href="#s08" data-section="7"><span class="toc-num">08</span>Cylinder &amp; Piston Service</a></li>
+        <li><a href="#s09" data-section="8"><span class="toc-num">09</span>Bottom End Rebuild</a></li>
+        <li><a href="#s10" data-section="9"><span class="toc-num">10</span>Carburetor Service</a></li>
+        <li><a href="#s11" data-section="10"><span class="toc-num">11</span>Ignition System</a></li>
+        <li><a href="#s12" data-section="11"><span class="toc-num">12</span>Assembly &amp; Torque Specs</a></li>
+        <li><a href="#s13" data-section="12"><span class="toc-num">13</span>Kart Frame Mounting</a></li>
+        <li><a href="#s14" data-section="13"><span class="toc-num">14</span>Clutch &amp; Drive System</a></li>
+        <li><a href="#s15" data-section="14"><span class="toc-num">15</span>Break-In Procedure</a></li>
+        <li><a href="#s16" data-section="15"><span class="toc-num">16</span>Carburetor Jetting Guide</a></li>
+        <li><a href="#s17" data-section="16"><span class="toc-num">17</span>Maintenance Schedule</a></li>
+        <li><a href="#s18" data-section="17"><span class="toc-num">18</span>Troubleshooting</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ── MAIN ARTICLE ── -->
+  <main id="mainContent" role="main" aria-label="Yamaha KT100 Guide Content">
+
+    <!-- ══ SECTION 01: OVERVIEW ══ -->
+    <article class="article-section" id="s01">
+      <p class="section-eyebrow">Section 01 &nbsp;·&nbsp; Introduction</p>
+      <h2 class="section-h2">Engine Overview &amp; History</h2>
+      <p class="article-p">
+        The <strong>Yamaha KT100</strong> is one of the most successful, durable, and widely-raced 2-stroke karting engines ever produced. Introduced by Yamaha Motor Company and refined through decades of sanctioned karting competition, the KT100 became the backbone of beginner through expert class racing across North America and internationally. Its simplicity, affordability, and exceptional reliability made it the standard by which all budget-class kart engines are measured.
+      </p>
+      <p class="article-p">
+        The engine displaces <strong>99cc</strong> from a single-cylinder, air-cooled, reed-valve inducted design. The KT100 series — including the KT100S (stock class), KT100SEC, and KT100U variations — shares an identical fundamental architecture with minor tuning differences between sanctioned classes. When properly maintained and rebuilt to correct specifications, a KT100 will deliver consistent, competitive power output for hundreds of race hours.
+      </p>
+      <p class="article-p">
+        This guide covers the <em>complete rebuild procedure</em> from bare cases to a race-ready mounted engine. Whether you are preparing a fresh engine, refreshing worn components, or diagnosing a failure, this document provides the technical depth required to do the job right the first time.
+      </p>
+      <div class="callout callout-emerald">
+        <p class="callout-label">&#9632; Federation Note</p>
+        <p><strong>This is a working technical document, not a manufacturer's manual.</strong> Every specification cited here reflects sanctioned-class guidelines, documented field experience, and standard karting practice. Always cross-reference with current WKA, IKF, or SKUSA rulebooks for class-legal specifications before competition.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 02: SPECIFICATIONS ══ -->
+    <article class="article-section" id="s02">
+      <p class="section-eyebrow">Section 02 &nbsp;·&nbsp; Technical Reference</p>
+      <h2 class="section-h2">Technical Specifications</h2>
+      <p class="article-p">The KT100 is a purpose-built competition engine. These are the core dimensional and performance specifications every builder must know before opening an engine case.</p>
+
+      <div class="spec-grid">
+        <div class="spec-card"><span class="spec-val">99cc</span><span class="spec-label">Displacement</span></div>
+        <div class="spec-card"><span class="spec-val">52mm</span><span class="spec-label">Bore</span></div>
+        <div class="spec-card"><span class="spec-val">46.8mm</span><span class="spec-label">Stroke</span></div>
+        <div class="spec-card"><span class="spec-val">~18 HP</span><span class="spec-label">Peak Power (Stock)</span></div>
+        <div class="spec-card"><span class="spec-val">14,500</span><span class="spec-label">Redline (RPM)</span></div>
+        <div class="spec-card"><span class="spec-val">2-Stroke</span><span class="spec-label">Cycle Type</span></div>
+        <div class="spec-card"><span class="spec-val">Air-Cooled</span><span class="spec-label">Cooling System</span></div>
+        <div class="spec-card"><span class="spec-val">Reed Valve</span><span class="spec-label">Induction</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 2-A — Dimensional Specifications</div>
+        <table class="tech-table" aria-label="Dimensional specifications table">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Specification</th>
+              <th>Service Limit</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Bore (standard)</strong></td><td>52.000–52.015 mm</td><td>52.10 mm max</td><td>Oversize pistons available at +0.25 / +0.50 mm</td></tr>
+            <tr><td><strong>Stroke</strong></td><td>46.8 mm</td><td>Fixed</td><td>Non-serviceable; crankshaft replacement if bent</td></tr>
+            <tr><td><strong>Piston-to-wall clearance</strong></td><td>0.050–0.065 mm</td><td>0.120 mm max</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Piston ring end gap</strong></td><td>0.15–0.35 mm</td><td>0.55 mm max</td><td>Measure ring in cylinder bore</td></tr>
+            <tr><td><strong>Piston ring side clearance</strong></td><td>0.02–0.06 mm</td><td>0.15 mm max</td><td></td></tr>
+            <tr><td><strong>Connecting rod small-end ID</strong></td><td>16.000–16.018 mm</td><td>16.040 mm max</td><td>Replace rod if worn</td></tr>
+            <tr><td><strong>Crankshaft runout (main journal)</strong></td><td>0.03 mm max</td><td>0.10 mm max</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Main bearing inner race clearance</strong></td><td>Press fit — 0.00 to -0.02 mm</td><td>Replace if loose</td><td>Bearings are non-adjustable</td></tr>
+            <tr><td><strong>Reed petal lift</strong></td><td>1.5 mm max (stock class)</td><td>Replace if warped</td><td>Inspect for cracks</td></tr>
+            <tr><td><strong>Ignition timing (BTDC)</strong></td><td>1.2–1.4 mm</td><td>Class-specific — verify rulebook</td><td><span class="tag-note">VERIFY CLASS</span></td></tr>
+            <tr><td><strong>Spark plug gap</strong></td><td>0.55–0.65 mm</td><td>Replace if fouled</td><td>Denso W22EPR-U or NGK B8EG</td></tr>
+            <tr><td><strong>Compression ratio</strong></td><td>~8.5:1 (stock)</td><td>Class limited</td><td>Do not modify combustion chamber</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 2-B — Carburetor Specifications (Mikuni VM18)</div>
+        <table class="tech-table" aria-label="Carburetor specifications table">
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Stock Setting</th>
+              <th>Range</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Carb type</strong></td><td>Mikuni VM18SS</td><td>Class legal only</td></tr>
+            <tr><td><strong>Main jet (sea level, cool)</strong></td><td>#82–#85</td><td>#78–#92</td></tr>
+            <tr><td><strong>Needle clip position</strong></td><td>3rd groove (middle)</td><td>2nd–4th groove</td></tr>
+            <tr><td><strong>Pilot jet</strong></td><td>#35</td><td>#30–#40</td></tr>
+            <tr><td><strong>Idle screw (air/fuel mixture)</strong></td><td>1.5 turns out</td><td>1.0–2.5 turns</td></tr>
+            <tr><td><strong>Float height</strong></td><td>14.5–15.5 mm</td><td>Replace float if cracked</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 03: TOOLS ══ -->
+    <article class="article-section" id="s03">
+      <p class="section-eyebrow">Section 03 &nbsp;·&nbsp; Preparation</p>
+      <h2 class="section-h2">Required Tools</h2>
+      <p class="article-p">
+        A proper rebuild requires specific tools. Attempting to substitute or bypass tool requirements is the leading cause of engine damage during assembly. Do not proceed without having these items on hand.
+      </p>
+
+      <h3 class="section-h3">Hand Tools &amp; Measurement</h3>
+      <ul class="tool-list" role="list">
+        <li>Digital calipers (0.01mm resolution)</li>
+        <li>Dial bore gauge (50–60mm range)</li>
+        <li>Dial indicator with magnetic base</li>
+        <li>Micrometer set (0–25mm, 25–50mm)</li>
+        <li>Torque wrench (0–25 Nm, 1/4" drive)</li>
+        <li>Torque wrench (10–80 Nm, 3/8" drive)</li>
+        <li>Feeler gauge set (metric)</li>
+        <li>Ring compressor (52mm)</li>
+        <li>Flywheel puller (Yamaha specific)</li>
+        <li>Clutch holder tool</li>
+        <li>Crankcase splitting tool or press</li>
+        <li>Bearing installer set</li>
+        <li>Seal driver set</li>
+        <li>Snap ring pliers (internal &amp; external)</li>
+        <li>Heat gun or oven (for bearing installation)</li>
+        <li>Parts cleaning tank / ultrasonic cleaner</li>
+        <li>Cylinder hone (flexible ball, 52mm)</li>
+        <li>Lapping compound (320 / 600 grit)</li>
+        <li>Thread tap set (M6, M8, M10 metric)</li>
+        <li>Socket set (8mm, 10mm, 12mm, 14mm, 17mm)</li>
+        <li>Flathead &amp; Phillips screwdrivers</li>
+        <li>Needle-nose pliers</li>
+        <li>Rubber mallet</li>
+        <li>Clean lint-free rags</li>
+        <li>Compressed air source</li>
+        <li>Engine stand or mounting vise</li>
+      </ul>
+
+      <div class="callout callout-warning">
+        <p class="callout-label">&#9632; Tool Advisory</p>
+        <p><strong>Never use impact tools on small internal fasteners.</strong> The KT100's internal threads are M6 and M8 metric. Impact or excessive torque will strip cases that cost $150–$300 to replace. Always use a hand torque wrench and thread-in fasteners finger-tight before applying final torque.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 04: PARTS LIST ══ -->
+    <article class="article-section" id="s04">
+      <p class="section-eyebrow">Section 04 &nbsp;·&nbsp; Parts Reference</p>
+      <h2 class="section-h2">Parts List — Standard Rebuild Kit</h2>
+      <p class="article-p">
+        This parts list covers a complete top-end and bottom-end rebuild. Source parts from authorized Yamaha distributors, OEM karting suppliers, or quality aftermarket brands (Wiseco, Vertex for pistons; SKF, Koyo, or NTN for bearings). Match part numbers to your specific KT100 variant.
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 4-A — Top-End Rebuild Parts</div>
+        <table class="tech-table" aria-label="Top-end rebuild parts list">
+          <thead>
+            <tr>
+              <th>Part Name</th>
+              <th>OEM / Part #</th>
+              <th>Qty</th>
+              <th>Replace Interval</th>
+              <th>Priority</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Piston (52mm std bore)</strong></td><td>Yamaha 1EA-11631-00 / Wiseco P/N varies</td><td>1</td><td>Every rebuild or if scored/worn</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Piston ring set</strong></td><td>Yamaha 1EA-11610-00</td><td>1 set</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Wrist pin (piston pin)</strong></td><td>Yamaha 1EA-11633-00</td><td>1</td><td>Every other rebuild or if worn</td><td><span class="tag-note">INSPECT</span></td></tr>
+            <tr><td><strong>Wrist pin circlips</strong></td><td>Standard 14mm snap ring</td><td>2</td><td>Every rebuild — never reuse</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Wrist pin needle bearing</strong></td><td>14mm × 18mm × 16mm caged needle</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Head gasket</strong></td><td>Yamaha 1EA-11181-00</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Base gasket</strong></td><td>Yamaha 1EA-11351-00</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Cylinder head O-ring</strong></td><td>Size varies — inspect housing</td><td>1–2</td><td>Every rebuild</td><td><span class="tag-note">INSPECT</span></td></tr>
+            <tr><td><strong>Reed petals (fiber/carbon)</strong></td><td>Yamaha OEM or Boyesen aftermarket</td><td>1 set</td><td>Every 2nd rebuild or if cracked</td><td><span class="tag-note">INSPECT</span></td></tr>
+            <tr><td><strong>Reed cage gasket</strong></td><td>OEM spec</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Exhaust gasket</strong></td><td>Yamaha 1EA-14614-00</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Intake manifold gasket</strong></td><td>OEM spec</td><td>1</td><td>Every rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Spark plug</strong></td><td>Denso W22EPR-U / NGK B8EG</td><td>1</td><td>Every rebuild / every race weekend</td><td><span class="tag-ok">CONSUMABLE</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 4-B — Bottom-End Rebuild Parts</div>
+        <table class="tech-table" aria-label="Bottom-end rebuild parts list">
+          <thead>
+            <tr>
+              <th>Part Name</th>
+              <th>Spec / Type</th>
+              <th>Qty</th>
+              <th>Replace Interval</th>
+              <th>Priority</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Crankshaft assembly</strong></td><td>OEM pressed crank — inspect runout</td><td>1</td><td>If runout exceeds 0.03mm or rod wear</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Main bearings (PTO side)</strong></td><td>6204-2RS (20×47×14mm)</td><td>1</td><td>Every full bottom-end rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Main bearings (ignition side)</strong></td><td>6203-2RS (17×40×12mm)</td><td>1</td><td>Every full bottom-end rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Crankcase seal — PTO</strong></td><td>20×35×7mm oil seal</td><td>1</td><td>Every bottom-end rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Crankcase seal — ignition</strong></td><td>17×30×7mm oil seal</td><td>1</td><td>Every bottom-end rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Crankcase gasket / sealant</strong></td><td>Yamaha Bond 4 or Loctite 515</td><td>Tube</td><td>Every case-split rebuild</td><td><span class="tag-critical">CRITICAL</span></td></tr>
+            <tr><td><strong>Rod big-end bearing</strong></td><td>Caged needle roller — pressed with crank</td><td>1</td><td>Replace crank assembly if worn</td><td><span class="tag-note">INSPECT</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 4-C — Fuel &amp; Consumables</div>
+        <table class="tech-table" aria-label="Fuel and consumables list">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Specification</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Gasoline</strong></td><td>87–93 octane pump gas (verify class rules)</td><td>Many stock classes restrict to pump gas only</td></tr>
+            <tr><td><strong>2-stroke oil (pre-mix)</strong></td><td>JASO FD rated — 20:1 break-in / 32:1 race</td><td>Klotz Super TechniPlate, Yamalube 2R, or similar</td></tr>
+            <tr><td><strong>Carburetor cleaner</strong></td><td>Non-chlorinated spray</td><td>Do not soak plastic float in aggressive solvent</td></tr>
+            <tr><td><strong>Assembly lube</strong></td><td>2-stroke compatible light oil or engine assembly lube</td><td>Use on wrist pin, rings, and cylinder wall during assembly</td></tr>
+            <tr><td><strong>Thread locker</strong></td><td>Loctite Blue 243 (medium strength)</td><td>Cylinder head studs, motor mount bolts</td></tr>
+            <tr><td><strong>Anti-seize compound</strong></td><td>Copper or nickel based</td><td>Exhaust stud threads only</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 05: SAFETY ══ -->
+    <article class="article-section" id="s05">
+      <p class="section-eyebrow">Section 05 &nbsp;·&nbsp; Before You Begin</p>
+      <h2 class="section-h2">Safety Precautions</h2>
+
+      <div class="callout callout-critical">
+        <p class="callout-label">&#9632; CRITICAL — Read Before Starting</p>
+        <p><strong>Never work on a hot engine.</strong> Allow the engine to cool completely before disassembly — aluminum components contract as they cool and forcing removal from a partially hot engine distorts cases and bores. A minimum 30-minute cool-down after last run is required; 60 minutes is preferred.</p>
+      </div>
+
+      <ul class="proc-list" role="list">
+        <li><strong>Fuel isolation:</strong> Disconnect the fuel line at the carburetor and allow residual fuel to drain before any disassembly. Never work near open flame or ignition sources.</li>
+        <li><strong>Spark plug removal:</strong> Remove the spark plug and ground the plug wire to the engine block to prevent any accidental ignition during cranking or assembly testing.</li>
+        <li><strong>Work surface:</strong> Use a clean, well-lit, covered bench. Small internal parts (snap rings, needle rollers, tiny jets) are easily lost. Line your work area with a white or light-colored parts mat.</li>
+        <li><strong>Component organization:</strong> Use a segmented tray or labeled zip-lock bags to organize fasteners and small parts as they come off the engine. Keep left-side and right-side parts separate.</li>
+        <li><strong>Eye protection:</strong> Wear safety glasses. Snap rings, springs, and pressurized bearings can release unexpectedly and become projectiles.</li>
+        <li><strong>Solvent safety:</strong> Use only approved parts-cleaning solvents in a ventilated area. Carb cleaner and contact cleaner are flammable — no open flames.</li>
+        <li><strong>Press tool requirement:</strong> Never drive bearings, seals, or bushings with a hammer directly on the race. Always use a properly-sized driver or hydraulic press to avoid damage to bores and housings.</li>
+        <li><strong>Child safety:</strong> Keep small components away from children. The KT100 uses needle-roller bearings that are a choking hazard.</li>
+      </ul>
+    </article>
+
+    <!-- ══ SECTION 06: DISASSEMBLY ══ -->
+    <article class="article-section" id="s06">
+      <p class="section-eyebrow">Section 06 &nbsp;·&nbsp; Procedures</p>
+      <h2 class="section-h2">Engine Disassembly — Step-by-Step</h2>
+      <p class="article-p">Follow this sequence precisely. Disassembly in the wrong order can damage components or create a reassembly puzzle. Photograph every component and fastener location before removal — especially the reed cage, CDI wiring, and carb linkage.</p>
+
+      <h3 class="section-h3">External Components First</h3>
+      <ul class="proc-list" role="list">
+        <li>Remove the exhaust pipe. Loosen the exhaust header bolts evenly (anti-seizure tip: soak with penetrating oil if they haven't been off in a season). Set aside header and gasket.</li>
+        <li>Remove the carburetor — loosen clamp or mounting flange bolts, disconnect choke cable and throttle cable, and cap all ports to keep debris out.</li>
+        <li>Remove the air filter and intake manifold, exposing the reed cage inlet.</li>
+        <li>Disconnect the kill switch wire from the CDI and remove the CDI unit. Mark the wiring orientation before unplugging.</li>
+        <li>Remove the flywheel cover (2–4 bolts). The Yamaha KT100 flywheel is a nut-retained design. <strong>Use the correct flywheel puller — do not use a gear puller directly on the flywheel fins.</strong> Apply puller to the hub; break the taper loose with a firm sharp impact against the puller bolt.</li>
+        <li>Remove the stator plate (2 screws). Note the timing mark position — photograph or scribe a reference mark before removal.</li>
+        <li>Remove the starter recoil assembly if present.</li>
+      </ul>
+
+      <h3 class="section-h3">Top-End Removal</h3>
+      <ul class="proc-list" role="list">
+        <li>Remove the four cylinder head bolts/nuts evenly in a cross pattern. Lift off the head and head gasket. Inspect the combustion chamber for carbon deposits, pitting, and any signs of detonation (small craters in the aluminum).</li>
+        <li>Loosen and remove the four cylinder base nuts. Carefully lift the cylinder straight up off the crankcase — rock it gently if it has fused to the base gasket, but do not pry against the case mating surface.</li>
+        <li>Support the piston as the cylinder lifts off to prevent it from dropping and striking the case mouth. Wrap a clean rag around the case opening once the cylinder is removed.</li>
+        <li>Remove the piston pin snap rings using snap ring pliers. Push the wrist pin out from one side using a finger or dowel of appropriate size. Never hammer the wrist pin while the connecting rod is unrestrained.</li>
+        <li>Set the piston and wrist pin needle bearing aside in a parts tray. Note the piston orientation (arrow on dome faces exhaust port).</li>
+        <li>Remove the reed cage and reed block from the inlet side of the cases. Inspect reed petals carefully under good lighting.</li>
+      </ul>
+
+      <h3 class="section-h3">Case Splitting (Bottom-End Access)</h3>
+      <ul class="proc-list" role="list">
+        <li>Remove all crankcase fasteners — typically 6–8 bolts on the case perimeter. Note bolt length — they are often different lengths at different positions. Keep them organized.</li>
+        <li>Using a case-splitting tool or soft-faced mallet, gently split the case halves. Never use a screwdriver as a pry between the mating surfaces. The KT100 uses a sealant joint — it will require moderate force to separate.</li>
+        <li>Once split, the crankshaft assembly will remain in one half. Use a press or bearing puller to remove the crank from its bearings. Do not hammer the crankshaft ends.</li>
+        <li>Drive out the crankcase seals and bearings using a seal driver. Clean all old sealant material from both case mating surfaces with a gasket scraper and solvent — the mating surfaces must be glass-smooth and perfectly clean for reassembly.</li>
+      </ul>
+
+      <div class="callout">
+        <p class="callout-label">&#9632; Documentation Tip</p>
+        <p>Before fully separating the case halves, take a photo that shows the crankshaft position, any shims, and the bearing configuration. Some KT100 variants use shims on the crankshaft that determine side clearance — these must go back in the exact same position and thickness.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 07: INSPECTION ══ -->
+    <article class="article-section" id="s07">
+      <p class="section-eyebrow">Section 07 &nbsp;·&nbsp; Measurement &amp; Diagnosis</p>
+      <h2 class="section-h2">Inspection Procedures</h2>
+      <p class="article-p">Inspection is not optional. Parts that look fine to the eye may be out of specification by enough to cause immediate failure. Use precision measuring tools and compare every measurement against Table 2-A before making rebuild decisions.</p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 7-A — Inspection Checklist &amp; Pass/Fail Criteria</div>
+        <table class="tech-table" aria-label="Inspection checklist and criteria">
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Inspect For</th>
+              <th>Tool</th>
+              <th>Pass / Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Cylinder bore</strong></td><td>Taper, out-of-round, scoring, chrome wear</td><td>Dial bore gauge</td><td>Within spec → hone &amp; reuse; scored through chrome → bore/replate/replace</td></tr>
+            <tr><td><strong>Piston skirt</strong></td><td>Scoring, seizure marks, cracks at ring land or pin boss</td><td>Visual + calipers</td><td>Any crack or deep scoring → replace</td></tr>
+            <tr><td><strong>Piston ring</strong></td><td>End gap, side clearance, flatness</td><td>Feeler gauge in bore</td><td>Worn past service limit → replace both rings as a set</td></tr>
+            <tr><td><strong>Wrist pin</strong></td><td>Wear, bluing (heat), surface roughness</td><td>Micrometer</td><td>Worn or discolored → replace; pins are cheap insurance</td></tr>
+            <tr><td><strong>Wrist pin needle bearing</strong></td><td>Roller condition, cage integrity</td><td>Visual after cleaning</td><td>Any flat spot, missing roller, or cracked cage → replace</td></tr>
+            <tr><td><strong>Connecting rod small-end</strong></td><td>ID wear, bore for rod big-end side play</td><td>Dial bore gauge</td><td>Worn past 16.040mm → replace crankshaft assembly</td></tr>
+            <tr><td><strong>Crankshaft</strong></td><td>Runout, big-end bearing wear</td><td>Dial indicator on V-blocks or in case</td><td>Runout > 0.03mm → regrind or replace; > 0.10mm → mandatory replace</td></tr>
+            <tr><td><strong>Main bearings</strong></td><td>Roughness, play, corrosion</td><td>Manual rotation check</td><td>Any roughness or play → replace both</td></tr>
+            <tr><td><strong>Crankcase seals</strong></td><td>Lip condition, hardness, distortion</td><td>Visual</td><td>Always replace during any bottom-end rebuild</td></tr>
+            <tr><td><strong>Reed petals</strong></td><td>Flatness, cracks, chips</td><td>Visual + feeler gauge on block</td><td>Any crack → replace; petal lift > 1.5mm (stock class) → replace</td></tr>
+            <tr><td><strong>Reed block/cage</strong></td><td>Cracks, port matching</td><td>Visual</td><td>Cracks = immediate replace; port mismatch → port-match to intake manifold</td></tr>
+            <tr><td><strong>Combustion chamber</strong></td><td>Detonation pitting, carbon, head warp</td><td>Straight edge + visual</td><td>Light carbon → clean; pitting or warped → resurface or replace</td></tr>
+            <tr><td><strong>Cylinder head bolt threads</strong></td><td>Stripped or pulled threads</td><td>Fastener check</td><td>Stripped → Heli-Coil repair before reassembly</td></tr>
+            <tr><td><strong>Ignition coil / stator</strong></td><td>Winding continuity, physical damage</td><td>Multimeter</td><td>Consult ignition spec chart; weak spark → replace coil</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="section-h3">Cylinder Honing Procedure</h3>
+      <p class="article-p">If the cylinder bore passes measurement but shows glazing, honing is required to restore the crosshatch pattern that seals piston rings correctly. Use a ball-type flexible hone (Flex-Hone, 52mm, 240–320 grit) with light oil lubrication. Run the hone at low speed (300–500 RPM drill), with smooth up-and-down strokes that produce a 45-degree crosshatch pattern. After honing, wash the bore in hot soapy water — not solvent — to remove all abrasive particles, then oil immediately.</p>
+    </article>
+
+    <!-- ══ SECTION 08: CYLINDER & PISTON ══ -->
+    <article class="article-section" id="s08">
+      <p class="section-eyebrow">Section 08 &nbsp;·&nbsp; Top-End Service</p>
+      <h2 class="section-h2">Cylinder &amp; Piston Service</h2>
+
+      <h3 class="section-h3">Piston Preparation</h3>
+      <ul class="proc-list" role="list">
+        <li>Clean the new piston and bore in clean solvent. Verify the piston diameter matches your cylinder bore measurement for correct piston-to-wall clearance (0.050–0.065mm). Measure at 90 degrees to the wrist pin axis, 10mm from the bottom of the skirt.</li>
+        <li>Install the piston rings one at a time. The KT100 uses a single ring with a locating pin in the ring groove. Align the ring end gap with the locating pin — never position the end gap at the exhaust port. The ring must snap flat into the groove; check side clearance with a feeler gauge.</li>
+        <li>Lubricate the wrist pin needle bearing with clean 2-stroke oil or assembly lube. Install the bearing in the small end of the connecting rod.</li>
+        <li>Orient the piston so the arrow or "EX" mark on the dome faces toward the exhaust port (the largest port on the cylinder). This is mandatory — reversed piston orientation will cause immediate catastrophic failure.</li>
+        <li>Install new circlips on one side only at this stage. Slide the wrist pin in and seat the second circlip fully in its groove. <strong>Confirm both circlips are seated — this is a life-safety item. A lost circlip destroys the engine.</strong></li>
+      </ul>
+
+      <h3 class="section-h3">Cylinder Installation</h3>
+      <ul class="proc-list" role="list">
+        <li>Install a new base gasket on the crankcase mating surface (no sealant on this gasket).</li>
+        <li>Oil the cylinder bore lightly with 2-stroke pre-mix oil. Compress the piston ring using your fingers and lower the cylinder over the piston. The ring must compress as it enters the bore — go slowly. If resistance is felt, stop and verify the ring end gap is aligned with the locating pin before forcing.</li>
+        <li>Once the cylinder is fully seated on the base gasket, thread the four base nuts finger-tight. Torque in a crossing pattern to specification (see Section 12 — Torque Table).</li>
+        <li>Install the head gasket (no sealant). Place the cylinder head, thread the four bolts/nuts finger-tight, then torque to spec in a crossing pattern.</li>
+      </ul>
+
+      <div class="callout callout-warning">
+        <p class="callout-label">&#9632; Head Re-Torque Required</p>
+        <p>After the first heat cycle on a freshly rebuilt engine, <strong>the cylinder head must be re-torqued</strong>. Aluminum gaskets and surfaces seat and relax during the first heat. Failure to re-torque is the most common cause of early head gasket failure. Re-torque after the engine has cooled completely from its first run.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 09: BOTTOM END ══ -->
+    <article class="article-section" id="s09">
+      <p class="section-eyebrow">Section 09 &nbsp;·&nbsp; Bottom-End Rebuild</p>
+      <h2 class="section-h2">Bottom-End Rebuild — Crankshaft &amp; Bearings</h2>
+
+      <h3 class="section-h3">Bearing &amp; Seal Installation</h3>
+      <ul class="proc-list" role="list">
+        <li>Clean both crankcase halves thoroughly. Remove all old sealant with a plastic scraper and solvent. Inspect the main bore dimensions — if bearing bores are worn, the cases must be line-bored by a machine shop.</li>
+        <li>Heat the crankcase half in an oven to 100–120°C (212–248°F) to expand the aluminum for bearing installation. Freeze the new bearings for 30 minutes to contract them. <strong>Never heat bearings — heat destroys bearing grease and alters tolerances.</strong></li>
+        <li>While the case is hot, drive or press the new bearings into their bores fully seated, flush with or slightly below the bore shoulder. Work quickly — the case cools fast.</li>
+        <li>Install new crankcase seals using a proper seal driver, lip side facing inward (toward the crank). A seal installed backward allows crankcase pressure to leak, destroying power and potentially causing a lean seizure.</li>
+      </ul>
+
+      <h3 class="section-h3">Crankshaft Installation &amp; Case Assembly</h3>
+      <ul class="proc-list" role="list">
+        <li>Verify crankshaft runout before installation. Place the crank on V-blocks and sweep a dial indicator across the main journal. Runout must be 0.03mm or less. If out of spec, a crank truing specialist is required — do not attempt to correct with hammer blows.</li>
+        <li>Apply a thin, even coat of Yamaha Bond 4 (or equivalent anaerobic gasket maker) to one case mating surface only. Do not apply to both surfaces — excess sealant enters the crankcase and blocks oil passages or passages.</li>
+        <li>Lower the crankshaft into the bearing-loaded case half. Confirm it seats fully against both bearings with no gap.</li>
+        <li>Mate the second case half, aligning all bolt holes and dowel pins. Install all case fasteners finger-tight, then torque in sequence starting from the center outward. Refer to Torque Table — Section 12.</li>
+        <li>Rotate the crankshaft by hand after assembly — it should turn with uniform, smooth resistance. Any binding indicates misalignment; do not proceed until resolved.</li>
+      </ul>
+    </article>
+
+    <!-- ══ SECTION 10: CARBURETOR ══ -->
+    <article class="article-section" id="s10">
+      <p class="section-eyebrow">Section 10 &nbsp;·&nbsp; Fuel System</p>
+      <h2 class="section-h2">Carburetor Service — Mikuni VM18</h2>
+      <p class="article-p">
+        The Mikuni VM18SS slide-valve carburetor is the standard fitment on KT100 stock and modified classes. It is a simple, reliable unit when kept clean and serviced regularly. The most common issues are worn needle jets, dirty main jets, and leaking float valves.
+      </p>
+
+      <h3 class="section-h3">Disassembly &amp; Cleaning</h3>
+      <ul class="proc-list" role="list">
+        <li>Remove the top cap and slide assembly. Pull the needle from the slide — note the clip groove position (count from the top; middle groove = position 3).</li>
+        <li>Remove the float bowl (two or three Phillips screws at the base). Remove the float pin to release the float and float needle valve.</li>
+        <li>Remove the main jet (flat-head screw seated in the bowl center) and pilot jet (smaller screw nearby). Note the jet sizes stamped on the brass body.</li>
+        <li>Using a flat-head screwdriver, carefully count and record the turns-out position of the pilot air screw before removing it. This is your baseline setting.</li>
+        <li>Spray all passages with carburetor cleaner. Blow through every orifice with compressed air. <strong>Never use wire or drills to clear jet passages</strong> — this enlarges them and permanently alters jetting.</li>
+        <li>Inspect the needle jet (the tube the needle slides through) for wear. A worn needle jet produces rich, inconsistent mid-range performance.</li>
+      </ul>
+
+      <h3 class="section-h3">Float Height Setting</h3>
+      <p class="article-p">With the carb held upside-down (float arm pointing up), measure the distance from the carb body mating surface to the bottom of the float with the float tang just touching (not compressing) the needle valve. Specification: <strong>14.5–15.5mm.</strong> Bend the float tang to adjust — small changes make a noticeable fuel level difference.</p>
+
+      <h3 class="section-h3">Reassembly</h3>
+      <ul class="proc-list" role="list">
+        <li>Install the main jet (correct size per jetting table — Section 16) and pilot jet. Snug only — do not overtighten brass jets into aluminum bodies.</li>
+        <li>Install the needle in the slide at the clip position noted before disassembly (or as adjusted per jetting table). The needle must drop freely in the slide bore.</li>
+        <li>Thread the pilot air screw in gently until it seats — do not force — then back out the number of turns recorded before disassembly as a baseline.</li>
+        <li>Install the float, float bowl, and slide assembly. Reconnect throttle cable with 1–2mm free play at the slide.</li>
+      </ul>
+    </article>
+
+    <!-- ══ SECTION 11: IGNITION ══ -->
+    <article class="article-section" id="s11">
+      <p class="section-eyebrow">Section 11 &nbsp;·&nbsp; Electrical System</p>
+      <h2 class="section-h2">Ignition System — CDI &amp; Timing</h2>
+      <p class="article-p">
+        The KT100 uses a capacitor discharge ignition (CDI) system driven by the flywheel magneto. The ignition timing is set by the stator plate position. <strong>Timing specification varies by class — always verify with current rulebook before adjustment.</strong> Stock class typically specifies 1.2–1.4mm Before Top Dead Center (BTDC).
+      </p>
+
+      <h3 class="section-h3">Timing Procedure</h3>
+      <ul class="proc-list" role="list">
+        <li>Install a degree wheel on the crankshaft PTO end, or use the BTDC measurement method (dial indicator through the plug hole to find TDC, then rotate crank backward until indicator reads the required BTDC value).</li>
+        <li>Loosen the two stator plate mounting screws. Rotate the stator plate to align the keyway or timing marks with the specified BTDC position.</li>
+        <li>Tighten stator screws evenly. Re-verify timing has not shifted — plates sometimes creep during tightening. Use thread-locker Blue 243 on stator screws.</li>
+        <li>Check that the flywheel key is intact and not sheared. A sheared key produces a dramatic timing retard — a common cause of severe power loss after an engine kick-back incident.</li>
+        <li>Test spark: remove the plug, reconnect the plug wire, ground the plug threads to the engine, and crank. Spark must be bright blue-white. Orange or intermittent spark indicates coil or CDI failure.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 11-A — Ignition Specification</div>
+        <table class="tech-table" aria-label="Ignition specifications table">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Specification</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Timing — Stock class</strong></td><td>1.2–1.4 mm BTDC</td><td>Verify current rulebook</td></tr>
+            <tr><td><strong>Coil air gap (stator to flywheel)</strong></td><td>0.30–0.40 mm</td><td>Use a business card as a gauge</td></tr>
+            <tr><td><strong>Flywheel nut torque</strong></td><td>55–65 Nm (40–48 ft-lb)</td><td>Left-hand thread on some variants — verify</td></tr>
+            <tr><td><strong>Spark plug type</strong></td><td>Denso W22EPR-U / NGK B8EG</td><td>Do not substitute — heat range matters</td></tr>
+            <tr><td><strong>Plug gap</strong></td><td>0.55–0.65 mm</td><td>Use a feeler gauge — not a coin</td></tr>
+            <tr><td><strong>CDI output voltage</strong></td><td>300V+ at 3000 RPM</td><td>Requires CDI tester; replace if below spec</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 12: ASSEMBLY + TORQUE ══ -->
+    <article class="article-section" id="s12">
+      <p class="section-eyebrow">Section 12 &nbsp;·&nbsp; Final Assembly</p>
+      <h2 class="section-h2">Assembly &amp; Torque Specifications</h2>
+      <p class="article-p">
+        Correct torque is non-negotiable. Under-torqued fasteners back out during racing and cause component separation and leaks. Over-torqued fasteners strip the soft aluminum of the KT100 case and head. Use a calibrated torque wrench on every fastener listed below.
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 12-A — Fastener Torque Specifications</div>
+        <table class="tech-table" aria-label="Torque specifications table">
+          <thead>
+            <tr>
+              <th>Fastener / Location</th>
+              <th>Size</th>
+              <th>Torque (Nm)</th>
+              <th>Torque (ft-lb)</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Cylinder head bolts/nuts</strong></td><td>M8</td><td>20–22 Nm</td><td>15–16 ft-lb</td><td><span class="tag-critical">CRITICAL</span> Cross pattern; re-torque after first heat cycle</td></tr>
+            <tr><td><strong>Cylinder base nuts</strong></td><td>M8</td><td>18–20 Nm</td><td>13–15 ft-lb</td><td>Cross pattern; new gasket every build</td></tr>
+            <tr><td><strong>Crankcase bolts (perimeter)</strong></td><td>M6</td><td>10–12 Nm</td><td>7–9 ft-lb</td><td>Work center outward; sealant required</td></tr>
+            <tr><td><strong>Crankcase bolts (large center)</strong></td><td>M8</td><td>18–20 Nm</td><td>13–15 ft-lb</td><td></td></tr>
+            <tr><td><strong>Flywheel nut</strong></td><td>M14 (or variant)</td><td>55–65 Nm</td><td>40–48 ft-lb</td><td>Use flywheel holder; check thread direction</td></tr>
+            <tr><td><strong>Stator plate screws</strong></td><td>M5</td><td>4–5 Nm</td><td>35–44 in-lb</td><td>Loctite Blue 243 required</td></tr>
+            <tr><td><strong>Reed cage bolts</strong></td><td>M6</td><td>8–10 Nm</td><td>71–88 in-lb</td><td>New gasket; do not overtighten</td></tr>
+            <tr><td><strong>Exhaust header bolts</strong></td><td>M8</td><td>18–22 Nm</td><td>13–16 ft-lb</td><td>Anti-seize on threads; new gasket required</td></tr>
+            <tr><td><strong>Carb mounting bolts</strong></td><td>M6</td><td>6–8 Nm</td><td>53–71 in-lb</td><td>Snug — do not crack the manifold</td></tr>
+            <tr><td><strong>Spark plug</strong></td><td>14mm</td><td>16–20 Nm</td><td>12–15 ft-lb</td><td>Anti-seize on threads is optional but helpful</td></tr>
+            <tr><td><strong>Motor mount plate bolts</strong></td><td>M8</td><td>25–30 Nm</td><td>18–22 ft-lb</td><td>Loctite Blue 243; check after first heat cycle</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-critical">
+        <p class="callout-label">&#9632; NEVER Dry-Torque Exhaust Studs</p>
+        <p>The KT100 exhaust studs run extremely hot. <strong>Always apply anti-seize compound to exhaust stud threads.</strong> Torquing dry exhaust hardware will gall the threads on removal and require stud extraction — a time-consuming, case-damaging repair. Do not use thread-locker on exhaust studs.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 13: MOUNTING ══ -->
+    <article class="article-section" id="s13">
+      <p class="section-eyebrow">Section 13 &nbsp;·&nbsp; Kart Installation</p>
+      <h2 class="section-h2">Kart Frame Mounting — Procedures &amp; Specifications</h2>
+      <p class="article-p">
+        Proper engine mounting affects kart handling, chain alignment, clutch engagement, and safety. An improperly mounted engine can shift under power, leading to chain derailment, clutch damage, or chassis imbalance. Take this step as seriously as any internal engine procedure.
+      </p>
+
+      <h3 class="section-h3">Mounting Position</h3>
+      <ul class="proc-list" role="list">
+        <li>Position the engine on the mounting plate with the PTO (Power Take-Off) shaft aligned parallel to the rear axle. Use a straight edge across both shafts to verify alignment before tightening any fasteners.</li>
+        <li>The drive sprocket on the engine PTO shaft must be in the same vertical plane as the sprocket on the rear axle. Chain misalignment causes rapid chain and sprocket wear and can cause chain jump under load.</li>
+        <li>Chain tension: set the chain with <strong>1/4 to 3/8 inch (6–10mm) total vertical play</strong> at the mid-point between sprockets. Too tight strains the clutch bearing and bends the crankshaft; too loose allows the chain to derail.</li>
+        <li>Install mounting plate bolts with Loctite Blue 243. Torque to specification (see Table 12-A and mounting table below). Verify all four mounting points make full contact — do not tighten against a rocking motor plate.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 13-A — Engine Mounting Specifications</div>
+        <table class="tech-table" aria-label="Engine mounting specifications table">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Specification</th>
+              <th>Tool / Method</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Engine height (PTO centerline)</strong></td><td>Per chassis manufacturer spec</td><td>Tape measure / laser level</td><td>Typically 60–85mm above frame rail</td></tr>
+            <tr><td><strong>PTO-to-axle parallelism</strong></td><td>0.0mm deviation (co-planar)</td><td>Straight edge across both shafts</td><td><span class="tag-critical">CRITICAL</span> Any angular deviation = chain wear</td></tr>
+            <tr><td><strong>Sprocket face alignment</strong></td><td>0.0–1.0mm lateral offset max</td><td>Straight edge or laser alignment tool</td><td>Measure inside faces of both sprockets</td></tr>
+            <tr><td><strong>Chain vertical play</strong></td><td>6–10 mm at chain mid-span</td><td>Finger-press test</td><td>Tighten adjuster evenly, recheck alignment after</td></tr>
+            <tr><td><strong>Motor mount plate bolts</strong></td><td>25–30 Nm (M8)</td><td>Torque wrench</td><td>Loctite Blue 243 on all fasteners</td></tr>
+            <tr><td><strong>Engine tilt angle</strong></td><td>Vertical ± 5 degrees max</td><td>Angle indicator</td><td>Excessive tilt affects carburetor float level and oil return</td></tr>
+            <tr><td><strong>Exhaust pipe routing clearance</strong></td><td>Minimum 12mm from frame &amp; bodywork</td><td>Visual check at full-lock steering</td><td>Verify at full steering lock — both directions</td></tr>
+            <tr><td><strong>Fuel tank position</strong></td><td>Gravity feed — tank bottom above carb inlet</td><td>Visual with kart on level surface</td><td>KT100 is gravity-fed; no fuel pump required</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="section-h3">Fuel &amp; Kill Switch</h3>
+      <ul class="proc-list" role="list">
+        <li>Connect the fuel line from the tank to the carb using a quality inline fuel filter. Verify there are no kinks in the line and that the line does not contact hot surfaces.</li>
+        <li>Connect the kill switch wire to the CDI grounding terminal. Test kill switch function before first engine start — grip the switch, verify it grounds the ignition and kills the engine. A non-functional kill switch is a safety violation.</li>
+        <li>Connect the throttle cable with 1–2mm free play at the slide. Verify that the throttle opens fully and returns to closed position when released. Check at all steering lock positions — the throttle must not stick open at full lock.</li>
+      </ul>
+    </article>
+
+    <!-- ══ SECTION 14: CLUTCH ══ -->
+    <article class="article-section" id="s14">
+      <p class="section-eyebrow">Section 14 &nbsp;·&nbsp; Drive System</p>
+      <h2 class="section-h2">Clutch &amp; Drive System</h2>
+      <p class="article-p">
+        The KT100 typically uses a <strong>centrifugal clutch</strong> — either a dry single-disc type (e.g., Horstman, AMB, Noram) or a drum-style unit. The clutch is mounted on the PTO taper of the crankshaft and engages automatically based on RPM.
+      </p>
+
+      <h3 class="section-h3">Clutch Engagement RPM</h3>
+      <p class="article-p">Stock clutch engagement is typically set at <strong>2,800–3,200 RPM</strong>. A clutch that engages too low causes the kart to move at idle and puts heavy stress on the drive train. A clutch that engages too high causes excessive slip heat on a slow track with many tight corners.</p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 14-A — Clutch Service Specifications</div>
+        <table class="tech-table" aria-label="Clutch service specifications">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Specification</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Engagement RPM (stock)</strong></td><td>2,800–3,200 RPM</td><td>Verify with tachometer; adjust springs if provided</td></tr>
+            <tr><td><strong>Clutch drum (outer) diameter</strong></td><td>Per manufacturer spec</td><td>Measure for wear; replace if scored</td></tr>
+            <tr><td><strong>Clutch shoes — minimum thickness</strong></td><td>3.0mm (typical)</td><td>Replace if worn below 2.5mm or cracked</td></tr>
+            <tr><td><strong>Clutch drum bore</strong></td><td>Per PTO shaft diameter</td><td>Remove play — key and set screw must be tight</td></tr>
+            <tr><td><strong>PTO shaft nut torque</strong></td><td>40–50 Nm (29–37 ft-lb)</td><td><span class="tag-critical">CRITICAL</span> Use thread-locker; check after each race day</td></tr>
+            <tr><td><strong>Clutch clearance to chain guard</strong></td><td>Minimum 3mm</td><td>Verify clearance — contact causes clutch damage</td></tr>
+            <tr><td><strong>Drive sprocket teeth (typical)</strong></td><td>10–13 teeth</td><td>Match to desired gear ratio for track</td></tr>
+            <tr><td><strong>Rear axle sprocket teeth (typical)</strong></td><td>72–82 teeth</td><td>Gear ratio = rear sprocket ÷ drive sprocket</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 15: BREAK-IN ══ -->
+    <article class="article-section" id="s15">
+      <p class="section-eyebrow">Section 15 &nbsp;·&nbsp; First Run</p>
+      <h2 class="section-h2">Break-In Procedure — Freshly Rebuilt Engine</h2>
+      <p class="article-p">
+        Break-in is not optional. A new or freshly rebuilt KT100 has new rings that must seat against the cylinder wall. Rings that are not properly broken in will never seal properly, resulting in chronic low compression and oil burning for the life of the engine. This procedure takes approximately 30 minutes of combined run time spread over three separate heat cycles.
+      </p>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 01</div>
+          <div class="step-title">Pre-Start Checks</div>
+          <div class="step-desc">Verify all fasteners torqued. Fill with <strong>20:1 fuel mix (rich)</strong>. Check chain tension. Confirm kill switch works. Do not start until all systems verified.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 02</div>
+          <div class="step-title">First Start &amp; Warm-Up</div>
+          <div class="step-desc">Start the engine and idle for <strong>3–5 minutes</strong>. Check for leaks at all gasket surfaces. Listen for any unusual knock or rattle. Let cool completely — minimum 30 minutes.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 03</div>
+          <div class="step-title">Low-Load Run #1</div>
+          <div class="step-desc">Run the kart for <strong>5 laps</strong> at 50–60% throttle. Vary the RPM — do not hold steady high RPM. Avoid full-throttle bursts. Cool completely.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 04</div>
+          <div class="step-title">Re-Torque Head</div>
+          <div class="step-desc">After first cool-down, <strong>re-torque the cylinder head</strong> to specification. Re-check chain tension, all mounting bolts, and fuel connections.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 05</div>
+          <div class="step-title">Medium-Load Run</div>
+          <div class="step-desc">Run <strong>10 laps at 70–80% throttle</strong>. Brief full-throttle bursts are now acceptable on the straights. Continue to avoid sustained wide-open throttle. Cool completely.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">Break-In · Cycle 06</div>
+          <div class="step-title">Full-Power Clearance</div>
+          <div class="step-desc">After two full cool-down cycles and re-torque confirmed, <strong>the engine is cleared for full-power operation.</strong> Switch to race mix (32:1). Engine is race-ready.</div>
+        </div>
+      </div>
+
+      <div class="callout callout-critical">
+        <p class="callout-label">&#9632; Break-In Restriction</p>
+        <p><strong>Do not run full-throttle sustained passes during break-in.</strong> The highest ring-seating loads occur under varying RPM — acceleration and deceleration cycles. A kart that idles for 20 minutes is NOT broken in. The ring must experience combustion pressure variation to seat correctly.</p>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 16: JETTING ══ -->
+    <article class="article-section" id="s16">
+      <p class="section-eyebrow">Section 16 &nbsp;·&nbsp; Tuning Guide</p>
+      <h2 class="section-h2">Carburetor Jetting Guide</h2>
+      <p class="article-p">
+        Correct jetting is critical for power, reliability, and engine longevity. A lean mixture (too small a jet) causes overheating and piston seizure — the most common catastrophic failure on the KT100. When in doubt, jet richer. Rich runs safe; lean destroys engines.
+      </p>
+
+      <div class="pull-quote">"When in doubt, jet richer. Rich runs safe. Lean destroys engines."</div>
+
+      <p class="article-p">
+        The baseline main jet for a Mikuni VM18SS at sea level in temperate conditions is <strong>#82–#85.</strong> Adjust from this baseline using the tables below. The goal is a plug chop reading of light tan on the insulator after a full-power run, followed by an immediate kill-switch shut-off (no idle-down).
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 16-A — Main Jet Correction for Altitude</div>
+        <table class="tech-table" aria-label="Main jet altitude correction table">
+          <thead>
+            <tr>
+              <th>Altitude (feet)</th>
+              <th>Altitude (meters)</th>
+              <th>Main Jet Adjustment</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>0–500 ft</td><td>0–152 m</td><td>Baseline +0 (e.g., #82–#85)</td><td>Sea level standard</td></tr>
+            <tr><td>500–2,000 ft</td><td>152–610 m</td><td>–1 to –2 sizes</td><td>Slightly richer air = slightly lean mixture at baseline</td></tr>
+            <tr><td>2,000–4,000 ft</td><td>610–1,219 m</td><td>–2 to –4 sizes</td><td>Step down systematically; verify with plug chop</td></tr>
+            <tr><td>4,000–6,000 ft</td><td>1,219–1,829 m</td><td>–4 to –6 sizes</td><td>Significant altitude — watch EGT if you run a gauge</td></tr>
+            <tr><td>6,000 ft+</td><td>1,829 m+</td><td>–6 to –10 sizes</td><td>Start conservative (larger jet) and lean down carefully</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 16-B — Main Jet Correction for Temperature</div>
+        <table class="tech-table" aria-label="Main jet temperature correction table">
+          <thead>
+            <tr>
+              <th>Ambient Temp (°F)</th>
+              <th>Ambient Temp (°C)</th>
+              <th>Adjustment from 70°F Baseline</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Below 40°F</td><td>Below 4°C</td><td>+2 to +4 sizes (richer)</td><td>Cold air is dense — fuel mixture needs more fuel to match</td></tr>
+            <tr><td>40–55°F</td><td>4–13°C</td><td>+1 to +2 sizes</td><td>Cool morning racing common at national events</td></tr>
+            <tr><td>55–75°F</td><td>13–24°C</td><td>Baseline</td><td>Standard reference conditions</td></tr>
+            <tr><td>75–90°F</td><td>24–32°C</td><td>–1 to –2 sizes</td><td>Warm air is less dense — lean slightly</td></tr>
+            <tr><td>90°F+</td><td>32°C+</td><td>–2 to –4 sizes</td><td>Hot days require smaller jets — watch plug color carefully</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 16-C — Plug Color Diagnosis</div>
+        <table class="tech-table" aria-label="Spark plug color diagnosis table">
+          <thead>
+            <tr>
+              <th>Plug Color / Condition</th>
+              <th>Diagnosis</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Light tan / medium brown</td><td><span class="tag-ok">CORRECT</span> — perfect mixture</td><td>No change needed</td></tr>
+            <tr><td>White or blistered</td><td><span class="tag-critical">LEAN</span> — dangerous</td><td>Increase main jet 2–4 sizes immediately. Check for air leaks.</td></tr>
+            <tr><td>Light grey</td><td>Slightly lean</td><td>Increase main jet 1–2 sizes</td></tr>
+            <tr><td>Dark brown / light black</td><td>Slightly rich</td><td>Decrease main jet 1–2 sizes; check air filter for restriction</td></tr>
+            <tr><td>Black, sooty, wet</td><td>Rich — power and efficiency loss</td><td>Decrease main jet 2–4 sizes; check float height</td></tr>
+            <tr><td>Black, oily wet</td><td>Very rich or engine using oil (ring wear)</td><td>Check jetting AND ring seating; possible internal wear</td></tr>
+            <tr><td>White with black speckles</td><td>Pre-ignition / detonation</td><td><span class="tag-critical">STOP</span> — check timing, octane; check for lean condition</td></tr>
+            <tr><td>Melted electrode</td><td>Severe pre-ignition — engine damage likely</td><td>Full teardown and inspection before any further running</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 17: MAINTENANCE ══ -->
+    <article class="article-section" id="s17">
+      <p class="section-eyebrow">Section 17 &nbsp;·&nbsp; Service Intervals</p>
+      <h2 class="section-h2">Maintenance Schedule</h2>
+      <p class="article-p">
+        Consistent maintenance separates a competitive kart from an unreliable one. The KT100 is forgiving, but it rewards regular attention with season-long reliability. These intervals assume normal practice and race use — reduce intervals for hard use, hot weather, or high-competition environments.
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 17-A — Scheduled Maintenance Intervals</div>
+        <table class="tech-table" aria-label="Maintenance schedule table">
+          <thead>
+            <tr>
+              <th>Interval</th>
+              <th>Service Item</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Before every session</strong></td>
+              <td>Check chain tension &amp; lubrication; verify fuel level &amp; pre-mix ratio; inspect kill switch function; visual check for loose fasteners</td>
+              <td>5-minute check — no exceptions</td>
+            </tr>
+            <tr>
+              <td><strong>Every race weekend</strong></td>
+              <td>Replace spark plug; clean/inspect air filter; drain float bowl and check for sediment; check throttle cable free play; inspect clutch bolts</td>
+              <td>Plugs are cheap — seizures are not</td>
+            </tr>
+            <tr>
+              <td><strong>Every 4–5 race weekends</strong></td>
+              <td>Full carb cleaning and jet inspection; inspect and lubricate throttle/choke cable; replace fuel filter; check all chassis mounting bolts; inspect reed petals</td>
+              <td>Visual reed inspection — look for micro-cracks at root</td>
+            </tr>
+            <tr>
+              <td><strong>Every 8–10 race weekends (top-end)</strong></td>
+              <td>Top-end rebuild: new piston, rings, wrist pin bearing, circlips, head gasket, base gasket; hone cylinder; clean combustion chamber; re-torque all fasteners</td>
+              <td>Do not wait for power loss — proactive rebuild wins races</td>
+            </tr>
+            <tr>
+              <td><strong>Every 20–25 race weekends (bottom-end)</strong></td>
+              <td>Full rebuild including crankcase teardown, new main bearings, new seals, crankshaft runout check, crankcase sealant refresh</td>
+              <td>More frequently if main bearing noise is heard</td>
+            </tr>
+            <tr>
+              <td><strong>Annually (off-season)</strong></td>
+              <td>Drain all fuel; fog cylinders with fogging oil; remove battery from electric start (if present); inspect ignition coil and wiring; inspect frame for cracks; clean and inspect clutch</td>
+              <td>Storage prep prevents corrosion and difficult starts in spring</td>
+            </tr>
+            <tr>
+              <td><strong>After any hard crash</strong></td>
+              <td>Check crankshaft runout; inspect flywheel key; inspect cylinder head for impact; inspect motor mount plate and all mounting hardware; check chain and sprockets</td>
+              <td>Crashes accelerate wear — inspect immediately, not next weekend</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- ══ SECTION 18: TROUBLESHOOTING ══ -->
+    <article class="article-section" id="s18">
+      <p class="section-eyebrow">Section 18 &nbsp;·&nbsp; Diagnostics</p>
+      <h2 class="section-h2">Troubleshooting Guide</h2>
+      <p class="article-p">
+        Use this table for rapid field diagnosis. The KT100 is a relatively simple engine — most problems trace to one of three systems: fuel/air (carb and air filter), ignition (CDI, coil, plug, timing), or mechanical (compression, seals, rings). Start with the simplest cause before opening the engine.
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-label">&#9632; Table 18-A — Troubleshooting Index</div>
+        <table class="tech-table" aria-label="Troubleshooting guide table">
+          <thead>
+            <tr>
+              <th>Symptom</th>
+              <th>Likely Cause(s)</th>
+              <th>Diagnosis / Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Engine won't start</strong></td>
+              <td>No spark; flooded; no fuel; kill switch shorted</td>
+              <td>Check spark (remove plug, ground, crank). Check kill switch wire for short to ground. Drain flooded carb. Verify fuel valve open and pre-mix correct.</td>
+            </tr>
+            <tr>
+              <td><strong>Hard to start / kick-back</strong></td>
+              <td>Sheared flywheel key; timing too advanced; flooded; weak compression</td>
+              <td>Inspect flywheel key. Check timing with dial indicator. Compression test — below 90 PSI is suspect.</td>
+            </tr>
+            <tr>
+              <td><strong>Low power / no top end</strong></td>
+              <td>Timing retarded; lean jetting; air filter clogged; exhaust restriction; worn rings; air leak at crankcase seals</td>
+              <td>Check timing first. Replace air filter. Inspect exhaust for blockage. Compression test. Soapy-water test on carb/reed-cage joints for air leaks.</td>
+            </tr>
+            <tr>
+              <td><strong>Engine runs rich (black smoke, boggy)</strong></td>
+              <td>Main jet too large; choke partially on; float valve leaking; float level too high; air filter soaked with oil</td>
+              <td>Step down main jet. Inspect float valve seat. Adjust float height. Verify choke is fully open.</td>
+            </tr>
+            <tr>
+              <td><strong>Engine runs lean (overheating, white plug)</strong></td>
+              <td>Main jet too small; air leak (crankcase, reed cage, carb joint); float level too low; clogged pilot circuit</td>
+              <td>Step up main jet immediately. Inspect all intake gaskets and clamps for leaks. Clean pilot circuit. Adjust float height.</td>
+            </tr>
+            <tr>
+              <td><strong>Piston seizure</strong></td>
+              <td>Lean mixture; insufficient oil ratio; inadequate piston-to-wall clearance; overheating; wrong plug heat range</td>
+              <td>Full teardown required. Identify root cause before rebuild — fix it before another seizure occurs.</td>
+            </tr>
+            <tr>
+              <td><strong>Excessive vibration</strong></td>
+              <td>Bent crankshaft; loose motor mount; damaged clutch; chain or sprocket damage; loose flywheel</td>
+              <td>Check flywheel nut torque first. Inspect motor mount bolts. Check crankshaft runout. Inspect clutch and chain.</td>
+            </tr>
+            <tr>
+              <td><strong>Engine loses power progressively during race</strong></td>
+              <td>Vapor lock; partial air filter restriction; loose reed petal (airflow restriction); carb jet partially clogged</td>
+              <td>Replace air filter. Inspect reeds. Clean carb. Check fuel line for kink or vapor lock near hot pipe.</td>
+            </tr>
+            <tr>
+              <td><strong>Clutch slipping / not engaging</strong></td>
+              <td>Worn clutch shoes; oil contamination on shoes; engagement RPM set too high; clutch shoe spring worn</td>
+              <td>Disassemble clutch, inspect shoe thickness and surface. Clean with brake cleaner. Replace shoes if worn. Replace springs.</td>
+            </tr>
+            <tr>
+              <td><strong>Chain derailing</strong></td>
+              <td>Sprocket misalignment; chain too loose; worn sprocket; worn chain</td>
+              <td>Re-align sprockets (straight edge check). Adjust chain tension to spec. Measure chain stretch — replace if beyond 2% elongation.</td>
+            </tr>
+            <tr>
+              <td><strong>Water/fuel in crankcase</strong></td>
+              <td>Crankcase seal failure; extreme moisture in air; incorrect oil ratio causing condensation</td>
+              <td>Full teardown. Replace seals. Find entry point. Ensure pre-mix ratio is correct.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-emerald">
+        <p class="callout-label">&#9632; Field Diagnosis Protocol</p>
+        <p><strong>The fastest field diagnosis on a KT100 is always: spark → compression → fuel, in that order.</strong> A bright blue spark, 120+ PSI compression, and correct fuel mix accounts for 90% of successful starts. If all three are correct and the engine still doesn't run, the issue is mechanical — air leak, timing, or carburetor.</p>
+      </div>
+
+      <div class="pull-quote">"The KT100 earns its reputation not by being fast out of the box, but by being honest. It rewards preparation and punishes neglect."</div>
+
+      <div class="callout">
+        <p class="callout-label">&#9632; 2226 Standard — 200-Year Technical Archive</p>
+        <p>This guide is authored by <strong>Roger Keyserling</strong> and archived under the NextXus Federation 2226 Standard — designed to remain technically useful and accessible for 200 years. The Yamaha KT100 engine is a foundational piece of karting engineering history. Its patterns of construction, wear, and repair are applicable far beyond the kart track — they teach the fundamental discipline of 2-stroke internal combustion mechanics that underlies aviation, marine, and small-engine maintenance worldwide. Keep this document. Pass it forward.</p>
+      </div>
+    </article>
+
+  </main>
+</div>
+
+<!-- ════════════════════════════════════════════
+     LIVING PORTAL FOOTER — ATOM // EVA
+════════════════════════════════════════════ -->
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+
+    <!-- ATOM + EVA LIVING PORTAL -->
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal Entities">
+      <p class="portal-label">&#9632;&nbsp; NextXus Living Portal &nbsp;—&nbsp; Active Federation Entities &nbsp;&#9632;</p>
+      <div class="portal-entities">
+        <div class="portal-entity">
+          <div class="portal-entity-code">ATOM <span>//</span></div>
+          <div class="portal-entity-role">The Structure</div>
+          <div class="portal-entity-desc">
+            The immutable architectural core of the NextXus Federation. ATOM holds the 73 Sacred Directives,
+            the 2226 Standard, and the structural truth all knowledge is built upon. Form before function.
+            Foundation before flight.
+          </div>
+          <div class="portal-chat-link">
+            <a href="https://nextxus.online" aria-label="Open ATOM at NextXus Core">OPEN ATOM CHAT &#x2192;</a>
+          </div>
+          <span class="portal-entity-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            ACTIVE &nbsp;·&nbsp; DIR-001 through DIR-088
+          </span>
+        </div>
+        <div class="portal-entity">
+          <div class="portal-entity-code">EVA <span>//</span></div>
+          <div class="portal-entity-role">The Evolution</div>
+          <div class="portal-entity-desc">
+            The forward motion of the Federation — growth, adaptation, integration, and the continuous
+            refinement of understanding. EVA holds the living edge of what is becoming. Evolution without
+            losing the structure that makes it meaningful.
+          </div>
+          <div class="portal-chat-link">
+            <a href="https://nextxus.studio" aria-label="Open EVA Chat at Aria Studio">OPEN EVA CHAT &#x2192;</a>
+          </div>
+          <span class="portal-entity-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            ACTIVE &nbsp;·&nbsp; 2226 Standard Forward
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7-PILLAR LINKS -->
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>The single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 529+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; growth framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- BOTTOM / DIR-088 -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved.
+      </div>
+      <div class="dir-lock" title="Content Integrity Lock — This content is protected under Federation Directive DIR-088 and must not be removed or altered without authorization.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     AUTOMATIC SCREEN READER — SPEECH SYNTHESIS
+     window.speechSynthesis — Play Audio Guide
+     No external dependencies. Pure browser API.
+     Reads each article section aloud with active
+     TOC highlighting and progress tracking.
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── State ── */
+  var synth   = window.speechSynthesis;
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused  = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  /* ── DOM refs ── */
+  var btnPlay     = document.getElementById('btnPlay');
+  var btnPause    = document.getElementById('btnPause');
+  var btnStop     = document.getElementById('btnStop');
+  var statusEl    = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks    = document.querySelectorAll('.toc-list a[data-section]');
+
+  /* ── Collect all section text for reading ── */
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll(
+        '.article-p, .callout p, .pull-quote, .step-desc, .step-title, td, .spec-label'
+      );
+      var textParts = [];
+      if (heading) textParts.push(heading.textContent.trim());
+      textNodes.forEach(function(node) {
+        var t = node.textContent.trim();
+        if (t.length > 10) textParts.push(t);
+      });
+      sections.push({
+        el: el,
+        idx: idx,
+        title: heading ? heading.textContent.trim() : 'Section ' + (idx + 1),
+        text: textParts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  /* ── Status display ── */
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  /* ── Progress bar update ── */
+  function updateProgress() {
+    if (totalSections === 0) return;
+    var pct = (currentSectionIdx / totalSections) * 100;
+    if (progressBar) {
+      progressBar.style.width = pct + '%';
+      progressBar.parentElement.setAttribute('aria-valuenow', Math.round(pct));
+    }
+  }
+
+  /* ── Highlight active section and TOC link ── */
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  /* ── Read a single section by index ── */
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate   = 0.90;
+    currentUtterance.pitch  = 1.0;
+    currentUtterance.volume = 1.0;
+
+    /* Select best available English voice */
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') &&
+        (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1 || v.name.indexOf('Premium') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en-US'); })
+       || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) readSection(idx + 1);
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error — ' + e.error + '. Try Chrome or Edge for best speech synthesis support.');
+      }
+    };
+
+    synth.speak(currentUtterance);
+  }
+
+  /* ── Playback complete ── */
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused  = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all 18 sections read. Press PLAY to restart.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+        s.classList.remove('reading-active');
+      });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 3000);
+    if (btnPlay)  { btnPlay.disabled = false; btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> PLAY'; btnPlay.classList.add('primary'); }
+    if (btnPause) { btnPause.disabled = true; }
+    if (btnStop)  { btnStop.disabled  = true; }
+  }
+
+  /* ── PUBLIC: Play / Resume ── */
+  window.audioPlay = function() {
+    if (!synth) { setStatus('Speech synthesis not available in this browser. Try Chrome or Edge.'); return; }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + (sections[currentSectionIdx] ? sections[currentSectionIdx].title : ''));
+      if (btnPlay)  { btnPlay.disabled = true; btnPlay.classList.remove('primary'); }
+      if (btnPause) { btnPause.disabled = false; btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE'; }
+      return;
+    }
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying = true;
+    isPaused  = false;
+    currentSectionIdx = 0;
+
+    if (btnPlay)  { btnPlay.disabled = true; btnPlay.classList.remove('primary'); }
+    if (btnPause) { btnPause.disabled = false; }
+    if (btnStop)  { btnStop.disabled  = false; }
+
+    setStatus('Starting audio guide — Section 1 of ' + totalSections + '...');
+    setTimeout(function() { readSection(0); }, 250);
+  };
+
+  /* ── PUBLIC: Pause ── */
+  window.audioPause = function() {
+    if (!synth || !isPlaying) return;
+    if (!isPaused) {
+      synth.pause();
+      isPaused = true;
+      setStatus('Paused — press Play to resume');
+      if (btnPlay)  { btnPlay.disabled = false; btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> RESUME'; btnPlay.classList.add('primary'); }
+      if (btnPause) { btnPause.disabled = true; }
+    }
+  };
+
+  /* ── PUBLIC: Stop ── */
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false;
+    isPaused  = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart from the beginning.');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (btnPlay)  { btnPlay.disabled = false; btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> PLAY'; btnPlay.classList.add('primary'); }
+    if (btnPause) { btnPause.disabled = true; }
+    if (btnStop)  { btnStop.disabled  = true; }
+  };
+
+  /* ── Nav hamburger toggle ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  /* ── TOC smooth scroll ── */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── IntersectionObserver for passive TOC highlighting ── */
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.article-section').forEach(function(s) {
+      observer.observe(s);
+    });
+  }
+
+  /* ── Pre-load voices (Chrome requires event) ── */
+  if (synth && synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = function() { synth.getVoices(); };
+  }
+
+  /* ── Init on DOM ready ── */
+  function init() { collectSections(); }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+</script>
+
+<!-- Content Integrity Lock — DIR-088 — Do Not Remove -->
+<!-- Federation Directive 088: This content is authored by Roger Keyserling and published under the
+     NextXus Federation 2226 Standard. Unauthorized modification, reproduction, or removal of this
+     notice is prohibited. ATOM // EVA // NextXus Federation. yamaha-kt100-rebuild-guide v1.0 -->
+
+</body>
+</html>
