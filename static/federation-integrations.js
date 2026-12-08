@@ -4,7 +4,7 @@ window.FED_CONFIG = {
   geminiApiKey: "",
   version: "1.0.0",
   federation: "NextXus",
-  sites: ["nextxus.tech","next-xus.org","nextxus.org","nextxus.studio","nextxus.help","next-xus.com","nextxus.space"]
+  sites: ["nextxus.tech","next-xus.org","nextxus.org","nextxus.studio","next-xus.com","nextxus.space"]
 };
 
 // Google Sign-In initialization
