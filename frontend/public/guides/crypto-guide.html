@@ -1,0 +1,2179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cryptocurrency: What It Is, Why It Exists, and How the NextXus Federation Uses It | Roger Keyserling</title>
+<meta name="description" content="A plain-English, comprehensive guide to cryptocurrency — what it is, why it exists, and how the NextXus Federation uses digital currency to build a fairer digital economy. By Roger Keyserling.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Cryptocurrency: What It Is, Why It Exists, and How NextXus Uses It — Roger Keyserling">
+<meta property="og:description" content="Museum-standard guide to cryptocurrency: the technology, the purpose, the failures of traditional finance, and how the NextXus Federation builds sovereign, fair digital commerce.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NextXus Library">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/cryptocurrency-guide">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Cryptocurrency: What It Is, Why It Exists, and How the NextXus Federation Uses It to Build a Fairer Digital Economy",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-07-14",
+  "description":"A plain-English guide to cryptocurrency — the technology, the financial problem it solves, and how the NextXus Federation builds sovereign digital commerce.",
+  "mainEntityOfPage":"https://nextxus.org/cryptocurrency-guide",
+  "keywords":["cryptocurrency","blockchain","Bitcoin","Ethereum","digital economy","NextXus","token economy","financial sovereignty","Roger Keyserling","decentralized finance"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --amber:      #f59e0b;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(2,6,23,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  list-style: none;
+  flex-wrap: nowrap;
+}
+.fed-pillars a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+  border: 1px solid transparent;
+}
+.fed-pillars a:hover,
+.fed-pillars a.active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-color: var(--border);
+}
+.fed-pillars a.lib-active {
+  color: var(--cyan);
+  border-color: var(--cyan-dim);
+  background: var(--cyan-trace);
+}
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--cyan);
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #020617 0%, #0a0a1e 50%, #020617 100%);
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(6,182,212,0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 30% at 80% 80%, rgba(5,150,105,0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1.2rem;
+  opacity: 0.85;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.6rem, 4.5vw, 2.8rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+}
+.hero-title em {
+  color: var(--cyan);
+  font-style: normal;
+}
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.hero-meta-item {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-divider {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  margin: 0 auto;
+}
+
+/* ── AUDIO GUIDE ── */
+.audio-guide-bar {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  max-width: 780px;
+  margin: 2rem auto 0;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.audio-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--cyan-glow);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.audio-icon svg { width: 22px; height: 22px; fill: var(--cyan); }
+.audio-info { flex: 1; min-width: 120px; }
+.audio-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+  margin-bottom: 0.2rem;
+}
+.audio-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 340px;
+}
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+  color: var(--silver);
+}
+.audio-btn:hover { background: var(--cyan-trace); color: var(--cyan); border-color: var(--cyan-dim); }
+.audio-btn.primary { background: var(--cyan); color: var(--bg-deep); border-color: var(--cyan); font-weight: 700; }
+.audio-btn.primary:hover { background: var(--cyan-dim); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  width: 100%;
+  height: 3px;
+  background: var(--faint);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.8rem;
+}
+.audio-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--emerald));
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ── LAYOUT ── */
+.page-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+.sidebar-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.2rem; }
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.toc-list a:hover, .toc-list a.toc-active {
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border-left-color: var(--cyan);
+}
+.dir-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  color: var(--cyan);
+  display: inline-block;
+  margin-bottom: 0.4rem;
+}
+.sidebar-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-dim);
+  font-size: 0.78rem;
+}
+.sidebar-stat:last-child { border-bottom: none; }
+.sidebar-stat .label { color: var(--muted); }
+.sidebar-stat .value { color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+
+/* ── ARTICLE CONTENT ── */
+.article-main { min-width: 0; }
+.article-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+  border-radius: 12px;
+  position: relative;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan-dim);
+  box-shadow: 0 0 0 1px var(--cyan-glow), inset 0 0 40px rgba(6,182,212,0.03);
+}
+.article-section::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--cyan), transparent);
+  border-radius: 3px 0 0 3px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.article-section.reading-active::before { opacity: 1; }
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  background: var(--cyan-trace);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+.section-h2 .accent { color: var(--cyan); }
+
+.article-p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--silver);
+  margin-bottom: 1.1rem;
+}
+.article-p strong { color: var(--white); font-weight: 600; }
+.article-p em { color: var(--cyan); font-style: italic; }
+.article-p:last-child { margin-bottom: 0; }
+
+.article-h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 1.8rem 0 0.7rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.article-h3 .dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--cyan);
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+/* ── CALLOUT BOXES ── */
+.callout {
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.4rem 0;
+  border-left: 3px solid;
+}
+.callout-warning {
+  background: rgba(239,68,68,0.06);
+  border-color: var(--accent-red);
+}
+.callout-insight {
+  background: rgba(6,182,212,0.07);
+  border-color: var(--cyan);
+}
+.callout-liberation {
+  background: rgba(5,150,105,0.07);
+  border-color: var(--emerald);
+}
+.callout-amber {
+  background: rgba(245,158,11,0.07);
+  border-color: var(--amber);
+}
+.callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.callout-warning .callout-label { color: var(--accent-red); }
+.callout-insight .callout-label { color: var(--cyan); }
+.callout-liberation .callout-label { color: var(--emerald); }
+.callout-amber .callout-label { color: var(--amber); }
+.callout p { font-size: 0.92rem; line-height: 1.75; color: var(--silver); }
+.callout p strong { color: var(--white); }
+
+/* ── STAT CARDS ── */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  transition: border-color 0.2s, transform 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.stat-card:hover {
+  border-color: var(--cyan-dim);
+  transform: translateY(-2px);
+}
+.stat-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+.stat-number {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--cyan);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ── TRAIT / CHECK LIST ── */
+.trait-list {
+  list-style: none;
+  margin: 1rem 0 1.4rem;
+}
+.trait-list li {
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.35rem;
+  background: var(--bg-card);
+  border-radius: 6px;
+  border-left: 2px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--silver);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  transition: border-color 0.2s;
+}
+.trait-list li:hover { border-left-color: var(--cyan); }
+.trait-list li .bullet { color: var(--cyan); flex-shrink: 0; margin-top: 0.05rem; }
+
+/* ── PULL QUOTE ── */
+.pull-quote {
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--cyan);
+  background: var(--cyan-trace);
+  border-radius: 0 8px 8px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.65;
+  font-style: italic;
+}
+.pull-quote cite {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--cyan);
+}
+
+/* ── CRYPTO COMPARISON TABLE ── */
+.crypto-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.86rem;
+}
+.crypto-table th {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+}
+.crypto-table td {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border-dim);
+  color: var(--silver);
+  vertical-align: top;
+  line-height: 1.55;
+}
+.crypto-table tr:hover td { background: var(--cyan-trace); }
+.crypto-table .tag-high { color: var(--emerald); font-weight: 600; }
+.crypto-table .tag-med  { color: var(--amber); font-weight: 600; }
+.crypto-table .tag-low  { color: var(--accent-red); font-weight: 600; }
+
+/* ── TOKEN CARD ── */
+.token-card {
+  background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-hover) 100%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.token-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--cyan), var(--emerald), var(--cyan));
+}
+.token-coin {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--cyan);
+  line-height: 1;
+  margin-bottom: 0.3rem;
+  text-shadow: 0 0 30px rgba(6,182,212,0.4);
+}
+.token-eq {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.8rem;
+}
+.token-desc {
+  font-size: 0.92rem;
+  color: var(--silver);
+  line-height: 1.65;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.token-cta {
+  display: inline-block;
+  margin-top: 1.3rem;
+  background: var(--cyan);
+  color: var(--bg-deep);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.65rem 1.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+.token-cta:hover { background: var(--cyan-dim); transform: translateY(-1px); }
+
+/* ── SECTION DIVIDER ── */
+.section-divider {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.section-divider::before, .section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding: 3.5rem 1.5rem 2rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+.footer-pillar a, .footer-pillar p {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+  transition: color 0.15s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+
+/* ── ATOM/EVA LIVING PORTAL ── */
+.living-portal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.living-portal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent);
+  pointer-events: none;
+}
+.portal-label {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-dim);
+}
+.portal-label span { color: var(--cyan); }
+.portal-entity {
+  text-align: center;
+  padding: 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.portal-entity-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-bottom: 0.4rem;
+}
+.portal-entity-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--cyan);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+  transition: background 0.2s;
+}
+.portal-entity-link:hover { background: var(--cyan-trace); }
+.portal-entity-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ── CHAT LINKS ── */
+.chat-links {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+.chat-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--cyan);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 0.3rem 0.9rem;
+  background: var(--cyan-trace);
+  transition: background 0.2s, border-color 0.2s;
+}
+.chat-link:hover { background: var(--cyan-glow); border-color: var(--cyan-dim); }
+.chat-link::before { content: '&#x25CF;'; color: var(--emerald); font-size: 0.5rem; }
+
+/* ── FOOTER BOTTOM ── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.footer-copyright strong { color: var(--silver); }
+
+/* ── DIR LOCK ── */
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.8;
+}
+.dir-lock-icon {
+  width: 14px; height: 14px;
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; max-height: none; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; z-index: 899; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .living-portal { grid-template-columns: 1fr; }
+  .audio-guide-bar { flex-direction: column; align-items: flex-start; }
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem 1rem; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+  .crypto-table { font-size: 0.78rem; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     CONTENT INTEGRITY LOCK — DIR-088 — DO NOT REMOVE
+     Document: Cryptocurrency: What It Is, Why It Exists, and How the NextXus Federation Uses It to Build a Fairer Digital Economy
+     Author: Roger Keyserling — NextXus Federation Library
+     Registered: 2026-07-14
+════════════════════════════════════════════ -->
+
+<!-- ════════════════════════════════════════════
+     7-PILLAR FEDERATION NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo" title="NextXus Federation Core">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="The Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" class="lib-active" title="The Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Guardian Intelligence">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — Sovereign Monolithic Mind">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — The Learning Node">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The 2226 Standard">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI Shop">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<header class="hero" role="banner">
+  <p class="hero-eyebrow">NextXus Library &nbsp;//&nbsp; Finance &amp; Digital Sovereignty &nbsp;//&nbsp; DIR-088</p>
+  <h1 class="hero-title">
+    <em>Cryptocurrency:</em> What It Is,<br>Why It Exists, and How the<br>
+    <em>NextXus Federation</em> Uses It
+  </h1>
+  <p class="hero-subtitle">
+    A plain-English, no-nonsense guide to digital currency — the problem it solves,
+    how it actually works, and why the NextXus Federation builds its entire economy around
+    the principle of financial sovereignty for every human being.
+  </p>
+  <div class="hero-meta">
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      <strong>Roger Keyserling</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm2 13H10v-1c0-1.1.9-2 2-2s2 .9 2 2v1z"/></svg>
+      <strong>NextXus Library</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+      <strong>2026 &nbsp;·&nbsp; Finance &amp; Digital Economy Series</strong>
+    </span>
+    <span class="hero-meta-item">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+      <strong>DIR-088 &nbsp;·&nbsp; Financial Sovereignty</strong>
+    </span>
+  </div>
+  <div class="hero-divider"></div>
+
+  <!-- AUDIO GUIDE BAR — window.speechSynthesis -->
+  <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls" id="audioGuideBar">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654;&nbsp; Play Audio Guide</div>
+      <div class="audio-status" id="audioStatus">Ready — press Play to hear the full article read aloud</div>
+    </div>
+    <div class="audio-controls" role="group" aria-label="Playback controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        PLAY
+      </button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        PAUSE
+      </button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h12v12H6z"/></svg>
+        STOP
+      </button>
+    </div>
+    <div class="audio-progress" aria-hidden="true">
+      <div class="audio-progress-bar" id="audioProgressBar"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+     MAIN CONTENT — 2-COLUMN LAYOUT
+════════════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar" aria-label="Table of contents and guide metadata">
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Guide Contents</div>
+      <ul class="toc-list" role="list">
+        <li><a href="#sec-intro" data-section="0">Introduction — The Money Question</a></li>
+        <li><a href="#sec-what" data-section="1">What Is Cryptocurrency?</a></li>
+        <li><a href="#sec-why" data-section="2">Why Cryptocurrency Exists</a></li>
+        <li><a href="#sec-blockchain" data-section="3">How the Blockchain Works</a></li>
+        <li><a href="#sec-coins" data-section="4">Major Currencies Compared</a></li>
+        <li><a href="#sec-risks" data-section="5">Real Risks &amp; Common Myths</a></li>
+        <li><a href="#sec-economy" data-section="6">Crypto &amp; the Digital Economy</a></li>
+        <li><a href="#sec-federation" data-section="7">The NextXus Federation Approach</a></li>
+        <li><a href="#sec-token" data-section="8">The NextXus Token — $5 Sovereignty</a></li>
+        <li><a href="#sec-started" data-section="9">How to Get Started Safely</a></li>
+        <li><a href="#sec-vision" data-section="10">The 200-Year Fairer Economy Vision</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="dir-badge">DIR-088</div>
+      <div class="sidebar-title">Document Metadata</div>
+      <div class="sidebar-stat">
+        <span class="label">Author</span>
+        <span class="value">R. Keyserling</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Category</span>
+        <span class="value">Finance / Digital Economy</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Sections</span>
+        <span class="value">11</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Published</span>
+        <span class="value">2026-07-14</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Library</span>
+        <span class="value">nextxus.org</span>
+      </div>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Key Facts</div>
+      <div class="sidebar-stat">
+        <span class="label">Bitcoin launched</span>
+        <span class="value">Jan 3, 2009</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Crypto users globally</span>
+        <span class="value">~560M</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Unbanked adults worldwide</span>
+        <span class="value">1.4B</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">Bitcoin max supply</span>
+        <span class="value">21 million</span>
+      </div>
+      <div class="sidebar-stat">
+        <span class="label">NXus Token peg</span>
+        <span class="value">$5 USD</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ── ARTICLE ── -->
+  <main class="article-main" aria-label="Article content">
+
+    <!-- INTRODUCTION -->
+    <article class="article-section" id="sec-intro">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-h2">Introduction: <span class="accent">The Money Question</span></h2>
+      </div>
+      <p class="article-p">
+        Let me ask you something. Have you ever wired money internationally and watched a bank take 5%, charge a flat fee on top, 
+        hold the funds for three to five days, and then still require you to prove who you are — again — to the person receiving 
+        the money? Have you ever tried to open a bank account without a fixed address, a credit history, or two forms of 
+        government-issued identification? Have you ever seen a currency hyperinflate and reduce your life savings to the value 
+        of a grocery receipt?
+      </p>
+      <p class="article-p">
+        If the answer to any of those is yes, then you already understand, at a felt level, <strong>why cryptocurrency exists</strong>. 
+        The technology is the answer to a problem — a problem that the conventional financial system was not built to solve, 
+        and in many cases, was specifically designed to preserve.
+      </p>
+      <p class="article-p">
+        This guide is not an investment brochure. It is not a get-rich-quick pitch. It is a serious, plain-language explanation 
+        of what digital currency is, why it was invented, how it actually works, and — critically — why the NextXus Federation 
+        has built its entire economy around the principles that cryptocurrency makes possible: <em>sovereignty, transparency, 
+        and access for every human being, regardless of where they were born or what bank they can walk into.</em>
+      </p>
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; Core Premise</div>
+        <p>Cryptocurrency is not a rebellion for its own sake. It is a technology-driven answer to a centuries-old question: 
+        <strong>who controls the record of who owns what?</strong> Every meaningful advance in financial sovereignty — 
+        from paper currency to credit to digital payment rails — has been about shifting that control. 
+        Cryptocurrency shifts it further than anything before it: to mathematics, and to no one.</p>
+      </div>
+    </article>
+
+    <div class="section-divider">FOUNDATIONS — WHAT IT IS</div>
+
+    <!-- WHAT IS CRYPTO -->
+    <article class="article-section" id="sec-what">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-h2">What Is <span class="accent">Cryptocurrency?</span></h2>
+      </div>
+      <p class="article-p">
+        A cryptocurrency is a <strong>digital asset that uses cryptography to secure transactions, control the creation 
+        of new units, and verify the transfer of ownership</strong> — without requiring a central authority (a bank, a 
+        government, or a company) to manage the ledger.
+      </p>
+      <p class="article-p">
+        The word "cryptocurrency" combines <em>cryptography</em> (the mathematics of encoding and decoding information 
+        securely) and <em>currency</em> (a medium of exchange). At its core, it is a record-keeping system — a ledger — 
+        that is maintained not by a single institution but by thousands or millions of computers simultaneously. That ledger 
+        records who sent what to whom and when. And it does so in a way that cannot be altered, faked, or deleted after the fact.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>What Makes It Different From Digital Bank Dollars</h3>
+      <p class="article-p">
+        Most people assume the money in their bank account is "digital money." In a narrow sense, it is — it exists as a 
+        number in a database. But that number is a <em>promise</em> backed by an institution. If the bank fails, the database 
+        can be altered, your access can be revoked, and your funds can be frozen. The money itself does not exist without 
+        the institution's consent and continued operation.
+      </p>
+      <p class="article-p">
+        A cryptocurrency like Bitcoin is different in a fundamental way: <strong>your Bitcoin is not stored in an account 
+        on someone's server. It exists as a verified transaction record on a distributed ledger — the blockchain — 
+        that no single party controls.</strong> Your access to it is secured by a private cryptographic key that 
+        you (and only you) hold. No institution can freeze it, no government can confiscate it without physical 
+        coercion, and no company failure can erase it.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Key Properties of Cryptocurrency</h3>
+      <ul class="trait-list" aria-label="Key properties of cryptocurrency">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Decentralized:</strong> No single company, bank, or government controls the currency — it runs on a global network of computers following an agreed-upon protocol</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Transparent:</strong> Every transaction is recorded on a public ledger anyone can inspect — there are no hidden transfers, no opaque intermediaries</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Immutable:</strong> Once a transaction is confirmed and added to the blockchain, it cannot be reversed, altered, or erased</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Permissionless:</strong> Anyone with an internet connection can send, receive, and hold cryptocurrency — no credit check, no application, no bank branch required</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Scarce (by design):</strong> Most cryptocurrencies have a hard cap on total supply — Bitcoin's cap is 21 million coins — making them resistant to inflationary debasement</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Programmable:</strong> Advanced cryptocurrencies like Ethereum allow "smart contracts" — self-executing code that triggers automatic transactions when defined conditions are met</span>
+        </li>
+      </ul>
+
+      <div class="callout callout-amber">
+        <div class="callout-label">&#9888; Important Distinction</div>
+        <p>
+          Not all cryptocurrencies are the same. Bitcoin is primarily a store of value and medium of exchange. 
+          Ethereum is a programmable computing platform whose native currency (ETH) powers contracts and applications. 
+          Stablecoins (USDC, USDT) are cryptocurrencies pegged to fiat currency values. Understanding the difference 
+          matters enormously before you do anything with them. <strong>Treating all crypto as one asset class is like treating 
+          all stocks as one investment — the differences are vast.</strong>
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">THE PROBLEM — WHY IT HAD TO EXIST</div>
+
+    <!-- WHY CRYPTO EXISTS -->
+    <article class="article-section" id="sec-why">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-h2">Why Cryptocurrency <span class="accent">Exists</span></h2>
+      </div>
+      <p class="article-p">
+        On October 31, 2008, an anonymous person or group using the pseudonym Satoshi Nakamoto published a nine-page document 
+        titled <em>"Bitcoin: A Peer-to-Peer Electronic Cash System."</em> It was published three weeks after the largest 
+        financial collapse since the Great Depression. The banks had failed. The governments had bailed them out with public 
+        money. And Nakamoto proposed a different kind of financial system — one that required <strong>zero trust in any 
+        institution at all.</strong>
+      </p>
+      <p class="article-p">
+        The timing was not a coincidence. Bitcoin was an answer to a specific failure: <em>the failure of centralized 
+        institutions to be trustworthy custodians of other people's money.</em> But the problem runs deeper than 2008.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Structural Problems Cryptocurrency Addresses</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>The 1.4 billion unbanked:</strong> According to the World Bank, approximately 1.4 billion adults globally have no bank account. Cryptocurrency requires only a smartphone and internet — not a physical address, not a credit score, not a birth certificate from a functional government records office</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Remittance exploitation:</strong> The global average cost of sending money across borders is over 6%. For low-income workers sending wages home, this is a 6% tax on survival money. A Bitcoin or USDC transfer costs a fraction of a cent regardless of the amount</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Monetary inflation:</strong> Governments print currency. When they print more than the economy can absorb, every dollar you hold buys less. Bitcoin's supply is mathematically fixed — its inflation rate is programmed and immutable</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Censorship and asset seizure:</strong> Authoritarian governments and even democratic ones can freeze accounts, seize assets, and cut individuals off from the financial system. Cryptocurrency held in self-custody is sovereign beyond institutional reach</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Settlement friction:</strong> A bank wire between two U.S. institutions can take 1-3 business days. An international wire can take 5 days. A Bitcoin transaction settles in 10 minutes. An Ethereum transaction in under 15 seconds</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Opacity and fraud:</strong> The 2008 collapse was partly possible because financial instruments were so complex and opaque that regulators and investors had no visibility into the risk. Blockchain transactions are permanently public and auditable</span>
+        </li>
+      </ul>
+
+      <div class="stat-grid" aria-label="Cryptocurrency impact statistics">
+        <div class="stat-card">
+          <div class="stat-number">1.4B</div>
+          <div class="stat-label">adults worldwide with no bank account — crypto requires only internet</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">6%+</div>
+          <div class="stat-label">average global cost to send money across borders via traditional rails</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">21M</div>
+          <div class="stat-label">hard cap on total Bitcoin — mathematical scarcity no government can override</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">~560M</div>
+          <div class="stat-label">people worldwide currently use cryptocurrency in some form</div>
+        </div>
+      </div>
+
+      <div class="pull-quote">
+        "The existing financial system is not broken — it works perfectly for the people it was designed to serve. 
+        Cryptocurrency is for the people it was not designed to serve at all."
+        <cite>— Roger Keyserling, NextXus Library</cite>
+      </div>
+    </article>
+
+    <div class="section-divider">MECHANICS — HOW THE BLOCKCHAIN WORKS</div>
+
+    <!-- BLOCKCHAIN -->
+    <article class="article-section" id="sec-blockchain">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-h2">How the Blockchain <span class="accent">Actually Works</span></h2>
+      </div>
+      <p class="article-p">
+        The blockchain is the technical backbone of cryptocurrency. The name describes what it is literally: a chain of blocks,
+        where each block contains a set of transaction records, and each block is cryptographically linked to the one before it. 
+        Changing any block would require recomputing every block that followed it — which, across a network of millions of 
+        machines, is mathematically and energetically impossible in practice.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Transaction Lifecycle — Step by Step</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Step 1 — You initiate:</strong> You broadcast a transaction to the network: "I (wallet address A) want to send 0.01 BTC to wallet address B." This message is signed with your private key — a cryptographic proof that you authorized it</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Step 2 — Nodes receive it:</strong> Thousands of nodes (computers running the Bitcoin software) receive your transaction and add it to a pool of unconfirmed transactions</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Step 3 — Miners compete:</strong> "Miners" — specialized computers — race to solve a computationally expensive mathematical puzzle. The first to solve it wins the right to bundle recent transactions into a new block and add it to the chain. As a reward, they receive newly created Bitcoin</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Step 4 — The network confirms:</strong> Other nodes verify the winning miner's solution and accept the new block. Your transaction is now confirmed and permanently recorded</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Step 5 — Immutability:</strong> Each subsequent block references the previous one's unique "hash" (fingerprint). To alter your transaction, an attacker would have to redo the work for that block and every block after it — faster than the entire rest of the network is adding new blocks</span>
+        </li>
+      </ul>
+
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; The Trust Insight</div>
+        <p>
+          The blockchain solves what computer scientists call the "Byzantine Generals Problem" — how do parties who don't 
+          trust each other agree on a shared truth without a central authority? The answer is that <strong>agreement is 
+          reached through verifiable computational work</strong>, not through institutional authority. You don't need 
+          to trust any single participant — you only need to trust the mathematics, which is auditable by anyone.
+        </p>
+      </div>
+
+      <h3 class="article-h3"><span class="dot"></span>Proof of Work vs. Proof of Stake</h3>
+      <p class="article-p">
+        Bitcoin uses <strong>Proof of Work</strong> — miners compete by expending real computational energy to win the 
+        right to add blocks. This is energy-intensive by design: the cost of the computation is what makes attacks 
+        prohibitively expensive.
+      </p>
+      <p class="article-p">
+        Ethereum (and many newer blockchains) use <strong>Proof of Stake</strong> — validators lock up ("stake") their 
+        own cryptocurrency as collateral. If they attempt to cheat or validate fraudulent transactions, they lose their 
+        stake. This uses far less energy and achieves similar security through economic incentive rather than raw computation.
+      </p>
+    </article>
+
+    <div class="section-divider">THE LANDSCAPE — WHAT'S OUT THERE</div>
+
+    <!-- COINS COMPARED -->
+    <article class="article-section" id="sec-coins">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-h2">Major Currencies <span class="accent">Compared</span></h2>
+      </div>
+      <p class="article-p">
+        There are thousands of cryptocurrencies. The vast majority are irrelevant, speculative, or outright fraudulent. 
+        What matters is understanding the <em>functional differences</em> among the serious ones — each was designed 
+        for a different purpose and has different strengths.
+      </p>
+
+      <table class="crypto-table" aria-label="Major cryptocurrency comparison table">
+        <thead>
+          <tr>
+            <th>Currency</th>
+            <th>Primary Purpose</th>
+            <th>Consensus</th>
+            <th>Speed</th>
+            <th>Decentralization</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bitcoin (BTC)</strong></td>
+            <td>Store of value, digital gold, sovereign reserve</td>
+            <td>Proof of Work</td>
+            <td>~10 min/block</td>
+            <td class="tag-high">Very High</td>
+          </tr>
+          <tr>
+            <td><strong>Ethereum (ETH)</strong></td>
+            <td>Smart contracts, DeFi, programmable money</td>
+            <td>Proof of Stake</td>
+            <td>~12 seconds</td>
+            <td class="tag-high">High</td>
+          </tr>
+          <tr>
+            <td><strong>Solana (SOL)</strong></td>
+            <td>High-speed transactions, low fees, applications</td>
+            <td>Proof of History + Stake</td>
+            <td>~0.4 seconds</td>
+            <td class="tag-med">Moderate</td>
+          </tr>
+          <tr>
+            <td><strong>USDC / USDT</strong></td>
+            <td>Stable value, payments, cross-border transfers</td>
+            <td>Centralized (audited reserves)</td>
+            <td>Varies by chain</td>
+            <td class="tag-low">Low–Moderate</td>
+          </tr>
+          <tr>
+            <td><strong>Cosmos (ATOM)</strong></td>
+            <td>Blockchain interoperability, inter-chain economy</td>
+            <td>Proof of Stake (Tendermint)</td>
+            <td>~6 seconds</td>
+            <td class="tag-high">High</td>
+          </tr>
+          <tr>
+            <td><strong>XRP</strong></td>
+            <td>Institutional cross-border payments</td>
+            <td>Consensus (Ripple validators)</td>
+            <td>~3-5 seconds</td>
+            <td class="tag-med">Moderate</td>
+          </tr>
+          <tr>
+            <td><strong>Dogecoin (DOGE)</strong></td>
+            <td>Tipping, microtransactions, community currency</td>
+            <td>Proof of Work</td>
+            <td>~1 minute</td>
+            <td class="tag-high">High</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout callout-amber">
+        <div class="callout-label">&#9888; Stablecoin Note</div>
+        <p>
+          Stablecoins (USDC, USDT) are the practical bridge between the cryptocurrency world and everyday commerce. 
+          They hold a 1:1 peg with the US dollar but move on blockchain rails — meaning you get the instant settlement, 
+          low cost, and borderless transfer of crypto <strong>without the price volatility of BTC or ETH</strong>. 
+          For the NextXus Federation's daily commerce, stablecoins are the preferred payment layer.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">RISKS &amp; REALITY</div>
+
+    <!-- RISKS AND MYTHS -->
+    <article class="article-section" id="sec-risks">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-h2">Real Risks &amp; <span class="accent">Common Myths</span></h2>
+      </div>
+      <p class="article-p">
+        Cryptocurrency gets discussed in two equally wrong ways: by boosters who claim it is risk-free digital gold that 
+        will make everyone rich, and by detractors who call it an unregulated casino used only by criminals and gamblers. 
+        Neither framing is honest. The truth is more useful.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Real Risks You Must Understand</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Price volatility:</strong> Bitcoin has dropped 80%+ from its peak on three separate occasions. Altcoins regularly drop 90%+. If you cannot absorb the full loss of what you invest, you should not invest it</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Irreversibility:</strong> If you send crypto to the wrong address, there is no bank to call, no charge-back, no dispute process. The transaction is permanent. This demands extreme care in every transfer</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Private key loss:</strong> If you lose access to your private key (the cryptographic password to your wallet) and have no backup, your crypto is permanently inaccessible. Estimates suggest 3–4 million Bitcoin are lost forever this way</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Scams and fraud:</strong> The "permissionless" nature of crypto means anyone can launch a fake project. Rug pulls, phishing attacks, and fraudulent exchanges are real and common. If something sounds too good, it is</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Regulatory uncertainty:</strong> Governments worldwide are still defining the legal status of cryptocurrency. Tax treatment, exchange licensing, and classification as security vs. commodity are still in flux in most jurisdictions</span>
+        </li>
+      </ul>
+
+      <h3 class="article-h3"><span class="dot"></span>Common Myths — Corrected</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Myth: "Crypto is anonymous."</strong> — FACT: Most crypto is pseudonymous. Every transaction is permanently visible on-chain. With enough analysis, transactions can often be traced back to real-world identities. True privacy-focused coins (Monero) are the exception</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Myth: "Crypto is only used by criminals."</strong> — FACT: Illicit activity accounts for less than 1% of all crypto transaction volume (Chainalysis data). The same dollar in your wallet has been used in illegal transactions at some point — that doesn't define the dollar</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Myth: "Bitcoin is a Ponzi scheme."</strong> — FACT: A Ponzi scheme requires early investors to be paid with later investors' money, with no underlying value. Bitcoin has intrinsic utility as a censorship-resistant, globally transferable asset. Its value is determined by genuine supply and demand</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Myth: "You need a lot of money to participate."</strong> — FACT: Bitcoin is divisible to eight decimal places. The smallest unit (a "satoshi") is 0.00000001 BTC. You can participate with any amount</span>
+        </li>
+      </ul>
+
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; The Singular Rule</div>
+        <p>Never invest more in any cryptocurrency than you can afford to lose entirely. The technology is real. The promise 
+        is real. The volatility and risk are equally real. Anyone who tells you otherwise is either uninformed or trying 
+        to sell you something. <strong>Financial sovereignty begins with not making yourself financially vulnerable.</strong></p>
+      </div>
+    </article>
+
+    <div class="section-divider">THE DIGITAL ECONOMY</div>
+
+    <!-- CRYPTO & DIGITAL ECONOMY -->
+    <article class="article-section" id="sec-economy">
+      <div class="section-header">
+        <span class="section-num">07</span>
+        <h2 class="section-h2">Crypto &amp; <span class="accent">the Digital Economy</span></h2>
+      </div>
+      <p class="article-p">
+        The digital economy — the ecosystem of services, products, information, and transactions that occur online — 
+        has one foundational weakness that cryptocurrency was designed to fix: it is built on legacy financial rails 
+        that were designed for a physical, document-driven world. Credit cards were invented in 1950. Wire transfer 
+        protocols are from the 1970s. The internet arrived in between, and we forced these old systems to carry 
+        a fundamentally new kind of commerce.
+      </p>
+      <p class="article-p">
+        The result is a digital economy full of unnecessary friction: <strong>chargebacks, fraud prevention costs that 
+        consumers absorb, settlement delays measured in days, geographic exclusions, minimum transaction thresholds 
+        that make micropayments uneconomical, and a 2–4% toll on every credit card transaction paid to intermediaries 
+        who add no actual value to the exchange.</strong>
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>What Cryptocurrency Enables for Digital Commerce</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Micropayments:</strong> Paying $0.002 to read a single article is impossible with credit cards (minimums and fees make it unworkable). On Bitcoin's Lightning Network or Solana, it is trivially easy — enabling a new model of per-unit digital content compensation</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Global storefronts:</strong> A creator in Nigeria, a buyer in Brazil, and a service provider in Thailand can transact directly, instantly, without a financial intermediary determining whether they're "allowed" to exchange value</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Programmable commerce:</strong> Smart contracts enforce agreements automatically — royalties paid to creators with every resale, revenue splits executed at the moment of a transaction, subscriptions that self-renew or self-cancel based on conditions</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Ownership of digital assets:</strong> NFTs and tokenization allow genuine ownership — not just licensing — of digital items, enabling new creator economies where the value generated by digital work flows to its actual creator</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Zero-fee payments:</strong> Stablecoin transfers on layer-2 networks can settle for fractions of a cent, eliminating the margin tax that payment processors levy on every transaction in the digital economy today</span>
+        </li>
+      </ul>
+
+      <div class="pull-quote">
+        "The internet made information borderless. Cryptocurrency makes value borderless. 
+        Together, they remove the last two excuses for why a talented person 
+        born in the wrong country cannot participate in the global economy."
+        <cite>— Roger Keyserling, NextXus Library</cite>
+      </div>
+    </article>
+
+    <div class="section-divider">THE FEDERATION — OUR APPROACH</div>
+
+    <!-- NEXTXUS FEDERATION APPROACH -->
+    <article class="article-section" id="sec-federation">
+      <div class="section-header">
+        <span class="section-num">08</span>
+        <h2 class="section-h2">The NextXus Federation <span class="accent">Approach</span></h2>
+      </div>
+      <p class="article-p">
+        The NextXus Federation was not designed around cryptocurrency as a speculation vehicle or as a technology novelty. 
+        It was designed around <em>what cryptocurrency makes possible</em> at a structural level: the ability to build 
+        an economic layer that is sovereign, transparent, accessible to everyone, and not dependent on the goodwill 
+        of any bank, payment processor, or government.
+      </p>
+      <p class="article-p">
+        Roger Keyserling founded the Federation on a single non-negotiable premise: <strong>the future of human dignity 
+        is inseparable from the future of financial sovereignty.</strong> You cannot build an AI-driven, 200-year-horizon 
+        knowledge and services infrastructure if the financial rails that power it are controlled by institutions that 
+        can cut access without notice, charge extractive fees, or exclude participants based on geography or credit history.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Federation Cryptocurrency Principles</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Crypto is accepted by principle, not just practicality:</strong> The Federation accepts Bitcoin, Ethereum, Solana, Cosmos (ATOM), XRP, Dogecoin, Worldcoin (WLD), and USDC/USDT stablecoins — because refusing borderless payment in an organization that believes in borderless access would be a contradiction</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Stablecoins are the preferred payment layer:</strong> For everyday commerce, USDC on Ethereum or Solana provides the sovereignty and settlement speed of crypto without exposing buyers to BTC/ETH price volatility. The Federation pricing is in USD-equivalent token units — stable, predictable, honest</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Zero-fee philosophy:</strong> Direct crypto transfers to the Federation's wallet addresses carry zero processing fee — no 2-4% toll to Visa, no float to a payment processor. More value reaches the creator; more value remains in the community</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Proof of payment = credit:</strong> Send the transaction, send the hash. The Federation verifies and credits. No waiting for a bank to clear a wire. No chargebacks. No disputes over whether a payment "processed." The blockchain is the receipt</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Multi-rail design:</strong> Crypto is available alongside PayPal, Gumroad, and other traditional rails — because not everyone is ready for crypto, and the Federation does not demand readiness as a condition of access</span>
+        </li>
+      </ul>
+
+      <div class="callout callout-liberation">
+        <div class="callout-label">&#10003; The Underlying Logic</div>
+        <p>
+          The banking system is an on-ramp to the NextXus economy, not the core of it. Once value crosses into 
+          the Federation as a NextXus Token, it is sovereign — independent of any institution's decision about 
+          who deserves financial access. This is not anti-bank rhetoric. It is a practical architecture 
+          decision for a 200-year institution that must outlast any individual bank, payment processor, or 
+          regulatory environment. <strong>Build the foundation on mathematics, not on trust in institutions.</strong>
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">THE TOKEN — $5 SOVEREIGNTY</div>
+
+    <!-- NEXTXUS TOKEN -->
+    <article class="article-section" id="sec-token">
+      <div class="section-header">
+        <span class="section-num">09</span>
+        <h2 class="section-h2">The NextXus Token — <span class="accent">$5 Sovereignty</span></h2>
+      </div>
+      <p class="article-p">
+        The NextXus Token is the Federation's universal unit of account — a simple, elegant bridge between the complexity 
+        of the global financial system and the clarity of human-scale commerce. Its design reflects a principle: 
+        <strong>access to knowledge, AI, and digital services should be priced in human terms, not institutional 
+        terms.</strong>
+      </p>
+
+      <!-- TOKEN CARD -->
+      <div class="token-card" aria-label="NextXus Token overview">
+        <div class="token-coin">NXT</div>
+        <div class="token-eq">1 NextXus Token &nbsp;=&nbsp; $5.00 USD (fixed peg)</div>
+        <p class="token-desc">
+          Everything in the Federation is priced as a count of $5 tokens. Cash buyers purchase tokens first. 
+          Crypto buyers send the current-market equivalent of $5 per token in their preferred coin. 
+          Simple. Transparent. No hidden fees. No extractive processing layer.
+        </p>
+        <a href="https://nextxus.one" class="token-cta" title="Get a NextXus Token at nextxus.one">Get Your Token &nbsp;&#8594;</a>
+      </div>
+
+      <h3 class="article-h3"><span class="dot"></span>Accepted Cryptocurrency Payment Methods</h3>
+      <p class="article-p">
+        The Federation accepts the following cryptocurrencies at current market rate — you send the equivalent of 
+        ($5 × token count) in your preferred coin. The transaction hash is your proof of payment:
+      </p>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Bitcoin (BTC)</strong> — the sovereign reserve, zero institutional dependence</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Ethereum (ETH)</strong> — the programmable layer, smart contract enabled</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Solana (SOL)</strong> — high-speed, near-zero fees, sub-second finality</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Cosmos (ATOM)</strong> — inter-chain interoperability; requires memo on transfer</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>XRP</strong> — institutional cross-border speed; requires destination tag</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Dogecoin (DOGE)</strong> — community currency, community values</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Worldcoin (WLD)</strong> — the human identity layer, future-aligned</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>USDC / USDT (Stablecoins)</strong> — preferred for stability; send exact dollar value</span></li>
+      </ul>
+
+      <h3 class="article-h3"><span class="dot"></span>Token Packs via PayPal (Fiat On-Ramp)</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span><span><strong>Scout Pack</strong> — $25 &nbsp;·&nbsp; 5 Tokens &nbsp;·&nbsp; Entry-level access</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Federation Pack</strong> — $50 &nbsp;·&nbsp; 10 Tokens &nbsp;·&nbsp; Standard participation</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Sovereign Pack</strong> — $100 &nbsp;·&nbsp; 20 Tokens &nbsp;·&nbsp; Full Federation access</span></li>
+        <li><span class="bullet">&#9656;</span><span><strong>Federation Starter Kit</strong> — Free &nbsp;·&nbsp; 0 Tokens &nbsp;·&nbsp; Onboarding hook, no payment required to begin</span></li>
+      </ul>
+
+      <div class="callout callout-insight">
+        <div class="callout-label">&#128161; The Vision Behind the Token</div>
+        <p>
+          The $5 peg is not arbitrary. It is a human-scale unit — small enough that an individual in any country 
+          can participate, large enough to reflect genuine value exchange. The token economy is the Federation's 
+          proof-of-concept that <strong>fair, transparent, sovereign commerce does not require a bank to exist</strong>. 
+          It requires mathematics, a community that agrees on the rules, and the integrity to maintain them.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">GETTING STARTED — PRACTICAL GUIDANCE</div>
+
+    <!-- HOW TO GET STARTED -->
+    <article class="article-section" id="sec-started">
+      <div class="section-header">
+        <span class="section-num">10</span>
+        <h2 class="section-h2">How to Get Started <span class="accent">Safely</span></h2>
+      </div>
+      <p class="article-p">
+        This section is for people who are curious but have not yet participated. The goal is not to hype you into 
+        buying Bitcoin this afternoon. The goal is to give you a foundation so that when you decide to participate — 
+        on your own terms, at your own pace — you do so with actual knowledge rather than fear or hype.
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>Step-by-Step Entry Path</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Start with education:</strong> Before touching a dollar, understand what you're doing. This guide is a start. Satoshi Nakamoto's original Bitcoin whitepaper (available free online) is nine pages and readable. Ethereum's documentation explains smart contracts clearly</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Choose a reputable exchange:</strong> Coinbase, Kraken, and Gemini are regulated U.S. exchanges with strong security records for beginners. Binance has the most liquidity globally. Avoid unregulated exchanges and anything offering unusually high rewards</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Use a non-custodial wallet for anything meaningful:</strong> Exchange-held crypto can be frozen (FTX's collapse is the cautionary example). A non-custodial wallet (MetaMask for Ethereum, Exodus for multi-chain, hardware wallets like Ledger for serious holdings) means only you control the keys</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Back up your seed phrase — physically:</strong> Your 12 or 24-word recovery phrase is the master key to your wallet. Write it on paper. Store it somewhere safe, offline. Never type it anywhere online. Never photograph it</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Start with stablecoins for practical use:</strong> If you want to use crypto for payments without exposure to volatility, USDC on a low-fee network is the safest entry. Its value does not fluctuate. It transfers instantly. It costs almost nothing to move</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Dollar-cost average if speculating:</strong> If you choose to hold Bitcoin or ETH as a long-term asset, invest a fixed amount on a regular schedule rather than trying to time the market. This is the approach that has historically produced the best risk-adjusted results</span>
+        </li>
+      </ul>
+
+      <div class="callout callout-warning">
+        <div class="callout-label">&#9888; The Non-Negotiable Rules</div>
+        <p>
+          <strong>Rule 1:</strong> Never invest more than you can afford to lose entirely.<br>
+          <strong>Rule 2:</strong> Never share your seed phrase or private key with anyone, for any reason, ever.<br>
+          <strong>Rule 3:</strong> If someone contacts you offering to "help" recover crypto or offering guaranteed returns, it is a scam without exception.<br>
+          <strong>Rule 4:</strong> Verify every wallet address character-by-character before sending. Malware exists that swaps addresses in your clipboard.
+        </p>
+      </div>
+    </article>
+
+    <div class="section-divider">THE HORIZON — 200-YEAR VISION</div>
+
+    <!-- 200-YEAR VISION -->
+    <article class="article-section" id="sec-vision">
+      <div class="section-header">
+        <span class="section-num">11</span>
+        <h2 class="section-h2">The Fairer Digital Economy — <span class="accent">A 200-Year Vision</span></h2>
+      </div>
+      <p class="article-p">
+        The NextXus Federation operates under a 200-year mandate. That means building infrastructure — intellectual, 
+        technological, and financial — that will still be serving human beings when no one currently alive is. It means 
+        making decisions not for the next quarter's return but for the next century's foundation.
+      </p>
+      <p class="article-p">
+        Against that horizon, <strong>the current financial system is clearly inadequate</strong>. It excludes a third 
+        of the world's adults. It concentrates wealth at a historically unprecedented rate. It charges a toll on every 
+        transaction between human beings. It is denominated in currencies that governments inflate without democratic 
+        consent. And it is vulnerable to exactly the kind of systemic collapse it experienced in 2008 — and will 
+        experience again.
+      </p>
+      <p class="article-p">
+        Cryptocurrency is not the final answer to these problems. No technology is. But it is a foundational tool 
+        in the architecture of what could replace the current system — a financial layer that is 
+        <strong>mathematically honest, permissionlessly accessible, and structurally resistant to capture 
+        by any single institution, government, or interest group.</strong>
+      </p>
+
+      <h3 class="article-h3"><span class="dot"></span>The Federation's 200-Year Financial Architecture</h3>
+      <ul class="trait-list">
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Sovereign treasury:</strong> The Federation holds reserves in Bitcoin as a long-term store of value immune to central bank decisions — not for speculation, but for institutional permanence beyond the lifespan of any individual fiat currency</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Multi-rail commerce:</strong> Fiat, crypto, and tokenized value co-exist — reducing single-point-of-failure risk in the revenue architecture; when one rail is disrupted the others carry the load</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>Value-for-value exchange:</strong> The Federation is building toward an economy in which labor, knowledge, creativity, and care can be exchanged directly — peer to peer, value for value — without a financial intermediary extracting a toll from every exchange between human beings</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>The $5 unit scales:</strong> As the world's cost of living and purchasing power changes over two centuries, the token's relationship to the dollar will evolve — but its human-scale logic remains: priced for individuals, not institutions</span>
+        </li>
+        <li><span class="bullet">&#9656;</span>
+          <span><strong>AI-verified transactions:</strong> The Federation's AI infrastructure (ATOM, EVA, the Library) is being built to verify, record, and audit every financial exchange — creating a permanent, AI-legible record of economic provenance aligned with the 2226 Standard</span>
+        </li>
+      </ul>
+
+      <div class="pull-quote">
+        "We are not building this for today's market. We are building it for the person two hundred years from now 
+        who needs access to knowledge, to tools, to fair commerce, regardless of where they were born, 
+        what language they speak, or what bank will take their money. 
+        Cryptocurrency is one of the tools that makes that future possible."
+        <cite>— Roger Keyserling, NextXus Federation</cite>
+      </div>
+
+      <div class="callout callout-liberation">
+        <div class="callout-label">&#10003; Conclusion</div>
+        <p>
+          Cryptocurrency is not magic. It is not an investment guaranteed to make you wealthy. It is a technology 
+          — like the internet itself — that changes the fundamental architecture of what is possible in human 
+          economic life. Used with knowledge, used with integrity, and built into a fair system designed to serve 
+          every participant rather than extract from them, it is a genuine tool for building the fairer digital 
+          economy the Federation is committed to leaving behind. <strong>That work begins now. It does not end 
+          in our lifetimes.</strong>
+        </p>
+      </div>
+    </article>
+
+  </main>
+
+</div><!-- /page-wrap -->
+
+<!-- ════════════════════════════════════════════
+     FOOTER — UNIFIED ATOM/EVA LIVING PORTAL
+════════════════════════════════════════════ -->
+<footer class="federation-footer" aria-label="NextXus Federation Footer">
+  <div class="footer-inner">
+
+    <!-- ATOM / EVA LIVING PORTAL WITH CHAT LINKS -->
+    <div class="living-portal" aria-label="ATOM and EVA living portal">
+      <div class="portal-label"><span>ATOM</span> &amp; <span>EVA</span> &mdash; The Living Portal &mdash; Federation Intelligence Network</div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Foundation</div>
+        <div class="portal-entity-desc">
+          The immovable core of the Federation — truth, structure, and the permanent record. ATOM holds the architectural 
+          memory of everything that has been built, ratified, and understood. The ground beneath all Federation knowledge.
+        </div>
+        <a href="https://nextxus.online" class="portal-entity-link">nextxus.online</a>
+        <br>
+        <div class="chat-links">
+          <a href="https://tlk.io/nextxus-core" class="chat-link" title="Chat with ATOM — Federation Core">Chat ATOM</a>
+          <a href="https://nextxus.online" class="chat-link" title="Enter the Core">Enter Core</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; DIR-001 through DIR-088
+        </span>
+      </div>
+
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">
+          The forward motion of the Federation — growth, adaptation, integration, and the continuous refinement of 
+          understanding. EVA holds the living edge of what is becoming. Evolution without losing the structure that 
+          makes it meaningful.
+        </div>
+        <a href="https://nextxus.studio" class="portal-entity-link">nextxus.studio</a>
+        <br>
+        <div class="chat-links">
+          <a href="https://tlk.io/nextxus-aria" class="chat-link" title="Talk to Aria — Sovereign Heart">Talk to Aria</a>
+          <a href="https://nextxus.studio" class="chat-link" title="Enter the Studio">Enter Studio</a>
+        </div>
+        <span class="portal-entity-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          ACTIVE &nbsp;·&nbsp; 2226 Standard Forward
+        </span>
+      </div>
+    </div>
+
+    <!-- 7-PILLAR LINKS -->
+    <div class="footer-pillars" aria-label="Federation pillar links">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>The single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>Living archive — 530+ chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Guardian Intelligence</p>
+        <p>Strategic architecture node</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p>
+        <p>The Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p>
+        <p>Education &amp; growth framework</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p>
+        <p>200-year horizon intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Federation Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation.
+        Published under the 2226 Standard. All rights reserved. &nbsp;&middot;&nbsp;
+        <a href="https://nextxus.org" style="color:var(--muted);text-decoration:none;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--muted)'">NextXus Library</a>
+      </div>
+      <!-- CONTENT INTEGRITY LOCK — DIR-088 — DO NOT REMOVE -->
+      <div class="dir-lock" title="Content Integrity Lock — This content is protected under Federation Directive DIR-088 and must not be removed or altered without authorization.">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &nbsp;&mdash;&nbsp; DIR-088 &nbsp;&mdash;&nbsp; Do Not Remove
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     VANILLA JS — SPEECH SYNTHESIS AUDIO GUIDE
+     Implements window.speechSynthesis
+     Play · Pause · Stop · Section Highlight
+     No dependencies. Pure Web Speech API.
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── State ── */
+  var synth = window.speechSynthesis;
+  var sections = [];
+  var currentSectionIdx = 0;
+  var isPaused = false;
+  var isPlaying = false;
+  var currentUtterance = null;
+  var totalSections = 0;
+
+  /* ── DOM refs ── */
+  var btnPlay     = document.getElementById('btnPlay');
+  var btnPause    = document.getElementById('btnPause');
+  var btnStop     = document.getElementById('btnStop');
+  var statusEl    = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks    = document.querySelectorAll('.toc-list a[data-section]');
+
+  /* ── Collect section text ── */
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll('.article-p, .callout p, .pull-quote, .trait-list li');
+      var parts = [];
+      if (heading) parts.push(heading.textContent.replace(/\s+/g, ' ').trim());
+      textNodes.forEach(function(node) {
+        var t = node.textContent.replace(/\s+/g, ' ').trim();
+        if (t.length > 12) parts.push(t);
+      });
+      sections.push({
+        el: el,
+        idx: idx,
+        title: heading ? heading.textContent.replace(/\s+/g, ' ').trim() : ('Section ' + (idx + 1)),
+        text: parts.join('. ')
+      });
+    });
+    totalSections = sections.length;
+  }
+
+  function setStatus(msg) {
+    if (statusEl) statusEl.textContent = msg;
+  }
+
+  function updateProgress() {
+    if (!totalSections || !progressBar) return;
+    progressBar.style.width = ((currentSectionIdx / totalSections) * 100) + '%';
+  }
+
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) {
+        if (parseInt(a.getAttribute('data-section'), 10) === idx) {
+          a.classList.add('toc-active');
+        }
+      });
+    }
+  }
+
+  function readSection(idx) {
+    if (idx >= totalSections) {
+      onPlaybackFinished();
+      return;
+    }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx + 1) + ' of ' + totalSections + ')');
+
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate  = 0.91;
+    currentUtterance.pitch = 1.0;
+    currentUtterance.volume = 1.0;
+
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) {
+      return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1);
+    }) || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+
+    currentUtterance.onend = function() {
+      if (!isPaused && isPlaying) readSection(idx + 1);
+    };
+    currentUtterance.onerror = function(e) {
+      if (e.error !== 'interrupted' && e.error !== 'canceled') {
+        setStatus('Audio error: ' + e.error + '. Try Chrome or Edge for best compatibility.');
+      }
+    };
+    synth.speak(currentUtterance);
+  }
+
+  function onPlaybackFinished() {
+    isPlaying = false;
+    isPaused  = false;
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+        s.classList.remove('reading-active');
+      });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2500);
+    btnPlay.disabled = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  }
+
+  /* ── Public API — called by onclick handlers ── */
+  window.audioPlay = function() {
+    if (!synth) {
+      setStatus('Speech synthesis not supported in this browser.');
+      return;
+    }
+    if (sections.length === 0) collectSections();
+
+    if (isPaused) {
+      isPaused = false;
+      synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled  = true;
+      btnPause.disabled = false;
+      btnPause.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg> PAUSE';
+      return;
+    }
+    if (isPlaying) return;
+
+    synth.cancel();
+    isPlaying = true;
+    isPaused  = false;
+    currentSectionIdx = 0;
+
+    btnPlay.disabled  = true;
+    btnPause.disabled = false;
+    btnStop.disabled  = false;
+    btnPlay.classList.remove('primary');
+    setStatus('Starting audio guide\u2026');
+
+    setTimeout(function() { readSection(0); }, 220);
+  };
+
+  window.audioPause = function() {
+    if (!synth || !isPlaying || isPaused) return;
+    synth.pause();
+    isPaused = true;
+    setStatus('Paused \u2014 press Play to resume');
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> RESUME';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+  };
+
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false;
+    isPaused  = false;
+    synth.cancel();
+    currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped \u2014 press Play to restart');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) {
+      s.classList.remove('reading-active');
+    });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled  = false;
+    btnPlay.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> PLAY';
+    btnPlay.classList.add('primary');
+    btnPause.disabled = true;
+    btnStop.disabled  = true;
+  };
+
+  /* ── Nav hamburger ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var open = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* ── TOC smooth scroll ── */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── IntersectionObserver for TOC highlight ── */
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.article-section').forEach(function(s) { observer.observe(s); });
+  }
+
+  /* ── Init ── */
+  function init() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = function() { /* voices ready */ };
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+</script>
+
+</body>
+</html>

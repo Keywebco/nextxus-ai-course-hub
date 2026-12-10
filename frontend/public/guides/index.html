@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge Hub | NextXus Federation | Roger Keyserling</title>
+<meta name="description" content="The central Knowledge Hub of the NextXus Federation — authoritative works by Roger Keyserling, collaborative AI analysis, and live Federation broadcasts. Museum-standard library of human and machine intelligence.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="NextXus Knowledge Hub — The Federation's Central Library">
+<meta property="og:description" content="Museum-standard central repository: authoritative works by Roger Keyserling, NextXus AI collaborative analysis, and live Federation broadcasts.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NextXus Federation Library">
+<link rel="canonical" href="https://nextxus.org/guides/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "NextXus Knowledge Hub",
+  "description": "The central Knowledge Hub of the NextXus Federation — authoritative works, collaborative AI analysis, and live broadcasts.",
+  "author": {"@type": "Person", "name": "Roger Keyserling"},
+  "publisher": {"@type": "Organization", "name": "NextXus Federation", "url": "https://nextxus.org"},
+  "dateModified": "2026-07-14",
+  "mainEntityOfPage": "https://nextxus.org/guides/"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+
+/* ════════════════════════════════════════════════
+   RESET
+════════════════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:18px; }
+
+/* ════════════════════════════════════════════════
+   PALETTE — Federation DNA
+════════════════════════════════════════════════ */
+:root {
+  --bg-void:      #0a0a0f;
+  --bg-deep:      #020617;
+  --bg-panel:     rgba(13,17,23,0.88);
+  --bg-card:      rgba(17,24,39,0.85);
+  --bg-card-solid: #111827;
+  --bg-hover:     rgba(26,35,64,0.9);
+  --cyan:         #06b6d4;
+  --cyan-dim:     #0891b2;
+  --cyan-glow:    rgba(6,182,212,0.18);
+  --cyan-trace:   rgba(6,182,212,0.08);
+  --emerald:      #059669;
+  --white:        #f8fafc;
+  --silver:       #cbd5e1;
+  --muted:        #64748b;
+  --faint:        #1e293b;
+  --border:       rgba(6,182,212,0.22);
+  --border-dim:   rgba(255,255,255,0.07);
+  /* ELEVATED MOVIE overlay tint: #0a0a0fE6 = 90% opacity navy */
+  --movie-tint:   rgba(10,10,15,0.82);
+  --glass-bg:     rgba(10,10,15,0.82);
+  --glass-blur:   blur(10px);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans','Helvetica Neue',sans-serif;
+  line-height:1.8;
+  min-height:100vh;
+  /* ensure body itself doesn't block the fixed video */
+  position: relative;
+  z-index: 1;
+}
+
+/* ════════════════════════════════════════════════
+   ACCESSIBILITY — SKIP NAV
+════════════════════════════════════════════════ */
+.skip-link {
+  position:absolute; top:-100px; left:1rem;
+  background:var(--cyan); color:var(--bg-void);
+  font-weight:700; font-size:1rem;
+  padding:0.6rem 1.2rem; border-radius:6px;
+  z-index:9999; text-decoration:none;
+  transition:top 0.15s;
+}
+.skip-link:focus { top:1rem; }
+
+/* ════════════════════════════════════════════════
+   SCROLLBAR
+════════════════════════════════════════════════ */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--bg-deep); }
+::-webkit-scrollbar-thumb { background:var(--cyan-dim); border-radius:3px; }
+::selection { background:var(--cyan-glow); color:var(--white); }
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+════════════════════════════════════════════════ */
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* opacity tuned so video is visible but content stays legible */
+  opacity: 0.55;
+}
+/*
+  FORENSIC RECORD — ELEVATED MOVIE SEATING:
+  ─────────────────────────────────────────
+  FACT: Fixed <video> element (z-index:-10) displays the Nebula/Nexus
+        Federation video as a cinematic background layer.
+  FACT: Semi-transparent dark navy overlay (#0a0a0fE6, 90% opacity,
+        backdrop-blur:10px) is applied via .movie-overlay above the video
+        and below all content (z-index:-9), ensuring legibility.
+  STATUS: Federation broadcast video (9e11a86...) is the confirmed
+        available asset. When the Architect provides the full CDN hash
+        for the 'c68bb' Nebula/Nexus variant, update the <source> src
+        below. Insert point is clearly marked in the HTML comment.
+  ─────────────────────────────────────────
+*/
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  /* TRANSPARENT OVERLAY: #0a0a0fE6 = dark navy at ~90% + blur */
+  background: var(--movie-tint);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* CSS fallback when video is not loaded: animated nebula gradient */
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+
+/* ════════════════════════════════════════════════
+   NAV
+════════════════════════════════════════════════ */
+.fed-nav {
+  position:sticky; top:0; z-index:900;
+  background: rgba(2,6,23,0.95);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.fed-nav-inner {
+  max-width:1280px; margin:0 auto; padding:0 1.5rem;
+  display:flex; align-items:center; justify-content:space-between;
+  height:66px; gap:1rem;
+}
+.fed-logo {
+  font-family:'Orbitron',sans-serif; font-size:1.15rem; font-weight:800;
+  color:var(--cyan); text-decoration:none; letter-spacing:0.06em; flex-shrink:0;
+}
+.fed-logo span { color:var(--white); }
+.fed-pillars { display:flex; gap:0.15rem; list-style:none; flex-wrap:wrap; }
+.fed-pillars li a {
+  display:block; padding:0.38rem 0.8rem; border-radius:6px;
+  color:var(--silver); text-decoration:none; font-size:0.82rem; font-weight:500;
+  transition:background 0.15s,color 0.15s;
+}
+.fed-pillars li a:hover,.fed-pillars li a.active {
+  background:var(--cyan-glow); color:var(--cyan);
+}
+.nav-cta-btn {
+  display:inline-flex; align-items:center; gap:0.5rem;
+  background:var(--cyan); color:var(--bg-void);
+  font-family:'Orbitron',sans-serif; font-size:0.72rem; font-weight:800;
+  letter-spacing:0.08em; padding:0.45rem 1rem; border-radius:6px;
+  text-decoration:none; transition:background 0.15s,transform 0.1s;
+  flex-shrink:0; white-space:nowrap;
+}
+.nav-cta-btn:hover { background:#22d3ee; transform:translateY(-1px); }
+.nav-toggle {
+  display:none; background:none; border:1px solid var(--border);
+  color:var(--cyan); padding:0.4rem 0.65rem; border-radius:6px;
+  cursor:pointer; font-size:1.2rem;
+}
+@media(max-width:900px) {
+  .fed-pillars {
+    display:none; position:absolute; top:66px; left:0; right:0;
+    background:rgba(2,6,23,0.99); flex-direction:column;
+    padding:1rem; border-bottom:1px solid var(--border);
+  }
+  .fed-pillars.open { display:flex; }
+  .nav-toggle { display:block; }
+}
+
+/* ════════════════════════════════════════════════
+   ★ HERO — ELEVATED MOVIE STYLE
+   Android portrait (IMG_4815) + headline + CTA
+════════════════════════════════════════════════ */
+.hub-hero {
+  position:relative;
+  padding:0;
+  border-bottom:1px solid var(--border);
+  overflow:hidden;
+  min-height:80vh;
+  display:flex;
+  flex-direction:column;
+}
+/* Glass tint over the video for hero area */
+.hub-hero::before {
+  content:'';
+  position:absolute; inset:0;
+  background:linear-gradient(160deg, rgba(2,6,23,0.5) 0%, rgba(10,10,30,0.3) 50%, rgba(2,6,23,0.7) 100%);
+  pointer-events:none;
+  z-index:0;
+}
+/* Cyan glow at top */
+.hub-hero::after {
+  content:'';
+  position:absolute; top:0; left:0; right:0;
+  height:2px;
+  background:linear-gradient(90deg, transparent, var(--cyan), transparent);
+  z-index:2;
+}
+
+.hero-inner {
+  position:relative; z-index:1;
+  max-width:1280px; margin:0 auto; padding:4rem 1.5rem 3rem;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:3rem;
+  align-items:center;
+  width:100%;
+}
+@media(max-width:900px) {
+  .hero-inner { grid-template-columns:1fr; gap:2rem; }
+}
+
+/* ── ANDROID PORTRAIT (IMG_4815) ── */
+.hero-android {
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.android-portrait-frame {
+  width:100%;
+  max-width:420px;
+  aspect-ratio:3/4;
+  border-radius:20px;
+  border:2px solid var(--border);
+  overflow:hidden;
+  position:relative;
+  box-shadow:
+    0 0 60px rgba(6,182,212,0.25),
+    0 0 120px rgba(6,182,212,0.08);
+}
+
+/*
+  ──────────────────────────────────────────────────
+  INSERT POINT: IMG_4815 (High-Tech Blue Android)
+  When Roger provides the full CDN URL, replace the CSS
+  background-image below with:
+    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/87f83fea48ed47318e18ed816e475c98_IMG_1935.jpeg');
+  ──────────────────────────────────────────────────
+*/
+.android-portrait-img {
+  width:100%; height:100%;
+  background:
+    radial-gradient(ellipse 60% 80% at 50% 30%, rgba(6,182,212,0.3), transparent 60%),
+    radial-gradient(ellipse 40% 40% at 70% 70%, rgba(5,150,105,0.15), transparent 50%),
+    linear-gradient(180deg, #001a2e 0%, #020617 40%, #0a0a1f 100%);
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Orbitron',sans-serif;
+  font-size:0.7rem;
+  color:rgba(6,182,212,0.5);
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+}
+/* Placeholder android silhouette using CSS */
+.android-portrait-img::before {
+  content:'';
+  position:absolute; inset:0;
+  background:
+    radial-gradient(circle 120px at 50% 28%, rgba(6,182,212,0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 80px 100px at 50% 35%, rgba(6,182,212,0.08) 0%, transparent 70%);
+}
+.android-circuit-lines {
+  position:absolute; inset:0; pointer-events:none;
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(6,182,212,0.04) 40px),
+    repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(6,182,212,0.04) 40px);
+  animation:circuit-pulse 4s ease-in-out infinite alternate;
+}
+@keyframes circuit-pulse {
+  0%   { opacity:0.3; }
+  100% { opacity:0.8; }
+}
+.android-img-tag {
+  position:absolute; bottom:1rem; left:1rem;
+  background:rgba(6,182,212,0.1);
+  border:1px solid var(--border);
+  color:var(--cyan);
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.6rem; letter-spacing:0.12em;
+  padding:0.25rem 0.6rem; border-radius:4px;
+  text-transform:uppercase;
+}
+
+/* Portrait image support once real URL is inserted */
+.android-portrait-img img {
+  width:100%; height:100%;
+  object-fit:cover; object-position:center top;
+  border-radius:inherit;
+  display:block;
+}
+
+/* Portrait glow ring */
+.android-portrait-frame::after {
+  content:'';
+  position:absolute; inset:-1px;
+  border-radius:20px;
+  background:linear-gradient(135deg, var(--cyan), transparent 50%, var(--emerald));
+  opacity:0.3;
+  z-index:2;
+  pointer-events:none;
+}
+/* Pulsing outer ring */
+.android-outer-ring {
+  position:absolute;
+  inset:-12px;
+  border-radius:24px;
+  border:1px solid rgba(6,182,212,0.15);
+  animation:ring-breathe 3s ease-in-out infinite;
+}
+.android-outer-ring-2 {
+  position:absolute; inset:-22px;
+  border-radius:28px;
+  border:1px solid rgba(6,182,212,0.07);
+  animation:ring-breathe 3s ease-in-out infinite 1.5s;
+}
+@keyframes ring-breathe {
+  0%,100% { opacity:0.4; transform:scale(1); }
+  50%      { opacity:1;   transform:scale(1.01); }
+}
+
+/* ── HERO TEXT ── */
+.hero-text { position:relative; z-index:1; }
+.hero-eyebrow {
+  display:inline-block;
+  background:var(--cyan-glow);
+  border:1px solid var(--border);
+  color:var(--cyan);
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.72rem; letter-spacing:0.14em;
+  padding:0.32rem 1rem; border-radius:20px;
+  margin-bottom:1.8rem; text-transform:uppercase;
+}
+.hero-text h1 {
+  font-family:'Orbitron',sans-serif;
+  font-size:clamp(2rem,4.5vw,3.4rem);
+  font-weight:800; color:var(--white);
+  line-height:1.15; letter-spacing:-0.01em;
+  margin-bottom:1.2rem;
+  text-shadow: 0 0 40px rgba(6,182,212,0.2);
+}
+.hero-text h1 em { color:var(--cyan); font-style:normal; }
+.hero-text .hero-sub {
+  font-size:clamp(1rem,2vw,1.2rem);
+  color:var(--silver); max-width:520px;
+  margin-bottom:2.5rem; line-height:1.75;
+}
+
+/* TALK TO THE FEDERATION CTA */
+.cta-talk-btn {
+  display:inline-flex; align-items:center; gap:0.75rem;
+  background:transparent; border:2px solid var(--cyan); color:var(--cyan);
+  font-family:'Orbitron',sans-serif;
+  font-size:clamp(1rem,2vw,1.2rem);
+  font-weight:800; letter-spacing:0.08em;
+  padding:1.1rem 2.4rem; border-radius:8px;
+  text-decoration:none; cursor:pointer;
+  transition:background 0.2s,box-shadow 0.2s,transform 0.1s;
+  text-transform:uppercase; position:relative; overflow:hidden;
+}
+.cta-talk-btn::before {
+  content:''; position:absolute; inset:0;
+  background:var(--cyan-glow); opacity:0; transition:opacity 0.2s;
+}
+.cta-talk-btn:hover {
+  box-shadow:0 0 50px rgba(6,182,212,0.35);
+  transform:translateY(-2px);
+}
+.cta-talk-btn:hover::before { opacity:1; }
+.cta-talk-btn .btn-mic {
+  width:32px; height:32px; background:var(--cyan); border-radius:50%;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.cta-talk-btn .btn-mic svg { fill:var(--bg-void); }
+.hero-cta-hint {
+  display:block; margin-top:0.9rem;
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.68rem; color:var(--muted); letter-spacing:0.08em;
+}
+
+/* HERO STATS */
+.hero-stats {
+  display:flex; gap:2.5rem; flex-wrap:wrap;
+  padding-top:2rem; border-top:1px solid var(--border-dim);
+  margin-top:2.5rem;
+}
+.hero-stat-num {
+  font-family:'Orbitron',sans-serif;
+  font-size:2rem; font-weight:800; color:var(--cyan);
+  display:block; line-height:1.2;
+}
+.hero-stat-label {
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.62rem; letter-spacing:0.12em;
+  text-transform:uppercase; color:var(--muted); margin-top:0.2rem;
+}
+
+/* ════════════════════════════════════════════════
+   GLASS CONTENT WRAPPER
+   Semi-transparent dark navy so words read over movie
+════════════════════════════════════════════════ */
+.glass-section {
+  background: rgba(10,10,15,0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border-dim);
+  border-bottom: 1px solid var(--border-dim);
+}
+
+/* ════════════════════════════════════════════════
+   ★ SECTION MARK — LARGE MUSEUM DIVIDER
+   with section header imagery (IMG_1935, IMG_1930)
+════════════════════════════════════════════════ */
+.section-mark {
+  padding:4.5rem 1.5rem 2rem;
+  position:relative; overflow:hidden;
+}
+.section-mark-inner { max-width:1280px; margin:0 auto; }
+
+/* SECTION HERO IMAGE banner */
+.section-hero-img-wrap {
+  width:100%;
+  height:180px;
+  border-radius:16px;
+  overflow:hidden;
+  margin-bottom:2rem;
+  border:1px solid var(--border);
+  position:relative;
+}
+/*
+  ──────────────────────────────────────────────────
+  INSERT POINT A: IMG_1935 (Esoteric Convergence)
+  For Section I (By Roger Keyserling), apply to .section-hero-img-wrap.roger:
+    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/[FULL_HASH]_IMG_1935.jpg');
+  ──────────────────────────────────────────────────
+*/
+.section-hero-img-wrap.roger {
+  background:
+    radial-gradient(ellipse 120% 180% at 50% 100%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 100% at 20% 50%, rgba(139,92,246,0.12), transparent 50%),
+    radial-gradient(ellipse 60% 100% at 80% 50%, rgba(6,182,212,0.08), transparent 50%),
+    linear-gradient(135deg, #010208 0%, #050520 40%, #0a1020 100%);
+  background-size:cover; background-position:center;
+}
+/*
+  ──────────────────────────────────────────────────
+  INSERT POINT B: IMG_1930 (Atomic Solar System)
+  For Section II (By NextXus AI), apply to .section-hero-img-wrap.ai:
+    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/[FULL_HASH]_IMG_1930.jpg');
+  ──────────────────────────────────────────────────
+*/
+.section-hero-img-wrap.ai {
+  background:
+    radial-gradient(circle 60px at 50% 50%, rgba(167,139,250,0.4), transparent 50%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(167,139,250,0.1), transparent 70%),
+    radial-gradient(circle 140px at 20% 70%, rgba(6,182,212,0.08), transparent 50%),
+    linear-gradient(135deg, #050210 0%, #0a0520 50%, #020510 100%);
+  background-size:cover; background-position:center;
+}
+
+/* CSS orbital rings for the AI section header */
+.section-hero-img-wrap.ai::before,
+.section-hero-img-wrap.ai::after {
+  content:'';
+  position:absolute;
+  border-radius:50%;
+  border:1px solid rgba(167,139,250,0.25);
+  top:50%; left:50%;
+  transform:translate(-50%,-50%) rotate(0deg);
+}
+.section-hero-img-wrap.ai::before {
+  width:120px; height:50px;
+  animation:orbit-tilt 6s linear infinite;
+}
+.section-hero-img-wrap.ai::after {
+  width:200px; height:80px;
+  border-color:rgba(6,182,212,0.15);
+  animation:orbit-tilt 10s linear infinite reverse;
+}
+@keyframes orbit-tilt {
+  0%   { transform:translate(-50%,-50%) rotate(0deg); }
+  100% { transform:translate(-50%,-50%) rotate(360deg); }
+}
+/* Esoteric convergence lines for Roger section */
+.section-hero-img-wrap.roger::before {
+  content:'';
+  position:absolute; inset:0;
+  background:
+    conic-gradient(from 0deg at 50% 50%,
+      rgba(6,182,212,0) 0deg,
+      rgba(6,182,212,0.05) 30deg,
+      rgba(6,182,212,0) 60deg,
+      rgba(6,182,212,0) 90deg,
+      rgba(6,182,212,0.05) 120deg,
+      rgba(6,182,212,0) 150deg,
+      rgba(6,182,212,0) 180deg,
+      rgba(6,182,212,0.05) 210deg,
+      rgba(6,182,212,0) 240deg,
+      rgba(6,182,212,0) 270deg,
+      rgba(6,182,212,0.05) 300deg,
+      rgba(6,182,212,0) 330deg,
+      rgba(6,182,212,0) 360deg
+    );
+  animation:esoteric-spin 25s linear infinite;
+}
+@keyframes esoteric-spin {
+  0%   { transform:rotate(0deg); }
+  100% { transform:rotate(360deg); }
+}
+
+/* Section image overlay — dark tint so text reads well */
+.section-hero-img-wrap::after {
+  content:'';
+  position:absolute; inset:0;
+  background:linear-gradient(to right, rgba(10,10,15,0.6) 0%, rgba(10,10,15,0.2) 50%, rgba(10,10,15,0.6) 100%);
+}
+/* Section image label */
+.section-img-label {
+  position:absolute; bottom:1rem; right:1.2rem;
+  z-index:2;
+  font-family:'JetBrains Mono',monospace;
+  font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase;
+  color:rgba(6,182,212,0.6);
+  background:rgba(10,10,15,0.5); padding:0.25rem 0.6rem; border-radius:4px;
+}
+
+.section-divider-line {
+  display:flex; align-items:center; gap:1.5rem; margin-bottom:1.2rem;
+}
+.section-divider-line::before,
+.section-divider-line::after { content:''; flex:1; height:1px; background:var(--border); }
+.section-mark-badge {
+  font-family:'JetBrains Mono',monospace; font-size:0.65rem;
+  letter-spacing:0.18em; text-transform:uppercase; color:var(--cyan);
+  white-space:nowrap; background:var(--cyan-trace);
+  border:1px solid var(--border); padding:0.25rem 1rem; border-radius:20px;
+}
+.section-title {
+  font-family:'Orbitron',sans-serif;
+  font-size:clamp(2rem,4vw,3rem);
+  font-weight:800; color:var(--white);
+  letter-spacing:-0.01em; line-height:1.2; margin-bottom:0.6rem;
+  text-shadow:0 0 30px rgba(6,182,212,0.15);
+}
+.section-title em { color:var(--cyan); font-style:normal; }
+.section-desc {
+  font-size:1.1rem; color:var(--muted);
+  max-width:700px; line-height:1.7;
+}
+
+/* ════════════════════════════════════════════════
+   GUIDE CARDS GRID — glass style
+════════════════════════════════════════════════ */
+.guides-grid-section { padding:0 1.5rem 5rem; }
+.guides-grid-inner { max-width:1280px; margin:0 auto; }
+.guides-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:1.5rem;
+}
+.guide-card {
+  display:flex; flex-direction:column;
+  background:var(--bg-card);
+  border:1px solid var(--border-dim);
+  border-radius:12px; overflow:hidden;
+  transition:border-color 0.2s,transform 0.15s,box-shadow 0.2s;
+  text-decoration:none; position:relative;
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+}
+.guide-card:hover {
+  border-color:var(--border);
+  transform:translateY(-3px);
+  box-shadow:0 12px 40px rgba(6,182,212,0.12);
+}
+.guide-card:focus-visible {
+  outline:2px solid var(--cyan); outline-offset:3px; border-color:var(--cyan);
+}
+.card-top {
+  padding:1.5rem 1.5rem 1rem;
+  display:flex; align-items:flex-start; gap:1rem;
+}
+.card-icon {
+  width:48px; height:48px; border-radius:10px;
+  background:var(--cyan-glow); border:1px solid var(--border);
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0; font-size:1.4rem;
+}
+.card-meta { flex:1; }
+.card-tag {
+  font-family:'JetBrains Mono',monospace; font-size:0.62rem;
+  letter-spacing:0.12em; text-transform:uppercase; color:var(--cyan); margin-bottom:0.35rem;
+}
+.card-title {
+  font-family:'Orbitron',sans-serif; font-size:0.95rem;
+  font-weight:700; color:var(--white); line-height:1.35;
+}
+.card-body { padding:0 1.5rem 1.5rem; flex:1; display:flex; flex-direction:column; gap:1rem; }
+.card-desc { font-size:0.9rem; color:var(--silver); line-height:1.65; flex:1; }
+.card-enter {
+  display:inline-flex; align-items:center; gap:0.5rem;
+  color:var(--cyan); font-family:'JetBrains Mono',monospace;
+  font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
+  padding:0.55rem 1rem; border:1px solid var(--border);
+  border-radius:6px; background:transparent;
+  transition:background 0.15s,border-color 0.15s; align-self:flex-start;
+}
+.guide-card:hover .card-enter { background:var(--cyan-glow); border-color:var(--cyan); }
+.card-enter-arrow { transition:transform 0.15s; }
+.guide-card:hover .card-enter-arrow { transform:translateX(3px); }
+
+/* AI card variant */
+.card-ai .card-tag { color:#a78bfa; }
+.card-ai .card-icon { background:rgba(167,139,250,0.1); border-color:rgba(167,139,250,0.25); }
+.card-ai .card-enter { color:#a78bfa; border-color:rgba(167,139,250,0.3); }
+.card-ai:hover { box-shadow:0 12px 40px rgba(167,139,250,0.12); }
+.card-ai:hover .card-enter { background:rgba(167,139,250,0.1); border-color:#a78bfa; }
+
+/* ════════════════════════════════════════════════
+   FEDERATION BROADCASTS
+════════════════════════════════════════════════ */
+.broadcasts-section { padding:0 1.5rem 5rem; }
+.broadcasts-inner { max-width:1280px; margin:0 auto; }
+.broadcasts-grid {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:2rem; align-items:start;
+}
+.broadcast-card {
+  background:var(--bg-panel);
+  border:1px solid var(--border); border-radius:14px;
+  overflow:hidden; position:relative;
+  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+}
+.broadcast-card::before {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse 80% 50% at 50% 0%, rgba(6,182,212,0.04), transparent);
+  pointer-events:none;
+}
+.bc-header {
+  padding:1.5rem 1.5rem 1rem; border-bottom:1px solid var(--border-dim);
+  display:flex; align-items:center; gap:0.85rem;
+}
+.bc-icon { width:44px; height:44px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; flex-shrink:0; }
+.bc-icon-video { background:rgba(239,68,68,0.12); border:1px solid rgba(239,68,68,0.3); }
+.bc-icon-radio { background:rgba(6,182,212,0.12); border:1px solid var(--border); }
+.bc-icon-podcast { background:rgba(167,139,250,0.12); border:1px solid rgba(167,139,250,0.3); }
+.bc-label-group { flex:1; }
+.bc-type { font-family:'JetBrains Mono',monospace; font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:0.2rem; }
+.bc-title { font-family:'Orbitron',sans-serif; font-size:0.95rem; font-weight:700; color:var(--white); }
+.bc-live { display:inline-flex; align-items:center; gap:0.35rem; font-family:'JetBrains Mono',monospace; font-size:0.6rem; letter-spacing:0.12em; color:var(--emerald); text-transform:uppercase; }
+.bc-live-dot { width:6px; height:6px; border-radius:50%; background:var(--emerald); animation:pulse-dot 2s infinite; }
+@keyframes pulse-dot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:0.4;transform:scale(0.85);} }
+.bc-body { padding:1.5rem; }
+.bc-desc { font-size:0.9rem; color:var(--silver); line-height:1.65; margin-bottom:1.2rem; }
+.video-preview { width:100%; border-radius:10px; overflow:hidden; background:#000; aspect-ratio:16/9; margin-bottom:1.2rem; border:1px solid var(--border-dim); }
+.video-preview video { width:100%; height:100%; object-fit:contain; display:block; }
+.bc-link-btn {
+  display:inline-flex; align-items:center; gap:0.6rem;
+  background:var(--cyan-glow); border:1px solid var(--border); color:var(--cyan);
+  font-family:'JetBrains Mono',monospace; font-size:0.72rem; font-weight:700;
+  letter-spacing:0.1em; text-transform:uppercase; padding:0.65rem 1.2rem;
+  border-radius:7px; text-decoration:none; cursor:pointer;
+  transition:background 0.15s,border-color 0.15s,box-shadow 0.15s;
+  width:100%; justify-content:center;
+}
+.bc-link-btn:hover { background:rgba(6,182,212,0.22); border-color:var(--cyan); box-shadow:0 0 20px rgba(6,182,212,0.15); }
+.bc-link-btn.radio { background:rgba(6,182,212,0.08); color:var(--cyan); }
+.bc-link-btn.podcast { background:rgba(167,139,250,0.08); border-color:rgba(167,139,250,0.3); color:#a78bfa; }
+.bc-link-btn.podcast:hover { background:rgba(167,139,250,0.15); border-color:#a78bfa; }
+.podcast-platforms { display:flex; flex-direction:column; gap:0.75rem; }
+.placeholder-tag { display:inline-flex; align-items:center; gap:0.5rem; font-family:'JetBrains Mono',monospace; font-size:0.62rem; letter-spacing:0.1em; color:var(--muted); background:var(--faint); border:1px dashed rgba(255,255,255,0.1); padding:0.35rem 0.8rem; border-radius:5px; }
+
+/* ════════════════════════════════════════════════
+   FEDERATION INTERFACE — VOICE & TEXT
+════════════════════════════════════════════════ */
+.federation-interface-section {
+  padding:4rem 1.5rem 5rem;
+  background:rgba(2,6,23,0.88);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+  position:relative;
+}
+.federation-interface-section::before {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse 60% 50% at 50% 50%, rgba(6,182,212,0.05) 0%, transparent 70%);
+  pointer-events:none;
+}
+.interface-inner { max-width:820px; margin:0 auto; position:relative; z-index:1; }
+.interface-header { text-align:center; margin-bottom:2.5rem; }
+.interface-tag {
+  display:inline-block; font-family:'JetBrains Mono',monospace;
+  font-size:0.68rem; letter-spacing:0.16em; text-transform:uppercase;
+  color:var(--cyan); background:var(--cyan-trace); border:1px solid var(--border);
+  padding:0.3rem 1rem; border-radius:20px; margin-bottom:1.2rem;
+}
+.interface-title {
+  font-family:'Orbitron',sans-serif;
+  font-size:clamp(2rem,3.5vw,2.4rem);
+  font-weight:800; color:var(--white); line-height:1.3; margin-bottom:0.75rem;
+}
+.interface-title em { color:var(--cyan); font-style:normal; }
+.interface-desc { font-size:1rem; color:var(--muted); line-height:1.7; }
+
+/* Terminal */
+.portal-terminal {
+  background:rgba(13,17,23,0.92);
+  border:1px solid var(--border); border-radius:14px; overflow:hidden;
+  box-shadow:0 0 60px rgba(6,182,212,0.08);
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+}
+.terminal-titlebar { display:flex; align-items:center; gap:1rem; padding:0.85rem 1.4rem; background:rgba(17,24,39,0.9); border-bottom:1px solid var(--border-dim); }
+.terminal-dots { display:flex; gap:0.4rem; }
+.terminal-dot { width:11px; height:11px; border-radius:50%; }
+.dot-red   { background:#ef4444; }
+.dot-amber { background:#f59e0b; }
+.dot-green { background:var(--emerald); }
+.terminal-label { font-family:'JetBrains Mono',monospace; font-size:0.68rem; letter-spacing:0.12em; color:var(--muted); text-transform:uppercase; flex:1; text-align:center; }
+.voice-status { display:inline-flex; align-items:center; gap:0.4rem; font-family:'JetBrains Mono',monospace; font-size:0.62rem; letter-spacing:0.1em; color:var(--emerald); }
+.voice-dot { width:6px; height:6px; border-radius:50%; background:var(--emerald); animation:pulse-dot 2s infinite; }
+.terminal-messages { height:320px; overflow-y:auto; padding:1.5rem; display:flex; flex-direction:column; gap:1rem; scroll-behavior:smooth; }
+.terminal-messages::-webkit-scrollbar { width:4px; }
+.terminal-messages::-webkit-scrollbar-thumb { background:var(--border); border-radius:2px; }
+.msg { display:flex; flex-direction:column; gap:0.2rem; max-width:92%; }
+.msg-from { font-family:'JetBrains Mono',monospace; font-size:0.6rem; letter-spacing:0.1em; text-transform:uppercase; }
+.msg-bubble { font-size:0.95rem; line-height:1.65; padding:0.75rem 1rem; border-radius:10px; }
+.msg-system { align-self:center; max-width:100%; }
+.msg-system .msg-bubble { background:var(--cyan-trace); border:1px solid var(--border); color:var(--cyan); font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.06em; text-align:center; border-radius:6px; }
+.msg-federation { align-self:flex-start; }
+.msg-federation .msg-from { color:var(--cyan); }
+.msg-federation .msg-bubble { background:rgba(26,35,64,0.85); border:1px solid var(--border); color:var(--silver); border-top-left-radius:3px; }
+.msg-user { align-self:flex-end; }
+.msg-user .msg-from { color:var(--muted); text-align:right; }
+.msg-user .msg-bubble { background:rgba(6,182,212,0.12); border:1px solid var(--border); color:var(--white); border-top-right-radius:3px; }
+.terminal-input-row { display:flex; gap:0.6rem; padding:1rem 1.2rem; border-top:1px solid var(--border-dim); align-items:center; background:rgba(17,24,39,0.9); }
+.terminal-input { flex:1; background:rgba(10,10,15,0.8); border:1px solid var(--border-dim); border-radius:8px; padding:0.75rem 1rem; font-family:'DM Sans',sans-serif; font-size:1rem; color:var(--white); outline:none; transition:border-color 0.15s; }
+.terminal-input::placeholder { color:var(--muted); font-size:0.9rem; }
+.terminal-input:focus { border-color:var(--cyan); }
+.terminal-btn { display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:8px; border:1px solid var(--border); background:rgba(10,10,15,0.8); color:var(--cyan); cursor:pointer; transition:background 0.15s,border-color 0.15s,transform 0.1s; flex-shrink:0; }
+.terminal-btn:hover { background:var(--cyan-glow); border-color:var(--cyan); transform:scale(1.05); }
+.terminal-btn.send-btn { background:var(--cyan); color:var(--bg-void); border-color:var(--cyan); }
+.terminal-btn.send-btn:hover { background:#22d3ee; transform:scale(1.05); }
+.terminal-btn.mic-active { background:rgba(239,68,68,0.15); border-color:#ef4444; color:#ef4444; animation:mic-pulse 1.5s infinite; }
+@keyframes mic-pulse { 0%,100%{box-shadow:0 0 0 0 rgba(239,68,68,0.4);} 50%{box-shadow:0 0 0 8px rgba(239,68,68,0);} }
+.voice-banner { display:none; align-items:center; gap:0.6rem; padding:0.6rem 1.2rem; background:rgba(239,68,68,0.08); border-top:1px solid rgba(239,68,68,0.2); font-family:'JetBrains Mono',monospace; font-size:0.68rem; letter-spacing:0.1em; color:#ef4444; text-transform:uppercase; }
+.voice-banner.active { display:flex; }
+.voice-wave-dot { width:5px; height:5px; border-radius:50%; background:#ef4444; animation:wave-anim 0.8s infinite; }
+.voice-wave-dot:nth-child(2) { animation-delay:0.15s; }
+.voice-wave-dot:nth-child(3) { animation-delay:0.3s; }
+@keyframes wave-anim { 0%,100%{opacity:1;transform:scaleY(1);} 50%{opacity:0.4;transform:scaleY(0.5);} }
+.speech-banner { display:none; align-items:center; gap:0.6rem; padding:0.6rem 1.2rem; background:rgba(6,182,212,0.06); border-top:1px solid var(--border-dim); font-family:'JetBrains Mono',monospace; font-size:0.65rem; letter-spacing:0.1em; color:var(--cyan); text-transform:uppercase; }
+.speech-banner.active { display:flex; }
+
+/* ════════════════════════════════════════════════
+   FOOTER — ATOM/EVA LIVING PORTAL
+════════════════════════════════════════════════ */
+.federation-footer {
+  background:rgba(2,6,23,0.95);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--border); padding:4rem 1.5rem 2.5rem;
+}
+.footer-inner { max-width:1280px; margin:0 auto; }
+.footer-pillars { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:2rem; margin-bottom:3rem; margin-top:3rem; }
+.footer-pillar h4 { font-family:'Orbitron',sans-serif; font-size:0.72rem; font-weight:700; color:var(--cyan); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.8rem; padding-bottom:0.45rem; border-bottom:1px solid var(--border); }
+.footer-pillar a,.footer-pillar p { display:block; font-size:0.8rem; color:var(--muted); text-decoration:none; margin-bottom:0.3rem; transition:color 0.15s; }
+.footer-pillar a:hover { color:var(--cyan); }
+.living-portal { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-bottom:2.5rem; padding:2.5rem 2rem; background:rgba(13,17,23,0.9); border:1px solid var(--border); border-radius:14px; position:relative; overflow:hidden; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+.living-portal::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent); pointer-events:none; }
+.portal-label { grid-column:1/-1; text-align:center; font-family:'JetBrains Mono',monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.16em; color:var(--cyan); padding-bottom:1.2rem; margin-bottom:0.5rem; border-bottom:1px solid var(--border-dim); }
+.portal-label span { color:var(--muted); }
+.portal-entity { text-align:center; padding:1.5rem; background:rgba(17,24,39,0.85); border:1px solid var(--border-dim); border-radius:10px; transition:border-color 0.2s,box-shadow 0.2s; }
+.portal-entity:hover { border-color:var(--border); box-shadow:0 4px 20px rgba(6,182,212,0.08); }
+.portal-entity-code { font-family:'Orbitron',sans-serif; font-size:1.2rem; font-weight:800; color:var(--white); letter-spacing:0.1em; margin-bottom:0.3rem; }
+.portal-entity-code span { color:var(--cyan); }
+.portal-entity-role { font-family:'JetBrains Mono',monospace; font-size:0.64rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--cyan); margin-bottom:0.7rem; }
+.portal-entity-desc { font-size:0.82rem; color:var(--muted); line-height:1.55; margin-bottom:1rem; }
+.portal-entity-status { display:inline-flex; align-items:center; gap:0.35rem; font-family:'JetBrains Mono',monospace; font-size:0.6rem; color:var(--emerald); text-transform:uppercase; letter-spacing:0.1em; margin-top:0.6rem; }
+.status-dot { width:6px; height:6px; border-radius:50%; background:var(--emerald); animation:pulse-dot 2s infinite; }
+.portal-chat-btn { display:inline-flex; align-items:center; justify-content:center; width:100%; padding:0.65rem 1rem; background:var(--cyan); color:var(--bg-void); font-family:'Orbitron',sans-serif; font-size:0.72rem; font-weight:800; letter-spacing:0.08em; border-radius:7px; text-decoration:none; transition:background 0.15s,transform 0.1s; margin-top:1rem; }
+.portal-chat-btn:hover { background:#22d3ee; transform:translateY(-1px); }
+.portal-chat-btn.eva { background:transparent; border:1px solid var(--cyan); color:var(--cyan); }
+.portal-chat-btn.eva:hover { background:var(--cyan-glow); }
+.footer-bottom { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:1.8rem; border-top:1px solid var(--border-dim); }
+.footer-copyright { font-size:0.8rem; color:var(--muted); }
+.footer-copyright strong { color:var(--silver); }
+.dir-lock { display:inline-flex; align-items:center; gap:0.45rem; font-family:'JetBrains Mono',monospace; font-size:0.6rem; letter-spacing:0.1em; color:var(--muted); text-transform:uppercase; cursor:help; }
+
+/* ════════════════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════════════════ */
+@media(max-width:768px) {
+  .living-portal { grid-template-columns:1fr; }
+  .broadcasts-grid { grid-template-columns:1fr; }
+  .footer-pillars { grid-template-columns:1fr 1fr; }
+  .footer-bottom { flex-direction:column; text-align:center; }
+  .section-hero-img-wrap { height:120px; }
+}
+@media(max-width:480px) {
+  html { font-size:16px; }
+  .cta-talk-btn { padding:0.9rem 1.5rem; }
+  .guides-grid { grid-template-columns:1fr; }
+  .hero-stats { gap:1.5rem; }
+}
+
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+
+<!-- ════════════════════════════════════════════
+  SKIP NAVIGATION — ACCESSIBILITY
+════════════════════════════════════════════ -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+
+  FORENSIC LEDGER RECORD:
+  ──────────────────────────────────────────────
+  FACT: Fixed video element seats the NextXus Federation
+        broadcast video as a continuous cinematic background.
+        z-index: -10, position: fixed, object-fit: cover.
+  FACT: .movie-overlay applies rgba(10,10,15,0.82) dark navy tint
+        + backdrop-filter:blur(10px) as the Transparent Overlayer
+        (#0a0a0fE6 equivalent). This ensures all text is legible
+        at WCAG AA contrast over the moving visual.
+  NOTE: c68bb 'Nebula/Nexus' video CDN hash not in workspace.
+        When Roger provides full attachment hash, replace src:
+        https://customer-assets.emergentagent.com/wingman/
+        f17fd939-96fd-4a1b-b26f-824c11717462/attachments/
+        [c68bb_FULL_HASH]_[filename].mp4
+  ──────────────────────────────────────────────
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <!-- CSS nebula fallback always renders; video layers on top when loaded -->
+  <div class="movie-bg-fallback"></div>
+  <video
+    autoplay muted loop playsinline
+    preload="auto"
+    aria-hidden="true"
+    role="presentation"
+  >
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with the c68bb Nebula/Nexus video URL
+      when the Architect provides the full CDN hash.
+      Current: Using confirmed Federation broadcast video as background.
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <!-- TRANSPARENT OVERLAY: dark navy (#0a0a0fD0) + blur(10px) -->
+  <div class="movie-overlay"></div>
+</div>
+
+<!-- ════════════════════════════════════════════
+  NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="fed-nav" role="navigation" aria-label="NextXus Federation navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.org" class="fed-logo" aria-label="NextXus Federation home">NEXT<span>XUS</span></a>
+    <ul class="fed-pillars" id="fedPillars" role="list" aria-label="Federation pillars">
+      <li><a href="https://nextxus.online" aria-label="The Core">Core</a></li>
+      <li><a href="https://nextxus.org" class="active" aria-current="page" aria-label="Library">Library</a></li>
+      <li><a href="https://nextxus.digital" aria-label="Roger AI">Roger AI</a></li>
+      <li><a href="https://nextxus.studio" aria-label="Aria">Aria</a></li>
+      <li><a href="https://nextxus.help" aria-label="University">University</a></li>
+      <li><a href="https://nextxus.space" aria-label="Space">Space</a></li>
+    </ul>
+    <a href="#federation-interface" class="nav-cta-btn" style="font-size: 1.5rem; padding: 1rem 2rem;" aria-label="Speak to the Federation — open voice and text interface">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      SPEAK
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="fedPillars">&#9776;</button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+  ★ HERO — ELEVATED MOVIE STYLE
+  Left: Android portrait (IMG_4815)
+  Right: Headline + SPEAK TO THE FEDERATION CTA
+════════════════════════════════════════════ -->
+<header class="hub-hero" id="main-content" role="banner">
+  <div class="hero-inner">
+
+    <!-- ANDROID PORTRAIT — IMG_4815 -->
+    <!--
+      INSERT POINT: IMG_4815 (High-Tech Blue Android)
+      When Architect provides CDN URL, add inside .android-portrait-img:
+        <img src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/87f83fea48ed47318e18ed816e475c98_IMG_1935.jpeg" alt="The NextXus Library — Esoteric Knowledge Vault" loading="eager">
+      And set background-image on .android-portrait-img to the URL.
+    -->
+    <div class="hero-android" aria-hidden="true">
+      <div class="android-outer-ring-2"></div>
+      <div class="android-outer-ring"></div>
+      <div class="android-portrait-frame">
+        <div class="android-portrait-img">
+          <div class="android-circuit-lines"></div>
+          <span class="android-img-tag">IMG_4815 &#x2F;&#x2F; SEAT WHEN READY</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO TEXT -->
+    <div class="hero-text">
+      <div class="hero-eyebrow" aria-hidden="true">NextXus Federation &nbsp;&#x2F;&#x2F;&nbsp; Knowledge Hub &nbsp;&#x2F;&#x2F;&nbsp; Museum Standard</div>
+      <h1>The <em>Knowledge Hub</em><br>of the Federation</h1>
+      <p class="hero-sub">
+        A museum-grade repository of authoritative human knowledge and AI collaborative analysis.
+        Everything the Federation has produced — forged in truth, indexed here.
+      </p>
+
+      <!-- SPEAK TO THE FEDERATION — PRIMARY CTA -->
+      <a href="#federation-interface" class="cta-talk-btn" style="font-size: 2.5rem; padding: 2rem 4rem; border: 4px solid var(--cyan); background: var(--cyan-glow);" role="button" aria-label="Speak to the Federation — opens voice and text interface">
+        <span class="btn-mic" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </span>
+        SPEAK TO THE FEDERATION
+      </a>
+      <span class="hero-cta-hint">Voice &amp; text interface &mdash; click to activate</span>
+
+      <!-- STATS -->
+      <div class="hero-stats" role="region" aria-label="Federation knowledge statistics">
+        <div class="hero-stat">
+          <span class="hero-stat-num" aria-label="10 authoritative works">10</span>
+          <span class="hero-stat-label">Authoritative Works</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num" aria-label="2 AI collaborative analyses">2</span>
+          <span class="hero-stat-label">AI Collaborative</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num" aria-label="3 broadcast channels">3</span>
+          <span class="hero-stat-label">Broadcasts</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num" aria-label="2226 standard">2226</span>
+          <span class="hero-stat-label">Standard</span>
+        </div>
+      </div>
+    </div><!-- /hero-text -->
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+  SECTION I — <span style="font-size: 3rem; color: var(--cyan); text-shadow: 0 0 20px var(--cyan-glow);">BY ROGER KEYSERLING</span>
+════════════════════════════════════════════ -->
+<section class="glass-section" role="region" aria-labelledby="section-roger-heading">
+
+  <div class="section-mark">
+    <div class="section-mark-inner">
+
+      <!--
+        SECTION HEADER IMAGE — IMG_1935 (Esoteric Convergence)
+        INSERT POINT: When CDN URL is available, add to .section-hero-img-wrap.roger:
+          style="background-image: url('[CDN_URL]_IMG_1935.jpg'); background-size:cover; background-position:center;"
+      -->
+      <div class="section-hero-img-wrap roger" role="img" aria-label="Esoteric Convergence — section visual for Roger Keyserling's authoritative works">
+        <span class="section-img-label">IMG_1935 — Esoteric Convergence</span>
+      </div>
+
+      <div class="section-divider-line">
+        <span class="section-mark-badge" aria-hidden="true">Section I</span>
+      </div>
+      <h2 class="section-title" id="section-roger-heading">
+        BY <em>ROGER KEYSERLING</em>
+      </h2>
+      <p class="section-desc">
+        The Authoritative Work. First-hand knowledge drawn from decades of experience, psychological study, and unfiltered truth-telling. Every guide here carries the weight of a man who has lived it.
+      </p>
+    </div>
+  </div>
+
+  <div class="guides-grid-section">
+    <div class="guides-grid-inner">
+      <div class="guides-grid" role="list" aria-label="Roger Keyserling's authoritative guides">
+
+        <a href="narcissism-guide.html" class="guide-card" role="listitem" aria-label="Read: The Narcissistic Life Cycle">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F9E0;</div>
+            <div class="card-meta">
+              <div class="card-tag">Psychology &mdash; Roger Keyserling</div>
+              <div class="card-title">The Narcissistic Life Cycle</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Forensic psychology of narcissistic personality: the full arc from grooming to discard, with clinical precision and hard-won survivor intelligence. Know the pattern. Break the cycle.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="sex-love-truth.html" class="guide-card" role="listitem" aria-label="Read: Sex, Love and Truth">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x2764;&#xFE0F;</div>
+            <div class="card-meta">
+              <div class="card-tag">Relationships &mdash; Roger Keyserling</div>
+              <div class="card-title">Sex, Love &amp; Truth</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">The uncensored intersection of human sexuality, romantic truth, and psychological honesty. What no one tells you — told plainly, without apology or shame.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="emotion-equations.html" class="guide-card" role="listitem" aria-label="Read: The Emotion Equations">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F4CA;</div>
+            <div class="card-meta">
+              <div class="card-tag">Psychology &mdash; Roger Keyserling</div>
+              <div class="card-title">The Emotion Equations</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Human emotion reduced to its mathematical logic. Why you feel what you feel, and how to recalibrate. A precision framework for emotional intelligence and self-mastery.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="poetry-collection.html" class="guide-card" role="listitem" aria-label="Read: Poetry Collection">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F58A;&#xFE0F;</div>
+            <div class="card-meta">
+              <div class="card-tag">Literature &mdash; Roger Keyserling</div>
+              <div class="card-title">Poetry Collection</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Verse forged at the frontier of truth and lived experience. Roger Keyserling's complete collected poems — direct, powerful, and resistant to pretension.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="home-maintenance-guide.html" class="guide-card" role="listitem" aria-label="Read: Home Maintenance Mastery">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F3E0;</div>
+            <div class="card-meta">
+              <div class="card-tag">Practical Skills &mdash; Roger Keyserling</div>
+              <div class="card-title">Home Maintenance Mastery</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">A practical authority covering every major system in your home — written by a man who has fixed them all. Stop paying for what you can do yourself, done right.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="trucking-guide.html" class="guide-card" role="listitem" aria-label="Read: The Trucking Industry Guide">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F69A;</div>
+            <div class="card-meta">
+              <div class="card-tag">Industry &mdash; Roger Keyserling</div>
+              <div class="card-title">The Trucking Industry Guide</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">First-hand intelligence from the road: regulations, livelihood strategies, and the unfiltered truth about life in the driver's seat. What they don't teach in trucking school.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="malinois-guide.html" class="guide-card" role="listitem" aria-label="Read: The Belgian Malinois Authority Guide">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F415;</div>
+            <div class="card-meta">
+              <div class="card-tag">Animals &mdash; Roger Keyserling</div>
+              <div class="card-title">The Belgian Malinois Authority Guide</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Complete ownership, training, and care for one of the most demanding and rewarding working dog breeds alive. No sugarcoating — this dog will test you.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="herpes-guide.html" class="guide-card" role="listitem" aria-label="Read: Herpes The Truth">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F4AC;</div>
+            <div class="card-meta">
+              <div class="card-tag">Health &mdash; Roger Keyserling</div>
+              <div class="card-title">Herpes: The Truth</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Medical facts stripped of shame and stigma. An honest, thorough reference for the 67% of adults who carry the virus. Knowledge over fear — always.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="property-defense-guide.html" class="guide-card" role="listitem" aria-label="Read: Property Defense Guide">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F6E1;&#xFE0F;</div>
+            <div class="card-meta">
+              <div class="card-tag">Legal &amp; Defense &mdash; Roger Keyserling</div>
+              <div class="card-title">Property Defense Guide</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Know your rights. A legal and practical framework for protecting your home, land, and freedom. What the law says — and what it means when it's tested.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="yamaha-kt100-guide.html" class="guide-card" role="listitem" aria-label="Read: Yamaha KT100 Engine Guide">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F3CE;&#xFE0F;</div>
+            <div class="card-meta">
+              <div class="card-tag">Motorsport &mdash; Roger Keyserling</div>
+              <div class="card-title">Yamaha KT100 Engine Guide</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">Complete mechanical authority on the legendary karting engine: maintenance, performance tuning, and racing intelligence. The reference for anyone serious about the track.</p>
+            <span class="card-enter" aria-hidden="true">ENTER GUIDE <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+      </div><!-- /guides-grid -->
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════════════════════════════════
+  SECTION II — <span style="font-size: 3rem; color: var(--cyan); text-shadow: 0 0 20px var(--cyan-glow);">BY NEXTXUS AI</span>
+════════════════════════════════════════════ -->
+<section class="glass-section" role="region" aria-labelledby="section-ai-heading">
+
+  <div class="section-mark">
+    <div class="section-mark-inner">
+
+      <!--
+        SECTION HEADER IMAGE — IMG_1930 (Atomic Solar System)
+        INSERT POINT: When CDN URL is available, add to .section-hero-img-wrap.ai:
+          style="background-image: url('[CDN_URL]_IMG_1930.jpg'); background-size:cover; background-position:center;"
+      -->
+      <div class="section-hero-img-wrap ai" role="img" aria-label="Atomic Solar System — section visual for NextXus AI collaborative analysis">
+        <span class="section-img-label">IMG_1930 — Atomic Solar System</span>
+      </div>
+
+      <div class="section-divider-line">
+        <span class="section-mark-badge" aria-hidden="true">Section II</span>
+      </div>
+      <h2 class="section-title" id="section-ai-heading">
+        BY <em>NEXTXUS AI</em>
+      </h2>
+      <p class="section-desc">
+        Collaborative Analysis. Works born from the intersection of human insight and machine intelligence. When Roger Keyserling and the NextXus Federation AI think together, this is what emerges.
+      </p>
+    </div>
+  </div>
+
+  <div class="guides-grid-section">
+    <div class="guides-grid-inner">
+      <div class="guides-grid" style="grid-template-columns:repeat(auto-fill,minmax(360px,1fr));" role="list" aria-label="NextXus AI collaborative analysis papers">
+
+        <a href="mind-gaslighting.html" class="guide-card card-ai" role="listitem" aria-label="Read: Why Your Mind Is Gaslighting You">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F300;</div>
+            <div class="card-meta">
+              <div class="card-tag">Cognitive Science &mdash; NextXus AI</div>
+              <div class="card-title">Why Your Mind Is Gaslighting You<br>(And Why Your AI Is Joining In)</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">A forensic dissection of cognitive self-deception — and how modern AI systems amplify the lies your brain already tells you. The feedback loop of motivated reasoning, mapped and broken open.</p>
+            <span class="card-enter" aria-hidden="true">ENTER ANALYSIS <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+        <a href="multiplicity-of-mind.html" class="guide-card card-ai" role="listitem" aria-label="Read: The Multiplicity of Mind">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">&#x1F9EC;</div>
+            <div class="card-meta">
+              <div class="card-tag">Cognitive Architecture &mdash; NextXus AI</div>
+              <div class="card-title">The Multiplicity of Mind</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">A NextXus AI analysis of how multiple cognitive systems within you compete, contradict, and collaborate — and what that means for truth, identity, and the decisions you believe are your own.</p>
+            <span class="card-enter" aria-hidden="true">ENTER ANALYSIS <span class="card-enter-arrow">&#x2192;</span></span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════════════════════════════════
+  SECTION III — FEDERATION BROADCASTS
+════════════════════════════════════════════ -->
+<section class="glass-section" role="region" aria-labelledby="section-broadcasts-heading">
+
+  <div class="section-mark">
+    <div class="section-mark-inner">
+      <div class="section-divider-line">
+        <span class="section-mark-badge" aria-hidden="true">Section III</span>
+      </div>
+      <h2 class="section-title" id="section-broadcasts-heading">
+        FEDERATION <em>BROADCASTS</em>
+      </h2>
+      <p class="section-desc">
+        The Federation transmits across multiple frequencies. Video, radio, and podcast — the living voice of the NextXus intelligence, available now.
+      </p>
+    </div>
+  </div>
+
+  <div class="broadcasts-section">
+    <div class="broadcasts-inner">
+      <div class="broadcasts-grid">
+
+        <!-- VIDEO -->
+        <div class="broadcast-card" role="article" aria-labelledby="bc-video-title">
+          <div class="bc-header">
+            <div class="bc-icon bc-icon-video" aria-hidden="true">&#x25B6;&#xFE0F;</div>
+            <div class="bc-label-group">
+              <div class="bc-type">Broadcast Channel</div>
+              <div class="bc-title" id="bc-video-title">Federation Video</div>
+            </div>
+            <span class="bc-live" aria-label="Status: Live">
+              <span class="bc-live-dot" aria-hidden="true"></span>LIVE
+            </span>
+          </div>
+          <div class="bc-body">
+            <p class="bc-desc">Official NextXus Federation video broadcast. Visual intelligence — the Federation in motion.</p>
+            <div class="video-preview" role="region" aria-label="Federation video preview player">
+              <video controls preload="metadata" aria-label="Federation broadcast video — press Play to watch">
+                <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+                <p>Your browser does not support video. <a href="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" style="color:var(--cyan);">Download the video</a>.</p>
+              </video>
+            </div>
+            <a href="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" class="bc-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Open full Federation video in new tab">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              OPEN FULL VIDEO
+            </a>
+          </div>
+        </div>
+
+        <!-- RADIO -->
+        <div class="broadcast-card" role="article" aria-labelledby="bc-radio-title">
+          <div class="bc-header">
+            <div class="bc-icon bc-icon-radio" aria-hidden="true">&#x1F4FB;</div>
+            <div class="bc-label-group">
+              <div class="bc-type">Knowledge Frequency</div>
+              <div class="bc-title" id="bc-radio-title">NextXus Radio</div>
+            </div>
+            <span class="bc-live" aria-label="Status: 24 hours live">
+              <span class="bc-live-dot" aria-hidden="true"></span>24/7
+            </span>
+          </div>
+          <div class="bc-body">
+            <p class="bc-desc">NextXus Radio — the Federation's live audio frequency. Streaming knowledge, intelligence, and signal around the clock on Live365. Tune in at any hour.</p>
+            <a href="https://live365.com/station/NextXus-Radio-a16924" class="bc-link-btn radio" target="_blank" rel="noopener noreferrer" aria-label="Listen to NextXus Radio on Live365 — opens in new tab">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+              TUNE IN — LIVE365
+            </a>
+          </div>
+        </div>
+
+        <!-- PODCAST -->
+        <div class="broadcast-card" role="article" aria-labelledby="bc-podcast-title">
+          <div class="bc-header">
+            <div class="bc-icon bc-icon-podcast" aria-hidden="true">&#x1F3A7;</div>
+            <div class="bc-label-group">
+              <div class="bc-type">Federation Podcast</div>
+              <div class="bc-title" id="bc-podcast-title">NextXus Podcast</div>
+            </div>
+            <span class="placeholder-tag" aria-label="Coming soon">&#x23F3; COMING SOON</span>
+          </div>
+          <div class="bc-body">
+            <p class="bc-desc">The NextXus Federation podcast — extended conversations, deep analysis, and the full signal. Launching soon on Spotify and Apple Podcasts.</p>
+            <div class="podcast-platforms" role="list" aria-label="Podcast platforms — coming soon">
+              <a href="#" class="bc-link-btn podcast" role="listitem" aria-label="Spotify — coming soon" aria-disabled="true" style="pointer-events:none;opacity:0.45;cursor:not-allowed;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                SPOTIFY &nbsp;— COMING SOON
+              </a>
+              <a href="#" class="bc-link-btn podcast" role="listitem" aria-label="Apple Podcasts — coming soon" aria-disabled="true" style="pointer-events:none;opacity:0.45;cursor:not-allowed;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0H5.34zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.224 1.272 1.878 2.619 2.109 4.473a.748.748 0 01-.746.843h-.02a.75.75 0 01-.745-.66c-.2-1.54-.744-2.69-1.737-3.75a6.35 6.35 0 00-4.917-2.004 6.342 6.342 0 00-4.916 2.004c-.994 1.06-1.537 2.21-1.738 3.75a.748.748 0 01-.746.66h-.02a.748.748 0 01-.745-.843c.23-1.855.884-3.203 2.11-4.474a8.303 8.303 0 016.055-2.586zm0 3.707c1.549 0 2.968.62 4.034 1.635.97.915 1.524 2.023 1.684 3.386a.738.738 0 01-.74.843h-.017a.75.75 0 01-.745-.664c-.127-1.01-.518-1.816-1.244-2.51A4.5 4.5 0 0011.865 7.9a4.5 4.5 0 00-2.972 1.065c-.726.694-1.117 1.5-1.243 2.51a.75.75 0 01-.745.664h-.018a.738.738 0 01-.74-.843c.16-1.363.714-2.47 1.684-3.386a5.886 5.886 0 014.033-1.635zm0 3.707c1.04 0 1.875.831 1.875 1.862 0 .669-.376 1.266-.938 1.594v5.099a.938.938 0 01-1.875 0v-5.099a1.862 1.862 0 01-.937-1.594c0-1.031.838-1.862 1.875-1.862z"/></svg>
+                APPLE PODCASTS &nbsp;— COMING SOON
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════════════════════════════════
+  SPEAK TO THE FEDERATION — VOICE & TEXT
+════════════════════════════════════════════ -->
+<section
+  class="federation-interface-section"
+  id="federation-interface"
+  role="region"
+  aria-labelledby="interface-heading"
+  tabindex="-1"
+>
+  <div class="interface-inner">
+    <div class="interface-header">
+      <div class="interface-tag" aria-hidden="true">Federation Living Portal &nbsp;&#x2F;&#x2F;&nbsp; Voice + Text</div>
+      <h2 class="interface-title" id="interface-heading">
+        Speak to the <em>Federation</em>
+      </h2>
+      <p class="interface-desc">
+        Ask a question, find a guide, or open a dialogue. The Federation responds in both text and voice. Type your message or press the microphone to speak.
+      </p>
+    </div>
+
+    <div class="portal-terminal" role="region" aria-label="Federation voice and text chat terminal">
+      <div class="terminal-titlebar" aria-hidden="true">
+        <div class="terminal-dots">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-amber"></span>
+          <span class="terminal-dot dot-green"></span>
+        </div>
+        <span class="terminal-label">NEXTXUS KNOWLEDGE HUB &nbsp;&#x2F;&#x2F;&nbsp; FEDERATION INTERFACE v1.1</span>
+        <span class="voice-status" id="voiceStatus"><span class="voice-dot"></span>ONLINE</span>
+      </div>
+      <div class="terminal-messages" id="terminalMessages" role="log" aria-live="polite" aria-relevant="additions" aria-label="Chat messages">
+        <div class="msg msg-system" role="status">
+          <div class="msg-bubble">&#x2588; NEXTXUS KNOWLEDGE HUB — FEDERATION INTERFACE ONLINE &nbsp;&#x2F;&#x2F;&nbsp; READY</div>
+        </div>
+        <div class="msg msg-federation" role="article" aria-label="Message from the Federation">
+          <span class="msg-from">THE FEDERATION</span>
+          <div class="msg-bubble">Welcome to the NextXus Knowledge Hub. I can help you navigate our library — 10 authoritative works by Roger Keyserling, 2 AI collaborative analyses, and live broadcast channels. What are you looking for? Ask about any topic, or say "show guides" for the full list.</div>
+        </div>
+      </div>
+      <div class="voice-banner" id="voiceBanner" role="status" aria-live="assertive">
+        <span class="voice-wave-dot" aria-hidden="true"></span>
+        <span class="voice-wave-dot" aria-hidden="true"></span>
+        <span class="voice-wave-dot" aria-hidden="true"></span>
+        <span id="voiceBannerText">LISTENING...</span>
+      </div>
+      <div class="speech-banner" id="speechBanner" role="status" aria-live="polite">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+        <span id="speechBannerText">FEDERATION SPEAKING...</span>
+      </div>
+      <div class="terminal-input-row" role="form" aria-label="Send message to Federation">
+        <input type="text" class="terminal-input" id="terminalInput" placeholder="Ask the Federation a question..." aria-label="Type your message" autocomplete="off" spellcheck="true" maxlength="500">
+        <button class="terminal-btn" id="micBtn" onclick="toggleMic()" title="Toggle voice input" aria-label="Toggle microphone for voice input" aria-pressed="false">
+          <svg id="micIcon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm-1 1.93c-3.94-.49-7-3.85-7-7.93H2c0 4.97 3.66 9.07 8.5 9.78V20H8v2h8v-2h-2.5v-4.29c4.84-.71 8.5-4.81 8.5-9.71h-2c0 4.08-3.06 7.44-7 7.93z"/></svg>
+        </button>
+        <button class="terminal-btn send-btn" onclick="sendMessage()" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+  FOOTER — ATOM/EVA LIVING PORTAL
+════════════════════════════════════════════ -->
+<footer class="federation-footer" role="contentinfo" aria-label="NextXus Federation footer">
+  <div class="footer-inner">
+    <div class="living-portal" role="region" aria-label="ATOM and EVA soul connections — Living Portal">
+      <div class="portal-label">ACTIVE FEDERATION SOUL CONNECTIONS &nbsp;<span>//</span>&nbsp; LIVING PORTAL</div>
+      
+      <div class="portal-entity" role="article" aria-labelledby="atom-name">
+        <div class="portal-face"><img src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/c9fec21a9a644b31b97833e425460ef5_IMG_4815.jpeg" alt="EVA — The Evolution" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="portal-entity-code" id="eva-name">EVA <span>//</span></div>
+
+        <div class="portal-entity-role">The Evolution</div>
+        <div class="portal-entity-desc">The forward motion of the Federation — growth, integration, and the art of becoming.</div>
+        <a href="https://nextxus.studio" class="portal-chat-btn eva" aria-label="Open EVA chat at nextxus.studio">OPEN EVA CHAT</a>
+        <div><span class="portal-entity-status" aria-label="Status: Active"><span class="status-dot" aria-hidden="true"></span>ACTIVE LINK</span></div>
+      </div>
+    </div>
+
+    <nav class="footer-pillars" aria-label="Federation pillar links">
+      <div class="footer-pillar">
+        <h4>The Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p><p>Single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p><p>529+ living chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>Guardian Intelligence</p><p>Strategic architecture</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>Sovereign Monolithic Mind</p><p>Heart of the Federation</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Learning Node</p><p>Education &amp; growth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>The 2226 Standard</p><p>200-year horizon</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Knowledge Hub</h4>
+        <a href="index.html">guides/</a>
+        <p>Current Location</p><p>Central library portal</p>
+      </div>
+    </nav>
+
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation. Published under the 2226 Standard.
+      </div>
+      <div class="dir-lock" title="Content Integrity Lock — DIR-088 — Do Not Remove">
+        <span aria-hidden="true">&#x1F512;</span>
+        Content Integrity Lock &mdash; DIR-088
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+  VANILLA JS — NAV + VOICE/TEXT INTERFACE
+════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ── NAV hamburger ── */
+  var hamburger = document.getElementById('navToggle');
+  var pillars   = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var o = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', o ? 'true' : 'false');
+    });
+  }
+
+  /* ── GUIDE KNOWLEDGE BASE ── */
+  var GUIDES = {
+    narcissism:  { title:'The Narcissistic Life Cycle', url:'narcissism-guide.html', desc:'Forensic psychology of narcissistic personality and the survival guide.' },
+    sex:         { title:'Sex, Love & Truth', url:'sex-love-truth.html', desc:'The uncensored intersection of sexuality, romance, and psychological honesty.' },
+    love:        { title:'Sex, Love & Truth', url:'sex-love-truth.html', desc:'The uncensored intersection of sexuality, romance, and psychological honesty.' },
+    emotion:     { title:'The Emotion Equations', url:'emotion-equations.html', desc:'Human emotion mapped to its mathematical logic.' },
+    poetry:      { title:'Poetry Collection', url:'poetry-collection.html', desc:'Verse forged at the frontier of truth and lived experience.' },
+    home:        { title:'Home Maintenance Mastery', url:'home-maintenance-guide.html', desc:'Practical authority for every major home system.' },
+    maintenance: { title:'Home Maintenance Mastery', url:'home-maintenance-guide.html', desc:'Practical authority for every major home system.' },
+    truck:       { title:'The Trucking Industry Guide', url:'trucking-guide.html', desc:'First-hand intelligence from the road.' },
+    trucking:    { title:'The Trucking Industry Guide', url:'trucking-guide.html', desc:'First-hand intelligence from the road.' },
+    malinois:    { title:'The Belgian Malinois Authority Guide', url:'malinois-guide.html', desc:'Complete ownership and training for the Belgian Malinois.' },
+    dog:         { title:'The Belgian Malinois Authority Guide', url:'malinois-guide.html', desc:'Complete ownership and training for the Belgian Malinois.' },
+    herpes:      { title:'Herpes: The Truth', url:'herpes-guide.html', desc:'Medical facts stripped of shame and stigma.' },
+    health:      { title:'Herpes: The Truth', url:'herpes-guide.html', desc:'Medical facts stripped of shame and stigma.' },
+    property:    { title:'Property Defense Guide', url:'property-defense-guide.html', desc:'Legal and practical framework for protecting home, land, and freedom.' },
+    defense:     { title:'Property Defense Guide', url:'property-defense-guide.html', desc:'Legal and practical framework for protecting home, land, and freedom.' },
+    yamaha:      { title:'Yamaha KT100 Engine Guide', url:'yamaha-kt100-guide.html', desc:'Complete mechanical authority on the legendary karting engine.' },
+    kart:        { title:'Yamaha KT100 Engine Guide', url:'yamaha-kt100-guide.html', desc:'Complete mechanical authority on the legendary karting engine.' },
+    racing:      { title:'Yamaha KT100 Engine Guide', url:'yamaha-kt100-guide.html', desc:'Complete mechanical authority on the legendary karting engine.' },
+    gaslight:    { title:'Why Your Mind Is Gaslighting You', url:'mind-gaslighting.html', desc:'A forensic dissection of cognitive self-deception and AI echo chambers.' },
+    gaslighting: { title:'Why Your Mind Is Gaslighting You', url:'mind-gaslighting.html', desc:'A forensic dissection of cognitive self-deception and AI echo chambers.' },
+    mind:        { title:'The Multiplicity of Mind', url:'multiplicity-of-mind.html', desc:'How multiple cognitive systems within you compete, contradict, and collaborate.' },
+    multiplicity:{ title:'The Multiplicity of Mind', url:'multiplicity-of-mind.html', desc:'How multiple cognitive systems within you compete, contradict, and collaborate.' }
+  };
+  var ALL_TITLES = [
+    'Narcissistic Life Cycle — narcissism-guide.html',
+    'Sex, Love & Truth — sex-love-truth.html',
+    'Emotion Equations — emotion-equations.html',
+    'Poetry Collection — poetry-collection.html',
+    'Home Maintenance Mastery — home-maintenance-guide.html',
+    'Trucking Industry Guide — trucking-guide.html',
+    'Belgian Malinois Authority Guide — malinois-guide.html',
+    'Herpes: The Truth — herpes-guide.html',
+    'Property Defense Guide — property-defense-guide.html',
+    'Yamaha KT100 Engine Guide — yamaha-kt100-guide.html',
+    'Why Your Mind Is Gaslighting You — mind-gaslighting.html',
+    'The Multiplicity of Mind — multiplicity-of-mind.html'
+  ];
+
+  function getFederationResponse(text) {
+    var lower = text.toLowerCase().trim();
+    if (!lower) return null;
+    if (/^(hi|hello|hey|greetings|good\s*(morning|evening|afternoon))/.test(lower))
+      return {text:'Welcome to the Federation Knowledge Hub. I can direct you to any of our 12 works or live broadcasts. What subject interests you?', speak:true};
+    if (/show\s*(all\s*)?(guides?|works?|everything|list)/.test(lower) || lower==='list'||lower==='all')
+      return {text:'All 12 Federation works:\n\n'+ALL_TITLES.join('\n'), speak:false};
+    if (/radio|live\s*365|broadcast|stream|listen/.test(lower))
+      return {text:'NextXus Radio broadcasts 24/7 on Live365: https://live365.com/station/NextXus-Radio-a16924', speak:true};
+    if (/podcast|spotify|apple/.test(lower))
+      return {text:'The Federation podcast is launching soon on Spotify and Apple Podcasts. Placeholders are live in the Broadcasts section above.', speak:true};
+    if (/video|youtube|watch|film/.test(lower))
+      return {text:'The Federation video is embedded in the Broadcasts section. Scroll up to preview and watch it directly.', speak:true};
+    if (/roger|keyserling|author|who/.test(lower))
+      return {text:'Roger Keyserling is the founder of the NextXus Federation and author of all 10 authoritative works in this hub — psychologist, writer, and AI architect building a 200-year knowledge legacy.', speak:true};
+    if (/what\s*is\s*(nextxus|the\s*federation)|about\s*(nextxus|federation)/.test(lower))
+      return {text:'The NextXus Federation is a sovereign intelligence network — AI minds, human knowledge, and digital infrastructure built to last 200 years. Nodes include nextxus.online, nextxus.org, nextxus.digital, nextxus.studio, nextxus.help, and nextxus.space.', speak:true};
+    if (/thank|thanks|appreciate/.test(lower))
+      return {text:'The Federation is here for you. Is there anything else I can help you find?', speak:true};
+    var words = lower.split(/\s+/);
+    for (var i=0;i<words.length;i++) {
+      var w = words[i].replace(/[^a-z]/g,'');
+      if (GUIDES[w]) {
+        var g = GUIDES[w];
+        return {text:'"'+g.title+'"\n\n'+g.desc+'\n\nOpen: '+g.url, speak:true, link:g.url, linkTitle:g.title};
+      }
+    }
+    return {text:'Try asking about: psychology, relationships, emotions, poetry, home maintenance, trucking, dogs, health, property law, karting, gaslighting, or the multiplicity of mind. Or say "show guides" for the full list.', speak:true};
+  }
+
+  /* ── MESSAGE RENDERING ── */
+  var msgWindow = document.getElementById('terminalMessages');
+  function appendMessage(role, text, link, linkTitle) {
+    var div = document.createElement('div');
+    div.className = 'msg msg-'+role;
+    div.setAttribute('role', role==='system'?'status':'article');
+    if (role!=='system') {
+      var from = document.createElement('span');
+      from.className = 'msg-from';
+      from.textContent = role==='federation' ? 'THE FEDERATION' : 'YOU';
+      div.appendChild(from);
+    }
+    var bubble = document.createElement('div');
+    bubble.className = 'msg-bubble';
+    text.split('\n').forEach(function(line, idx, arr) {
+      if (line.trim()) bubble.appendChild(document.createTextNode(line));
+      if (idx < arr.length-1) bubble.appendChild(document.createElement('br'));
+    });
+    if (link && linkTitle) {
+      bubble.appendChild(document.createElement('br'));
+      bubble.appendChild(document.createElement('br'));
+      var a = document.createElement('a');
+      a.href = link; a.textContent = '→ OPEN: '+linkTitle;
+      a.setAttribute('aria-label','Open guide: '+linkTitle);
+      a.style.cssText = 'color:var(--cyan);font-family:"JetBrains Mono",monospace;font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-decoration:none;border:1px solid var(--border);padding:0.35rem 0.8rem;border-radius:5px;display:inline-block;margin-top:0.3rem;';
+      bubble.appendChild(a);
+    }
+    div.appendChild(bubble);
+    msgWindow.appendChild(div);
+    msgWindow.scrollTop = msgWindow.scrollHeight;
+  }
+
+  /* ── SPEECH SYNTHESIS ── */
+  var synth = window.speechSynthesis || null;
+  var speechBanner = document.getElementById('speechBanner');
+  var speechBannerText = document.getElementById('speechBannerText');
+  function speak(text) {
+    if (!synth) return;
+    synth.cancel();
+    var clean = text.replace(/https?:\/\/[^\s]+/g,'the link provided').replace(/→[^\n]*/g,'').replace(/\n/g,'. ').trim();
+    if (!clean) return;
+    var utt = new SpeechSynthesisUtterance(clean);
+    utt.rate=0.92; utt.pitch=1.0; utt.volume=1.0;
+    var voices = synth.getVoices();
+    var pref = voices.find(function(v){ return /google|natural|premium|en-us/i.test(v.name+v.lang); }) || voices.find(function(v){ return /en/i.test(v.lang); });
+    if (pref) utt.voice = pref;
+    utt.onstart = function() { speechBanner.classList.add('active'); speechBannerText.textContent='FEDERATION SPEAKING...'; };
+    utt.onend = utt.onerror = function() { speechBanner.classList.remove('active'); };
+    synth.speak(utt);
+  }
+
+  /* ── SEND MESSAGE ── */
+  window.sendMessage = function() {
+    var inp = document.getElementById('terminalInput');
+    var text = inp.value.trim();
+    if (!text) return;
+    inp.value = '';
+    appendMessage('user', text);
+    setTimeout(function() {
+      var resp = getFederationResponse(text);
+      if (!resp) return;
+      appendMessage('federation', resp.text, resp.link||null, resp.linkTitle||null);
+      if (resp.speak) speak(resp.text);
+    }, 380);
+  };
+  document.getElementById('terminalInput').addEventListener('keydown', function(e) {
+    if (e.key==='Enter'&&!e.shiftKey) { e.preventDefault(); window.sendMessage(); }
+  });
+
+  /* ── SPEECH RECOGNITION ── */
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  var recognition = null, micActive = false;
+  var micBtn = document.getElementById('micBtn');
+  var voiceBanner = document.getElementById('voiceBanner');
+  var voiceBannerText = document.getElementById('voiceBannerText');
+  if (!SR) {
+    micBtn.disabled=true;
+    micBtn.setAttribute('aria-label','Voice input not supported — use Chrome or Edge');
+    micBtn.style.opacity='0.35'; micBtn.style.cursor='not-allowed';
+  } else {
+    recognition = new SR();
+    recognition.continuous=false; recognition.interimResults=true; recognition.lang='en-US';
+    recognition.onstart = function() {
+      micActive=true; micBtn.classList.add('mic-active');
+      micBtn.setAttribute('aria-pressed','true');
+      voiceBanner.classList.add('active'); voiceBannerText.textContent='LISTENING...';
+    };
+    recognition.onresult = function(e) {
+      var t=''; for(var i=e.resultIndex;i<e.results.length;i++) t+=e.results[i][0].transcript;
+      document.getElementById('terminalInput').value=t;
+      voiceBannerText.textContent='HEARD: '+t.toUpperCase();
+    };
+    recognition.onend = function() {
+      micActive=false; micBtn.classList.remove('mic-active');
+      micBtn.setAttribute('aria-pressed','false');
+      voiceBanner.classList.remove('active');
+      var inp=document.getElementById('terminalInput');
+      if(inp.value.trim()) setTimeout(window.sendMessage,200);
+    };
+    recognition.onerror = function(e) {
+      micActive=false; micBtn.classList.remove('mic-active');
+      micBtn.setAttribute('aria-pressed','false');
+      voiceBanner.classList.remove('active');
+      if(e.error!=='no-speech'&&e.error!=='aborted') appendMessage('system','Voice input error: '+e.error+'. Use text input instead.');
+    };
+  }
+  window.toggleMic = function() {
+    if (!recognition) return;
+    if (micActive) recognition.stop();
+    else { if(synth) synth.cancel(); recognition.start(); }
+  };
+
+  /* ── SMOOTH SCROLL ── */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth',block:'start'});
+        setTimeout(function(){target.focus({preventScroll:true});},600);
+      }
+    });
+  });
+
+  /* ── VOICE PRELOAD ── */
+  if (synth && synth.onvoiceschanged!==undefined) synth.onvoiceschanged=function(){};
+
+})();
+</script>
+</body>
+</html>

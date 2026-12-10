@@ -1,0 +1,37 @@
+{
+  "summary": "Full validation of Xavier (Unified Knowledge Professor) evolution — Ethical AI Development Track + Voice Auto-Speak + global FederationTourBot + Tracks featured strip. Backend: 8/8 pytest passed — GET /api/courses/ returns 200 with all 5 ethical-ai-track courses (ethical_001..005, track_position 1..5, price 0), every module carries duration='Self-paced' and topics=[] (Pydantic regression fix confirmed flowing through); GET /api/library/documents/ethical_ai_track_complete returns 200 with 10,063 char content. Frontend: ALL 9 review-request checks pass on the public URL. The TracksFeatureStrip renders on the homepage #catalog section (NOT on /university or /courses — those routes do not exist; the catalog lives at the home route anchor #catalog), with the 'Ethical AI Development Track' heading, all 5 ordered course links (track-course-link-ethical_001..005), 'Begin with Course 1' CTA and 'Read full Track in Library' link. Clicking track-start-cta navigates to /course/ethical_001 and CourseDetail renders cleanly. Clicking track-library-link navigates to /library/ethical_ai_track_complete and LibraryDocumentPage renders the compiled Track (10,563 chars of body text, contains 'Ethical AI'). FederationTourBot trigger is visible bottom-left; clicking opens the popup with all 5 controls (mic/input/send/autospeak/close). Xavier Chatbot trigger (bottom-right) opens and exposes xavier-autospeak-toggle. Toggling auto-speak OFF writes localStorage 'scholar_auto_speak_enabled'='0' and persists across full page reload. Universal Tour restart-tour-button remains available. Zero page errors collected during full flow. No critical or minor backend/frontend issues observed for this scope.",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_xavier_track_and_voice.py",
+    "/app/test_reports/pytest/iter4_results.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "Backend Pydantic regression cleanly resolved — every module of every ethical_* course now carries duration and topics through the response_model filter; track_id and track_position also flow through. Verified across all 5 courses.",
+    "TracksFeatureStrip is mounted via the homepage CourseCatalog section (anchor #catalog), not on a dedicated /university or /courses route. If marketing/QA documentation says 'University course catalog page', clarify that the actual URL is '/' (with the catalog at #catalog) — there is no '/university' route in App.js. (No fix needed; tests still pass; just a docs note.)",
+    "FederationTourBot, Xavier Chatbot, and Universal Tour launchers all coexist correctly on the bottom edge (tour-bot bottom-left, restart-tour bottom-left, xavier-chatbot bottom-right) with no overlap or click interception observed.",
+    "Auto-speak preference uses localStorage key 'scholar_auto_speak_enabled' (default true → key absent reads as enabled, toggling off writes '0'). Persistence verified across full reload.",
+    "PostHog session-recorder DataCloneError warnings appear in console but are third-party telemetry noise (postMessage of PerformanceServerTiming) and do NOT affect app functionality. Safe to ignore."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_xavier_track_and_voice.py (NEW — 8-test regression suite for the Ethical AI Track + Library document)"
+  ],
+  "success_rate": {
+    "backend": "100% (8/8 pytest passed)",
+    "frontend": "100% (all 9 review-request UI/integration checks passed; 0 page errors)"
+  },
+  "test_credentials": "None required (no auth flows in this scope; test_credentials.md is empty as expected).",
+  "seed_data_creation": "None — read-only tests against existing seeded Ethical AI Track + Library document.",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Reusable regression suite for this scope: /app/backend/tests/test_xavier_track_and_voice.py (8 tests, all passing). Also still valid: /app/backend/tests/test_cathedral_v1_1_full.py (21 tests, iter3) and /app/backend/tests/test_cathedral_charter_and_payments.py. KEY FRONTEND GOTCHA: the course catalog and TracksFeatureStrip live at the homepage anchor '/#catalog' — there is NO /university or /courses route (App.js routes are /, /course/:id, /charter, /library, /library/:docId, /mandate, /consultation/success, /consultation/cancel). Anyone re-testing the Tracks strip must navigate to '/' (or '/#catalog'), not '/university'. The auto-speak localStorage key is 'scholar_auto_speak_enabled' (string '1' or '0', default-on means key may be absent on first visit). FederationTourBot trigger is bottom-LEFT; Xavier Chatbot trigger is bottom-RIGHT; restart-tour-button is also bottom-left — none collide. Auto-open of the TourBot is gated by localStorage key 'xavier.tour_bot.autoopened.v1' with a 12s delay, so the popup will NOT auto-appear in fast/scripted tests unless you wait 12+ seconds AND clear that key.",
+  "rca_of_the_issue": "N/A — no defects observed in this scope. The previous iteration's bug (Pydantic Module response_model stripping duration/topics, causing /api/courses/ to 500) is fully resolved: every module of every track course now carries both fields, and the 5 track courses all return with track_id='ethical-ai-track' and the correct track_position. The Library document was successfully inscribed at 10,063 chars."
+}

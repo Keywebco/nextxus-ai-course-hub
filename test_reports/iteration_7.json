@@ -1,0 +1,55 @@
+{
+  "summary": "Iteration 7 — Frontend-only validation of the floating tlk.io Student & Scholar Dialogue chat widget (bottom-right, collapse/expand, mobile, non-displacement). 7/8 spec items PASS at the DOM/CSS level. However a CRITICAL interaction blocker was discovered: the fixed-position ticker iframe [data-testid='federation-cockpit-iframe'] (position:fixed; bottom:0; left:0; width:100vw; height:56px; z-index:50) OVERLAPS the launcher wrapper [data-testid='student-scholar-dialogue'] (position:fixed; bottom:18px; right:18px; z-index:40) by ~38px vertically, and because the iframe has a HIGHER z-index (50 vs 40), a real user's mouse click on the launcher lands on the ticker iframe instead. Playwright with force=True even fails intermittently; Playwright without force fails deterministically with 'federation-cockpit-iframe intercepts pointer events'. Only a programmatic DOM .click() bypasses it. Net effect: end users on desktop 1920×1080 cannot open the chat because the crypto ticker sits on top of the launcher. All other spec assertions (T1 collapsed default, T2 launcher size/position/z-index, T3 non-displacement, T4 expand DOM state, T5 close, T6 mobile 375×667, T8 homepage regression) pass at the DOM level. Task 7 (z-index vs modals ≥1000) informational — no elements with z-index ≥ 1000 were observed in DOM after load, so widget's zIndex:40/50 is safely under the shadcn convention.",
+  "backend_issues": { "critical": [], "minor": [] },
+  "frontend_issues": {
+    "ui_bugs": [
+      {
+        "component": "StudentScholarDialogue launcher vs FederationCockpit iframe ticker",
+        "issue": "The launcher (56×56 at bottom:18px right:18px, wrapper z-index:40) is covered by the federation-cockpit-iframe crypto ticker (position:fixed, bottom:0, width:100vw, height:56px, z-index:50). Overlap region is ~1846-1902 x 1024-1062 on a 1920×1080 viewport; that is 38 of the launcher's 56 vertical pixels. Because the iframe has HIGHER z-index (50) than the widget wrapper (40), real mouse clicks on the launcher hit the iframe. Playwright reproduces the block: `Element intercepts pointer events: <iframe data-testid=\"federation-cockpit-iframe\">`. When expanded, the container's z-index is 50 (equal to the iframe) — the ticker still overlays the bottom ~56px of the 450px expanded panel, which sits at y=612-1062 on a 1080 viewport.",
+        "selector": "[data-testid='dialogue-launcher'] under [data-testid='federation-cockpit-iframe']",
+        "priority": "CRITICAL"
+      }
+    ],
+    "integration_issues": [
+      {
+        "flow": "User opens chat widget on desktop 1920×1080",
+        "issue": "Launcher unclickable via real mouse events — pointer events go to the ticker iframe. Widget is functionally unreachable to end users on desktop (mobile 375×667 works because the launcher sits well above the bottom of the smaller viewport at y≈500 vs ticker at bottom).",
+        "affected_selectors": ["[data-testid='dialogue-launcher']", "[data-testid='federation-cockpit-iframe']"]
+      }
+    ],
+    "design_issues": [
+      {
+        "screen": "Homepage bottom-right corner (desktop)",
+        "issues": [
+          "Three floating fixed widgets coexist in the bottom band: FederationTourBot (bot avatar bottom-left), StudentScholarDialogue launcher (purple circle bottom-right), and the FederationCockpit ticker iframe (full-width bottom 56px bar). The launcher is visually clipped by the ticker.",
+          "The 'Talk for $3 · 30 min' ConsultationButton in the top-right cluster and the small circle (top nav) also compete for corner attention — not a blocker but a busy chrome."
+        ]
+      }
+    ]
+  },
+  "test_report_links": ["/app/test_reports/iteration_7.json"],
+  "action_items": [
+    "Raise the widget wrapper z-index above the FederationCockpit iframe. The ticker iframe uses z-index:50; the launcher wrapper is z-index:40 (Tailwind `z-40`) and the expanded container is inline zIndex:50. Recommended: change wrapper to `fixed z-[60]` (or move both launcher and container above 50 while keeping < 1000). Alternatively, lift the widget's bottom offset above the 56px ticker (e.g., `bottom: 74px` instead of `18px`) so the two do not overlap. Either fix restores clickability without breaking spec rule (10 < z-index < 1000).",
+    "Consider giving the FederationCockpit ticker a lower z-index (e.g., 30) since it is a passive display strip, not an interactive overlay. That inverts the stacking naturally.",
+    "After fix, re-verify: real-mouse click on launcher opens the container on desktop 1920×1080 without force=True."
+  ],
+  "critical_code_review_comments": [
+    "/app/frontend/src/components/StudentScholarDialogue.jsx line 34 hardcodes `className=\"fixed z-40 pointer-events-none\"` — this z-40 is below the ticker's z-50 which is why the launcher is covered. The expanded container's inline `zIndex: 50` (line 44) is EQUAL to the ticker's z-index, so the ticker still overlaps the bottom of the expanded panel too. Both need to be raised (e.g., 60 / 70) while remaining < 1000.",
+    "The widget uses `pointer-events-none` on the wrapper and `pointer-events-auto` only on the launcher/container — good pattern, but it doesn't help when a HIGHER-z-index sibling (the cockpit iframe) sits on top of the launcher's screen rect. Pointer-events pass-through only helps when the wrapper is on top and empty regions must transmit clicks; here the *other* fixed element is on top.",
+    "Consider adding an integration test that after mounting, does `document.elementFromPoint(launcherCX, launcherCY)` and asserts the result is the launcher (or its child). That would have caught this class of overlap regressions.",
+    "Widget correctly lazy-loads the tlk.io embed.js only on first open (verified: script[src*='tlk.io/embed.js'] is absent on load and appears after click). Good for perf and privacy.",
+    "Close button correctly hides container and restores launcher; the embed.js script tag remains in DOM after close, which matches the spec's 'one-time inject' note.",
+    "Mobile 375×667: container renders at 337.5×400.19px (≤ 90vw × 60vh) — passes tightly. Consider using `min(350px, 90vw)` / `min(450px, 60vh)` explicitly, which is what the JSX already does — good."
+  ],
+  "updated_files": [],
+  "success_rate": {
+    "backend": "N/A (frontend-only scope this iteration)",
+    "frontend": "7/8 spec items pass at DOM level; 1 CRITICAL interaction blocker (launcher unclickable behind ticker iframe on desktop) — effective end-user success on desktop: 0% for opening the chat"
+  },
+  "test_credentials": "None required",
+  "seed_data_creation": "None",
+  "retest_needed": true,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Widget testids used: dialogue-launcher, dialogue-close, student-scholar-dialogue (wrapper), student-scholar-dialogue-container (expanded panel), tlkio-widget (inner tlk div), tlkio-embed-script (injected <script>). The conflict is with [data-testid='federation-cockpit-iframe'] (component: FederationThinBar / UniversalCockpit) which is a fixed z-50 bar at the bottom of the viewport. On desktop 1920×1080 the launcher sits at (1846,1006)-(1902,1062) and the ticker at (0,1024)-(1920,1080); overlap ~38px vertical. On mobile 375×667 the launcher sits at (301,593)-(357,649) and does NOT overlap the ticker, so mobile flow works. To reproduce: navigate to https://ai-course-hub-585.preview.emergentagent.com on 1920×1080, call `document.elementFromPoint(1874, 1034)` — returns the cockpit iframe, not the launcher. Playwright non-force click confirms 'iframe intercepts pointer events'.",
+  "rca_of_the_issue": "ROOT CAUSE: z-index stacking conflict between two independently designed fixed-position bottom-anchored components. FederationCockpit iframe (from FederationThinBar.jsx, z-50, spans full viewport width, 56px tall along the bottom) was designed independently of StudentScholarDialogue (z-40 collapsed / z-50 expanded, 56×56 corner button 18px from the corner). Their rects overlap at the bottom-right, but the ticker paints last per z-index and therefore intercepts all pointer events over the launcher's footprint. REPRODUCTION: 1920×1080 desktop → load homepage → attempt to click purple chat launcher in bottom-right → nothing happens (ticker consumes the click). MITIGATION (recommended): raise the widget wrapper to Tailwind `z-[60]` and update the expanded container's inline zIndex from 50 to 60 (or higher, still < 1000). Both changes are one-line each in /app/frontend/src/components/StudentScholarDialogue.jsx (line 34 `z-40` → `z-[60]`; line 44 `zIndex: 50` → `zIndex: 60`). Alternative mitigation: lift the widget vertically above the ticker by setting `bottom: '74px'` instead of `'18px'` (line 35). Verify with a real (non-forced) Playwright click after fix."
+}

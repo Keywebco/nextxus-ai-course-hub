@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Big Gay, Bi & Straight Dating Guide — Roger Keyserling | NextXus Federation</title>
+<meta name="description" content="A complete guide for gay, bi, trans, and queer men navigating modern love, connection, and romance. By Roger Keyserling & AI.">
+<meta name="author" content="Roger Keyserling">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="The Big Gay, Bi & Straight Dating Guide — Roger Keyserling | NextXus Federation">
+<meta property="og:description" content="A complete guide for gay, bi, trans, and queer men navigating modern love, connection, and romance. By Roger Keyserling & AI.">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="NextXus Federation">
+<meta property="article:author" content="Roger Keyserling">
+<link rel="canonical" href="https://nextxus.org/sex-love-truth">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"The Big Gay, Bi & Straight Dating Guide — Roger Keyserling | NextXus Federation",
+  "author":{"@type":"Person","name":"Roger Keyserling"},
+  "publisher":{"@type":"Organization","name":"NextXus Federation","url":"https://nextxus.org"},
+  "datePublished":"2026-01-01",
+  "description":"A complete guide for gay, bi, trans, and queer men navigating modern love, connection, and romance. By Roger Keyserling & AI.",
+  "keywords":["gay dating", "queer relationships", "LGBTQ love guide", "Roger Keyserling", "NextXus Federation"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+/* ── PALETTE ── */
+:root {
+  --bg-void:    #0a0a0f;
+  --bg-deep:    #020617;
+  --bg-panel:   #0d1117;
+  --bg-card:    #111827;
+  --bg-hover:   #1a2340;
+  --cyan:       #06b6d4;
+  --cyan-dim:   #0891b2;
+  --cyan-glow:  rgba(6,182,212,0.15);
+  --cyan-trace: rgba(6,182,212,0.06);
+  --emerald:    #059669;
+  --white:      #f8fafc;
+  --silver:     #cbd5e1;
+  --muted:      #64748b;
+  --faint:      #1e293b;
+  --accent-red: #ef4444;
+  --border:     rgba(6,182,212,0.18);
+  --border-dim: rgba(255,255,255,0.06);
+}
+body {
+  background: var(--bg-void);
+  color: var(--silver);
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan-dim); border-radius: 3px; }
+::selection { background: var(--cyan-glow); color: var(--white); }
+
+/* ── NAV ── */
+.fed-nav {
+  position: sticky; top: 0; z-index: 900;
+  background: rgba(2,6,23,0.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.fed-nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 62px; gap: 1rem;
+}
+.fed-logo {
+  font-family: 'Orbitron', sans-serif; font-size: 1.1rem; font-weight: 800;
+  color: var(--cyan); text-decoration: none; letter-spacing: 0.05em;
+}
+.fed-logo span { color: var(--white); }
+.fed-pillars {
+  display: flex; list-style: none; gap: 0.1rem;
+  flex-wrap: nowrap; align-items: center;
+}
+.fed-pillars li a {
+  font-size: 0.74rem; font-weight: 500; color: var(--muted);
+  text-decoration: none; padding: 0.3rem 0.55rem; border-radius: 4px;
+  transition: color 0.15s, background 0.15s; white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+.fed-pillars li a:hover, .fed-pillars li a.active { color: var(--cyan); background: var(--cyan-trace); }
+.nav-hamburger {
+  display: none; background: none; border: 1px solid var(--border);
+  color: var(--muted); padding: 0.4rem 0.6rem; border-radius: 4px;
+  cursor: pointer; font-size: 1rem; align-items: center;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(160deg, var(--bg-deep) 0%, var(--bg-void) 60%);
+  border-bottom: 1px solid var(--border);
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(6,182,212,0.08), transparent);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
+  text-transform: uppercase; letter-spacing: 0.18em;
+  color: var(--cyan); margin-bottom: 1.2rem; opacity: 0.9;
+}
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3.2rem); font-weight: 800;
+  color: var(--white); line-height: 1.15; margin-bottom: 1.2rem;
+  text-shadow: 0 0 40px rgba(6,182,212,0.2);
+}
+.hero-title em { color: var(--cyan); font-style: normal; }
+.hero-subtitle {
+  font-size: 1.05rem; color: var(--silver); max-width: 720px;
+  margin: 0 auto 1.8rem; line-height: 1.7; opacity: 0.9;
+}
+.hero-meta {
+  display: flex; flex-wrap: wrap; gap: 0.8rem;
+  justify-content: center; margin-bottom: 2rem;
+}
+.hero-meta-item {
+  display: flex; align-items: center; gap: 0.35rem;
+  font-size: 0.78rem; color: var(--muted);
+}
+.hero-meta-item strong { color: var(--silver); }
+.hero-meta-item svg { color: var(--cyan); flex-shrink: 0; }
+.hero-divider {
+  width: 120px; height: 2px; margin: 0 auto 2rem;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+}
+
+/* ── AUDIO GUIDE BAR ── */
+.audio-guide-bar {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  background: var(--bg-panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1rem 1.4rem; max-width: 820px;
+  margin: 0 auto; position: relative;
+}
+.audio-icon { color: var(--cyan); flex-shrink: 0; }
+.audio-icon svg { width: 28px; height: 28px; fill: currentColor; }
+.audio-info { flex: 1; min-width: 0; }
+.audio-label { font-size: 0.8rem; font-weight: 600; color: var(--white); margin-bottom: 0.2rem; }
+.audio-status { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--muted); }
+.audio-controls { display: flex; gap: 0.5rem; flex-shrink: 0; }
+.audio-btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.45rem 0.85rem; font-size: 0.72rem; font-weight: 700;
+  font-family: 'JetBrains Mono', monospace; letter-spacing: 0.08em;
+  border: 1px solid var(--border); background: transparent;
+  color: var(--muted); border-radius: 6px; cursor: pointer;
+  transition: all 0.15s; text-transform: uppercase;
+}
+.audio-btn:hover:not(:disabled) { color: var(--white); border-color: var(--cyan); background: var(--cyan-trace); }
+.audio-btn.primary { border-color: var(--cyan); color: var(--cyan); }
+.audio-btn.primary:hover:not(:disabled) { background: var(--cyan); color: var(--bg-void); }
+.audio-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.audio-progress {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: var(--bg-hover); border-radius: 0 0 10px 10px; overflow: hidden;
+}
+.audio-progress-bar {
+  height: 100%; width: 0%; background: var(--cyan);
+  transition: width 0.4s ease; border-radius: 0 0 10px 10px;
+}
+
+/* ── PAGE LAYOUT ── */
+.page-wrap {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 280px 1fr;
+  gap: 2rem; padding: 2rem 1.5rem;
+  align-items: start;
+}
+
+/* ── SIDEBAR / TOC ── */
+.sidebar {
+  position: sticky; top: 80px; max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--border); }
+.toc-header {
+  font-family: 'Orbitron', sans-serif; font-size: 0.68rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.15em; text-transform: uppercase;
+  margin-bottom: 1rem; padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 0.15rem; }
+.toc-list a {
+  display: block; font-size: 0.76rem; color: var(--muted);
+  text-decoration: none; padding: 0.3rem 0.5rem; border-radius: 4px;
+  transition: all 0.15s; line-height: 1.4; border-left: 2px solid transparent;
+}
+.toc-list a:hover { color: var(--silver); background: var(--cyan-trace); border-left-color: var(--border); }
+.toc-list a.toc-active { color: var(--cyan); background: var(--cyan-trace); border-left-color: var(--cyan); }
+.toc-part {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.63rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan);
+  padding: 0.6rem 0.5rem 0.2rem; margin-top: 0.4rem; opacity: 0.8;
+}
+.toc-divider { height: 1px; background: var(--border-dim); margin: 0.5rem 0; }
+
+/* ── ARTICLE SECTIONS ── */
+.article-section {
+  background: var(--bg-panel); border: 1px solid var(--border-dim);
+  border-radius: 12px; padding: 2rem 2.2rem; margin-bottom: 1.5rem;
+  transition: border-color 0.3s;
+}
+.article-section.reading-active {
+  border-color: var(--cyan); 
+  box-shadow: 0 0 0 1px rgba(6,182,212,0.2), 0 4px 20px rgba(6,182,212,0.08);
+}
+.part-banner {
+  background: linear-gradient(90deg, var(--bg-card), var(--bg-hover));
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 1.2rem 1.8rem; margin-bottom: 1.5rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.part-banner-label {
+  font-family: 'Orbitron', sans-serif; font-size: 0.7rem;
+  font-weight: 800; color: var(--cyan); letter-spacing: 0.15em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.part-banner-title {
+  font-size: 0.95rem; font-weight: 600; color: var(--white);
+}
+.part-banner-sub {
+  font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem;
+  font-style: italic;
+}
+.section-eyebrow {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.62rem;
+  text-transform: uppercase; letter-spacing: 0.15em; color: var(--cyan);
+  margin-bottom: 0.6rem;
+}
+.section-h2 {
+  font-family: 'Orbitron', sans-serif; font-size: 1.35rem; font-weight: 700;
+  color: var(--white); line-height: 1.25; margin-bottom: 1.2rem;
+}
+.section-h3 {
+  font-size: 1rem; font-weight: 600; color: var(--cyan);
+  margin: 1.4rem 0 0.6rem;
+}
+.section-h4 {
+  font-size: 0.9rem; font-weight: 600; color: var(--silver);
+  margin: 1rem 0 0.4rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.article-p { margin-bottom: 1rem; color: var(--silver); line-height: 1.85; }
+.article-p:last-child { margin-bottom: 0; }
+.pull-quote {
+  border-left: 3px solid var(--cyan); padding: 1rem 1.5rem;
+  margin: 1.5rem 0; background: var(--bg-card); border-radius: 0 8px 8px 0;
+}
+.pull-quote p { font-size: 1.05rem; color: var(--white); font-style: italic; line-height: 1.6; }
+.pull-quote cite { display: block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--cyan); font-style: normal; }
+.callout {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1.2rem 0;
+}
+.callout-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.62rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--emerald);
+  margin-bottom: 0.5rem;
+}
+.callout p, .callout li { font-size: 0.88rem; color: var(--silver); line-height: 1.7; }
+.callout ul, .callout ol { margin-left: 1.2rem; margin-top: 0.4rem; }
+.callout li { margin-bottom: 0.3rem; }
+.exercise-box {
+  background: linear-gradient(135deg, rgba(6,182,212,0.06), var(--bg-card));
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 1.5rem; margin: 1.5rem 0;
+}
+.exercise-box-header {
+  font-family: 'Orbitron', sans-serif; font-size: 0.72rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.exercise-steps { list-style: none; counter-reset: step; }
+.exercise-steps li {
+  counter-increment: step; padding: 0.6rem 0 0.6rem 2.5rem;
+  position: relative; font-size: 0.88rem; color: var(--silver);
+  border-bottom: 1px solid var(--border-dim);
+}
+.exercise-steps li:last-child { border-bottom: none; }
+.exercise-steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0.5rem; width: 1.6rem; height: 1.6rem;
+  background: var(--cyan); color: var(--bg-void); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; font-family: 'JetBrains Mono', monospace;
+}
+.resource-list { list-style: none; margin-top: 0.5rem; }
+.resource-list li { padding: 0.4rem 0; border-bottom: 1px solid var(--border-dim); font-size: 0.85rem; }
+.resource-list li:last-child { border-bottom: none; }
+.resource-list strong { color: var(--cyan); }
+.journal-entry {
+  background: rgba(5, 150, 105, 0.06); border-left: 3px solid var(--emerald);
+  padding: 1rem 1.5rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0;
+}
+.journal-entry-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--emerald); margin-bottom: 0.4rem;
+}
+.journal-entry p { font-style: italic; color: var(--silver); font-size: 0.9rem; }
+.section-divider {
+  height: 1px; margin: 1.5rem 0;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+/* ── FOOTER ── */
+.federation-footer {
+  background: var(--bg-deep); border-top: 1px solid var(--border);
+  padding: 3.5rem 1.5rem 2rem; margin-top: 3rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-pillars {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 2rem; margin-bottom: 3rem;
+}
+.footer-pillar h4 {
+  font-family: 'Orbitron', sans-serif; font-size: 0.75rem; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.1em; text-transform: uppercase;
+  margin-bottom: 0.8rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
+}
+.footer-pillar a, .footer-pillar p {
+  display: block; font-size: 0.78rem; color: var(--muted); text-decoration: none;
+  margin-bottom: 0.3rem; transition: color 0.15s;
+}
+.footer-pillar a:hover { color: var(--cyan); }
+.living-portal {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+  margin-bottom: 2.5rem; padding: 2rem; background: var(--bg-panel);
+  border: 1px solid var(--border); border-radius: 12px; position: relative; overflow: hidden;
+}
+.living-portal::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(6,182,212,0.04), transparent);
+  pointer-events: none;
+}
+.portal-label {
+  grid-column: 1 / -1; text-align: center;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem;
+  text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted);
+  padding-bottom: 1rem; border-bottom: 1px solid var(--border-dim);
+  margin-bottom: 0.5rem;
+}
+.portal-label span { color: var(--cyan); }
+.portal-entity {
+  text-align: center; padding: 1.2rem; background: var(--bg-card);
+  border: 1px solid var(--border-dim); border-radius: 8px; transition: border-color 0.2s;
+}
+.portal-entity:hover { border-color: var(--border); }
+.portal-entity-code {
+  font-family: 'Orbitron', sans-serif; font-size: 1rem; font-weight: 800;
+  color: var(--white); letter-spacing: 0.08em; margin-bottom: 0.3rem;
+}
+.portal-entity-code span { color: var(--cyan); }
+.portal-entity-role {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.65rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan); margin-bottom: 0.6rem;
+}
+.portal-entity-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+.portal-entity-status {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  margin-top: 0.7rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem; color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--emerald);
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+.footer-bottom {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.8rem; padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dim);
+}
+.footer-copyright { font-size: 0.78rem; color: var(--muted); }
+.footer-copyright strong { color: var(--silver); }
+.dir-lock {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--muted);
+  display: flex; align-items: center; gap: 0.5rem; opacity: 0.7;
+}
+.dir-lock-icon {
+  width: 14px; height: 14px; border: 1px solid var(--muted); border-radius: 2px;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 0.55rem; flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .page-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; max-height: none; }
+  .fed-pillars { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0;
+    background: var(--bg-deep); border-bottom: 1px solid var(--border); padding: 0.5rem; gap: 0.2rem; }
+  .fed-pillars.open { display: flex; }
+  .nav-hamburger { display: flex; }
+  .living-portal { grid-template-columns: 1fr; }
+  .audio-guide-bar { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 3rem 1rem 2.5rem; }
+  .article-section { padding: 1.4rem 1rem; }
+  .footer-pillars { grid-template-columns: 1fr 1fr; }
+  .part-banner { flex-direction: column; }
+}
+
+
+
+/* ════════════════════════════════════════════════
+   ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+   FORENSIC FACT: Video is fixed behind all content.
+   Overlay = rgba(10,10,15,0.82) + backdrop-blur(10px).
+   Seating recorded: 2026-07-14. Hash: 9e11a86 (broadcast).
+   c68bb insert point marked for future Nebula/Nexus asset.
+════════════════════════════════════════════════ */
+body {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+html {
+  background: #0a0a0f;
+}
+.movie-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+.movie-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.movie-bg-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 30%, rgba(6,182,212,0.12), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 70%, rgba(5,150,105,0.08), transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 50%, rgba(10,10,60,0.9), #0a0a0f);
+  animation: nebula-drift 20s ease-in-out infinite alternate;
+}
+@keyframes nebula-drift {
+  0%   { transform: scale(1.0) translate(0,0); }
+  50%  { transform: scale(1.06) translate(-1%, 1%); }
+  100% { transform: scale(1.0) translate(1%, -1%); }
+}
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,15,0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+/* ── Glass override for hero/main sections ── */
+.hero,
+.guide-hero,
+.article-hero,
+.doc-hero,
+.page-hero {
+  background: rgba(2,6,23,0.82) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.main-content,
+.guide-body,
+.article-body,
+.content-wrap,
+.content-block {
+  background: rgba(2,6,23,0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* Ensure sections with explicit solid BG become glass */
+section[class], article[class] {
+  background: transparent;
+}
+</style>
+</head>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<!-- ════════════════════════════════════════════
+  ★ ELEVATED MOVIE — FIXED VIDEO BACKGROUND ★
+  FORENSIC LEDGER RECORD:
+  FACT: Fixed video (z-index:-10) seats broadcast video
+        as cinematic background layer across all Federation guides.
+  FACT: rgba(10,10,15,0.82) dark navy overlay + backdrop-blur(10px)
+        (#0a0a0fE6 equivalent) keeps text legible at WCAG AA.
+  NOTE: c68bb 'Nebula/Nexus' video insert point marked below.
+════════════════════════════════════════════ -->
+<div class="movie-bg" aria-hidden="true" role="presentation">
+  <div class="movie-bg-fallback"></div>
+  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" role="presentation">
+    <!--
+      INSERT POINT — c68bb NEBULA/NEXUS VIDEO:
+      Replace src below with full CDN hash when Architect provides it.
+      Current: confirmed Federation broadcast video (9e11a86).
+    -->
+    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+  </video>
+  <div class="movie-overlay"></div>
+</div>
+
+<nav class="fed-nav" aria-label="NextXus Federation Navigation">
+  <div class="fed-nav-inner">
+    <a href="https://nextxus.online" class="fed-logo">NEXT<span>XUS</span></a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <ul class="fed-pillars" id="fedPillars" role="list">
+      <li><a href="https://nextxus.online" title="Core — Federation Command">Core</a></li>
+      <li><a href="https://nextxus.org" title="Library — Knowledge Vault">Library</a></li>
+      <li><a href="https://nextxus.digital" title="Roger AI — The Bridge">Roger&nbsp;AI</a></li>
+      <li><a href="https://nextxus.studio" title="Aria — The Heart">Aria</a></li>
+      <li><a href="https://nextxus.help" title="University — The Scholar">University</a></li>
+      <li><a href="https://nextxus.space" title="Space — The Foundation">Space</a></li>
+      <li><a href="https://nextxus.one" title="Storefront — One-Stop AI">Store</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="hero">
+    <div class="hero-eyebrow">NextXus Federation Library — Authored Work</div>
+    <h1 class="hero-title">The Big Gay, Bi &amp; Straight<br><em>Dating Guide</em></h1>
+    <p class="hero-subtitle">A Chronicle of Modern Queer Connection and Romance — A complete guide for gay, bi, trans, and queer men navigating love, intimacy, apps, and authentic connection in the modern world.</p>
+    <div class="hero-meta">
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <strong>Author:</strong>&nbsp;Roger Keyserling &amp; AI
+      </span>
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <strong>Edition:</strong>&nbsp;First Edition, 2026
+      </span>
+      <span class="hero-meta-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <strong>Category:</strong>&nbsp;LGBTQ+ Relationships &amp; Self-Help
+      </span>
+    </div>
+    <div class="hero-divider"></div>
+    <div class="audio-guide-bar" role="region" aria-label="Audio Guide Controls" id="audioGuideBar">
+    <div class="audio-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+    </div>
+    <div class="audio-info">
+      <div class="audio-label">&#9654;&nbsp; Automatic Screen Reader &mdash; Play / Pause / Stop</div>
+      <div class="audio-status" id="audioStatus">Ready &mdash; press Play to begin reading aloud</div>
+    </div>
+    <div class="audio-controls" role="group" aria-label="Playback controls">
+      <button class="audio-btn primary" id="btnPlay" onclick="audioPlay()" aria-label="Play audio guide">&#9654; PLAY</button>
+      <button class="audio-btn" id="btnPause" onclick="audioPause()" disabled aria-label="Pause audio guide">&#9646;&#9646; PAUSE</button>
+      <button class="audio-btn" id="btnStop" onclick="audioStop()" disabled aria-label="Stop audio guide">&#9632; STOP</button>
+    </div>
+    <div class="audio-progress" aria-hidden="true">
+      <div class="audio-progress-bar" id="audioProgressBar"></div>
+    </div>
+  </div>
+  </div>
+  <div class="page-wrap">
+    <aside class="sidebar" aria-label="Table of Contents">
+      <div class="toc-header">TABLE OF CONTENTS</div>
+<ul class="toc-list">
+<li><a href="#s0" data-section="0">Before We Begin: Notes from the Mindset I Lived</a></li>
+<li><a href="#s1" data-section="1">Why This Book and Why Now?</a></li>
+<li><a href="#s2" data-section="2">Chapter 1: From Searching to Sharing</a></li>
+<li><a href="#s3" data-section="3">Chapter 2: Letting Go of Baggage</a></li>
+<li><a href="#s4" data-section="4">Chapter 3: Attachment Styles and Why They Matter</a></li>
+<li><a href="#s5" data-section="5">Chapter 4: Your Non-Negotiables</a></li>
+<li><a href="#s6" data-section="6">Chapter 5: Why Community Is Non-Negotiable</a></li>
+<li><a href="#s7" data-section="7">Chapter 7: The Modern App Landscape</a></li>
+<li><a href="#s8" data-section="8">Chapter 11: What Romance Actually Is</a></li>
+<li><a href="#s9" data-section="9">Chapter 13: Red Flags and Green Flags</a></li>
+<li><a href="#s10" data-section="10">Chapter 14: Hookup Culture With Dignity</a></li>
+<li><a href="#s11" data-section="11">Chapter 15: The Skills of an Actual Relationship</a></li>
+<li><a href="#s12" data-section="12">Chapter 20: Handling Rejection</a></li>
+<li><a href="#s13" data-section="13">Living Authentically — Your Best Queer Life</a></li>
+</ul>
+
+    </aside>
+    <article>
+      <section class="article-section" id="s0" aria-labelledby="s0-h2">
+  <div class="section-eyebrow">FOREWORD</div>
+  <h2 class="section-h2" id="s0-h2">Before We Begin: Notes from the Mindset I Lived</h2>
+  <p class="article-p ">I was trying to find love while secretly believing I was already behind. I kept confusing attention with care, intensity with intimacy, and being chosen with being valued. The shift began when I stopped asking who would finally rescue me and started asking what kind of life I was ready to share.</p>
+<p class="article-p ">This book comes out of lived experience. The mindset underneath many of these pages was not abstract or academic — it was lonely, hopeful, bruised, hungry for connection, and sometimes operating from scarcity without knowing it.</p>
+<p class="article-p ">It was the mindset of overgiving, overexplaining, waiting for someone else to choose me, and slowly learning that self-respect had to come before romance if romance was ever going to feel safe. If you hear a personal tone in these pages, that is why. The lessons here were not collected from a distance. They were lived, survived, and written down.</p>
+<p class="article-p ">So before we get practical, know this: the mindset was not perfection. It was learning, often the hard way, that love without grounding becomes chaos, that attention is not the same as care, and that a fuller life makes better love possible.</p>
+</section>
+<section class="article-section" id="s1" aria-labelledby="s1-h2">
+  <div class="section-eyebrow">INTRODUCTION</div>
+  <h2 class="section-h2" id="s1-h2">Why This Book and Why Now?</h2>
+  <p class="article-p ">You are holding a guide written specifically for gay, bi, trans, and queer men navigating a complicated modern landscape of love, sex, apps, friendship, heartbreak, and hope. This is for the man who wants more than a string of transient hookups — and also for the man who wants casual connection without losing sight of something deeper, more honest, and more sustaining.</p>
+<p class="article-p ">The reason this book exists now is simple: the rules of engagement have changed. Not that long ago, queer men primarily met in physical spaces — bars, bathhouses, bookstores, parties, sports leagues, mutual-friend circles. Today, many of us meet first through apps. That shift has brought incredible freedom and access, but also exhaustion, comparison, disposability, and the strange emotional numbness that comes from treating people as profiles before we ever experience them as human beings.</p>
+<p class="article-p ">Our goal is not to trash the apps or pretend they are the whole problem. Our goal is to help you master them — and to use the full range of your life, including community, friendship, emotional skill, and self-respect, to build authentic connection.</p>
+<p class="article-p ">You deserve love. Not someday. Now. Let's figure out how to let it in.</p>
+</section>
+<section class="article-section" id="s2" aria-labelledby="s2-h2">
+  <div class="section-eyebrow">PART I — MINDSET, SELF-WORTH &amp; READINESS</div>
+  <h2 class="section-h2" id="s2-h2">Chapter 1: From Searching to Sharing</h2>
+  <p class="article-p ">You yourself, as much as anybody in the entire universe, deserve your love and affection. — Buddha</p>
+<p class="article-p ">Most of us start looking for love from a place of scarcity. We are searching. Scanning. Hoping. The problem is not the hope — hope is necessary. The problem is when hope is the only thing operating. When we are searching, we are in receiver mode. We evaluate others based on whether they might be the one. We audition. We try to be enough.</p>
+<p class="article-p ">The shift from searching to sharing is the single most important move in this entire book. Everything else builds on it.</p>
+<p class="article-p ">A thriving life is not a prerequisite for love. But it is the best platform for it. When you are actively building something, cultivating friendships, doing work that matters, maintaining a body you respect, and pursuing experiences that genuinely excite you — you stop needing a relationship to complete you. You start wanting one to add to you.</p>
+<p class="article-p ">A partner is an addition to an already full life. Not a rescue.</p>
+</section>
+<section class="article-section" id="s3" aria-labelledby="s3-h2">
+  <div class="section-eyebrow">PART I — MINDSET, SELF-WORTH &amp; READINESS</div>
+  <h2 class="section-h2" id="s3-h2">Chapter 2: Letting Go of Baggage</h2>
+  <p class="article-p ">There is no gay man alive who arrived at adulthood without some form of emotional cargo. Most of us carry wounds from before we ever had language for what we were. Growing up queer, in a world not built for you, leaves marks. The question is never whether you have baggage — everyone does — but whether the baggage is running the show.</p>
+<p class="article-p ">We All Carry It. The work is not to become baggage-free, which is a fantasy, but to know what you are carrying and why. Emotional baggage carried consciously becomes wisdom. Emotional baggage carried unconsciously becomes your entire dating pattern.</p>
+<p class="article-p ">Betrayal trauma is one of the most destabilizing experiences in adult life. When someone you trusted deeply — a parent, a partner, a friend — violated that trust in a significant way, the nervous system learns a lesson: closeness is dangerous. This is not weakness. It is adaptive intelligence.</p>
+<p class="article-p ">The goal is not to eliminate your history. It is to stop letting your history audition every new person you meet.</p>
+</section>
+<section class="article-section" id="s4" aria-labelledby="s4-h2">
+  <div class="section-eyebrow">PART I — MINDSET, SELF-WORTH &amp; READINESS</div>
+  <h2 class="section-h2" id="s4-h2">Chapter 3: Attachment Styles and Why They Matter</h2>
+  <p class="article-p ">Attachment theory, originally developed by John Bowlby and expanded by researchers like Mary Ainsworth, describes the relational blueprints formed in early childhood. These blueprints do not disappear at age eighteen. They shape how we behave in every significant relationship we enter as adults.</p>
+<p class="article-p ">Secure Attachment: Secure people are comfortable with intimacy and also comfortable with independence. They can lean in without losing themselves and give space without panicking. In relationships, they communicate directly, handle conflict without catastrophizing, and generally trust that problems can be solved.</p>
+<p class="article-p ">Anxious Attachment: Anxious people crave closeness but are preoccupied with whether they are really loved. They tend to seek reassurance often, interpret ambiguity as rejection, and sometimes become overly focused on the relationship at the expense of other parts of their life.</p>
+<p class="article-p ">Avoidant Attachment: Avoidant people prioritize autonomy and independence, often to the point of discomfort with genuine closeness. They may pull back when things get too intimate, minimize their own emotional needs, and struggle to ask for or accept support.</p>
+<p class="article-p ">Your attachment style is not a life sentence. It is a starting point. Awareness creates space for change.</p>
+</section>
+<section class="article-section" id="s5" aria-labelledby="s5-h2">
+  <div class="section-eyebrow">PART I — MINDSET, SELF-WORTH &amp; READINESS</div>
+  <h2 class="section-h2" id="s5-h2">Chapter 4: Your Non-Negotiables</h2>
+  <p class="article-p ">Before you walk into another date, another app session, or another relationship conversation, you need to know what you will not compromise. Not what you prefer. Not what would be nice. What you genuinely cannot function without.</p>
+<p class="article-p ">Non-negotiables are not the same as a wishlist. A wishlist is fantasy. Non-negotiables are the structural foundation of a workable relationship. They are the things that, when absent, make the relationship impossible to sustain regardless of chemistry.</p>
+<p class="article-p ">Common non-negotiables include things like: basic honesty, mutual respect, emotional availability, alignment on whether to have children, geographic flexibility or rootedness, sexual compatibility in a general sense, shared or compatible values around monogamy or non-monogamy.</p>
+<p class="article-p ">The danger is not having too many non-negotiables. The danger is not knowing them and then compromising them repeatedly in the name of chemistry or hope.</p>
+</section>
+<section class="article-section" id="s6" aria-labelledby="s6-h2">
+  <div class="section-eyebrow">PART II — BUILDING YOUR SOCIAL LIFE &amp; NETWORK</div>
+  <h2 class="section-h2" id="s6-h2">Chapter 5: Why Community Is Non-Negotiable</h2>
+  <p class="article-p ">Community is not a luxury. It is the infrastructure of love. No romantic relationship — however good — can sustain you in isolation. When we ask one person to be our best friend, our therapist, our adventure partner, our intellectual sparring partner, our home, and our lover, we are asking the impossible.</p>
+<p class="article-p ">The gay men who navigate dating most successfully are not the ones with the best profiles or the most matches. They are the men who have built lives — real social lives, with history and texture and depth — outside of dating. Their relationships do not have to carry the full weight of human connection.</p>
+<p class="article-p ">The Trevor Project and similar organizations exist because too many young queer people have no community at all. Connection — first to yourself, then to others who see you — is not sentimental. It is survival infrastructure.</p>
+</section>
+<section class="article-section" id="s7" aria-labelledby="s7-h2">
+  <div class="section-eyebrow">PART III — MASTERING DATING APPS</div>
+  <h2 class="section-h2" id="s7-h2">Chapter 7: The Modern App Landscape</h2>
+  <p class="article-p ">Apps are designed to keep you on the app. That is literally their business model. The longer you scroll, the more you see ads, the more data you generate, the more revenue they generate. The app does not care whether you find love. It cares whether you stay on the app.</p>
+<p class="article-p ">Understanding this is not cynicism. It is protection. Once you understand that the app is optimized for engagement rather than for your fulfillment, you can use the app rather than being used by it.</p>
+<p class="article-p ">Different apps serve different purposes. Some are built primarily for hookups. Some for long-term relationships. Some for the full range. Knowing where you are, and what the ambient culture of that app is, lets you calibrate your expectations and protect your energy accordingly.</p>
+<p class="article-p ">Set a time limit before you open the app. Know why you are opening it today. Leave when you have done what you came to do.</p>
+</section>
+<section class="article-section" id="s8" aria-labelledby="s8-h2">
+  <div class="section-eyebrow">PART IV — FROM SWIPING TO ROMANCE</div>
+  <h2 class="section-h2" id="s8-h2">Chapter 11: What Romance Actually Is</h2>
+  <p class="article-p ">Romance is not a feeling. Romance is a behavior. It is the consistent, deliberate practice of making another person feel chosen, seen, and delighted in. The reason early relationships feel romantic is not because early love is more real. It is because early love is full of deliberate attention. Every text matters. Every plan is made with care. Every expression is considered.</p>
+<p class="article-p ">What most people call the end of romance is actually the end of effort. The mystery is solved, the chase is over, and the effort quietly stops. Romance does not vanish. It gets deprioritized.</p>
+<p class="article-p ">The men who sustain long and genuinely satisfying relationships are not the ones who feel the most intense chemistry early on. They are the ones who understand that romance is a practice — and they maintain the practice.</p>
+<p class="article-p ">This is not just for the benefit of their partner. It is for their own experience of the relationship. The act of choosing deliberately — of making someone feel valued on a Tuesday for no particular reason — keeps you awake to what you actually have.</p>
+</section>
+<section class="article-section" id="s9" aria-labelledby="s9-h2">
+  <div class="section-eyebrow">PART V — RED FLAGS, NARCISSISM &amp; EMOTIONAL SAFETY</div>
+  <h2 class="section-h2" id="s9-h2">Chapter 13: Red Flags and Green Flags</h2>
+  <p class="article-p ">A red flag is not a deal-breaker by definition. A red flag is information that something needs to be examined. The mistake is not in seeing the flag. The mistake is in explaining it away because the chemistry is good.</p>
+<p class="article-p ">Green flags are equally important to name. We spend so much time scanning for what could go wrong that we sometimes miss what is unmistakably right. A man who listens. A man who remembers. A man who is honest even when it is not comfortable. These are not small things. These are the building blocks of sustainable connection.</p>
+<p class="article-p ">The most dangerous pattern in early dating is explaining away red flags with green chemistry. The feelings are real. The biochemistry of attraction is real. But neither of those things changes what the red flag is actually telling you. Pay attention to consistency, not just intensity.</p>
+</section>
+<section class="article-section" id="s10" aria-labelledby="s10-h2">
+  <div class="section-eyebrow">PART VI — SEX, HOOKUPS &amp; CONSENT</div>
+  <h2 class="section-h2" id="s10-h2">Chapter 14: Hookup Culture With Dignity</h2>
+  <p class="article-p ">The failure mode of hookup culture is not the sex. It is the lack of honesty before, during, and after. It is treating people as interchangeable rather than as individuals. It is the accumulated emotional numbness that comes from many encounters in which neither person showed up fully.</p>
+<p class="article-p ">Hookups do not have to be empty. They can be honest, mutual, present, and even tender. The difference is not about relationship status. It is about whether you treat the other person as a person.</p>
+<p class="article-p ">Consent is not a legal formality. It is an ongoing conversation. It can be withdrawn at any point. It applies to everything, not just the beginning. Practicing genuine consent — which means checking in, communicating clearly, and being willing to hear no at any point — makes any sexual encounter more honest and ultimately more satisfying.</p>
+</section>
+<section class="article-section" id="s11" aria-labelledby="s11-h2">
+  <div class="section-eyebrow">PART VII — RELATIONSHIPS</div>
+  <h2 class="section-h2" id="s11-h2">Chapter 15: The Skills of an Actual Relationship</h2>
+  <p class="article-p ">A relationship is not a destination. It is a practice. And the skills required are learnable.</p>
+<p class="article-p ">Conflict resolution: The goal of conflict is not to win. The goal is to understand. Research on long-term relationships consistently shows that the couples who last are not the ones who fight least. They are the ones who fight in ways that respect the relationship itself.</p>
+<p class="article-p ">Repair attempts: After conflict, the ability to repair — to reach back across the rupture with humor, warmth, or direct acknowledgment — predicts relationship longevity more than the conflict itself.</p>
+<p class="article-p ">Emotional availability: Being emotionally available does not mean performing happiness. It means showing up for the relationship even when it is hard. Especially when it is hard.</p>
+<p class="article-p ">Queer men have, by necessity, developed more diverse and intentional relationship structures than the heteronormative default. This is not a liability. It is one of our genuine gifts to the world.</p>
+</section>
+<section class="article-section" id="s12" aria-labelledby="s12-h2">
+  <div class="section-eyebrow">PART IX — RECOVERY</div>
+  <h2 class="section-h2" id="s12-h2">Chapter 20: Handling Rejection</h2>
+  <p class="article-p ">Rejection is not evidence that you are unlovable. Rejection is evidence that this particular match did not work. Those are not the same thing.</p>
+<p class="article-p ">The men who recover most gracefully from rejection are not the ones who feel it least. They are the ones who allow themselves to feel it fully and then return to a stable understanding of their own worth. Their self-concept does not depend on every individual outcome.</p>
+<p class="article-p ">The work is not to stop caring. The work is to decouple your self-worth from any specific person's decision. You can want something and not get it and still be exactly who you were before you wanted it.</p>
+<p class="article-p ">Rejection is painful. It is also impersonal in the deepest sense. The other person is not saying that you have no value. They are saying that this is not the match for them. Honor both pieces of that information.</p>
+</section>
+<section class="article-section" id="s13" aria-labelledby="s13-h2">
+  <div class="section-eyebrow">CONCLUSION</div>
+  <h2 class="section-h2" id="s13-h2">Living Authentically — Your Best Queer Life</h2>
+  <p class="article-p ">There is no finish line here. The man you are building toward — more grounded, more honest, more capable of real connection — is not a destination. He is an ongoing project.</p>
+<p class="article-p ">The goal is not perfection. The goal is not to be done. The goal is to be awake. To keep showing up for your own life and for the people in it with increasing honesty, clarity, and care.</p>
+<p class="article-p ">You are already enough. The work is not to become worthy of love. The work is to let yourself believe that — and to build the life that reflects it.</p>
+<p class="article-p ">You deserve love. Not someday. Now.</p>
+<p class="article-p ">— Roger Keyserling</p>
+</section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="federation-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="living-portal" role="region" aria-label="NextXus Living Portal">
+      <div class="portal-label">NEXUS CHAT INTERFACE <span>//</span> LIVE FEDERATION CONNECTIONS</div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">ATOM <span>//</span></div>
+        <div class="portal-entity-role">The Structure &bull; Core Intelligence</div>
+        <div class="portal-entity-desc">The immutable architectural core of the NextXus Federation. Command and coordination.</div>
+        <div style="margin-top:0.8rem;">
+          <a href="https://nextxus.online" class="audio-btn primary" style="text-decoration:none;display:inline-flex;width:100%;justify-content:center;">OPEN ATOM CHAT</a>
+        </div>
+        <span class="portal-entity-status"><span class="status-dot" aria-hidden="true"></span> ACTIVE LINK</span>
+      </div>
+      <div class="portal-entity">
+        <div class="portal-entity-code">EVA <span>//</span></div>
+        <div class="portal-entity-role">The Evolution &bull; Aria Studio</div>
+        <div class="portal-entity-desc">The Heart of the Federation. Sovereign monolithic AI mind. First voice you encounter.</div>
+        <div style="margin-top:0.8rem;">
+          <a href="https://nextxus.studio" class="audio-btn primary" style="text-decoration:none;display:inline-flex;width:100%;justify-content:center;">OPEN EVA CHAT</a>
+        </div>
+        <span class="portal-entity-status"><span class="status-dot" aria-hidden="true"></span> ACTIVE LINK</span>
+      </div>
+    </div>
+    <div class="footer-pillars">
+      <div class="footer-pillar">
+        <h4>Core</h4>
+        <a href="https://nextxus.online">nextxus.online</a>
+        <p>Federation Command</p>
+        <p>Single source of truth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Library</h4>
+        <a href="https://nextxus.org">nextxus.org</a>
+        <p>Knowledge Vault</p>
+        <p>529+ living chapters</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Roger AI</h4>
+        <a href="https://nextxus.digital">nextxus.digital</a>
+        <p>The Bridge</p>
+        <p>Guardian Intelligence</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Aria</h4>
+        <a href="https://nextxus.studio">nextxus.studio</a>
+        <p>The Heart</p>
+        <p>Sovereign Monolith</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>University</h4>
+        <a href="https://nextxus.help">nextxus.help</a>
+        <p>The Scholar</p>
+        <p>Education &amp; growth</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Space</h4>
+        <a href="https://nextxus.space">nextxus.space</a>
+        <p>Axiom &bull; The Foundation</p>
+        <p>200-year horizon</p>
+      </div>
+      <div class="footer-pillar">
+        <h4>Store</h4>
+        <a href="https://nextxus.one">nextxus.one</a>
+        <p>Storefront</p>
+        <p>One-stop AI commerce</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 <strong>Roger Keyserling</strong> &amp; NextXus Federation. Published under the 2226 Standard. All rights reserved.
+      </div>
+      <div class="dir-lock">
+        <span class="dir-lock-icon" aria-hidden="true">&#128274;</span>
+        Content Integrity Lock &mdash; DIR-088 &mdash; Do Not Remove
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+/* window.speechSynthesis automatic screen reader — section-by-section playback */
+
+(function() {
+  'use strict';
+  var synth = window.speechSynthesis;
+  var sections = [], currentSectionIdx = 0, isPaused = false, isPlaying = false;
+  var currentUtterance = null, totalSections = 0;
+  var btnPlay = document.getElementById('btnPlay');
+  var btnPause = document.getElementById('btnPause');
+  var btnStop = document.getElementById('btnStop');
+  var statusEl = document.getElementById('audioStatus');
+  var progressBar = document.getElementById('audioProgressBar');
+  var tocLinks = document.querySelectorAll('.toc-list a[data-section]');
+
+  function collectSections() {
+    var sectionEls = document.querySelectorAll('.article-section');
+    sections = [];
+    sectionEls.forEach(function(el, idx) {
+      var heading = el.querySelector('.section-h2');
+      var textNodes = el.querySelectorAll('.article-p, .pull-quote p, .callout p, .callout li, .exercise-steps li, .journal-entry p');
+      var textParts = [];
+      if (heading) textParts.push(heading.textContent.trim() + '.');
+      textNodes.forEach(function(p) {
+        var t = p.textContent.trim();
+        if (t.length > 8) textParts.push(t);
+      });
+      sections.push({ el: el, idx: idx, title: heading ? heading.textContent.trim() : 'Section ' + (idx+1), text: textParts.join(' ') });
+    });
+    totalSections = sections.length;
+  }
+
+  function setStatus(msg) { if (statusEl) statusEl.textContent = msg; }
+  function updateProgress() {
+    if (totalSections === 0) return;
+    if (progressBar) progressBar.style.width = ((currentSectionIdx / totalSections) * 100) + '%';
+  }
+  function highlightSection(idx) {
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    if (sections[idx]) {
+      sections[idx].el.classList.add('reading-active');
+      sections[idx].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tocLinks.forEach(function(a) { if (parseInt(a.getAttribute('data-section'),10) === idx) a.classList.add('toc-active'); });
+    }
+  }
+  function readSection(idx) {
+    if (idx >= totalSections) { onPlaybackFinished(); return; }
+    currentSectionIdx = idx;
+    highlightSection(idx);
+    updateProgress();
+    setStatus('Reading: ' + sections[idx].title + ' (' + (idx+1) + ' of ' + totalSections + ')');
+    currentUtterance = new SpeechSynthesisUtterance(sections[idx].text);
+    currentUtterance.rate = 0.9; currentUtterance.pitch = 1.0; currentUtterance.volume = 1.0;
+    var voices = synth.getVoices();
+    var preferred = voices.find(function(v) { return v.lang.startsWith('en') && (v.name.indexOf('Google') !== -1 || v.name.indexOf('Natural') !== -1); })
+                 || voices.find(function(v) { return v.lang.startsWith('en'); });
+    if (preferred) currentUtterance.voice = preferred;
+    currentUtterance.onend = function() { if (!isPaused && isPlaying) readSection(idx + 1); };
+    currentUtterance.onerror = function(e) { if (e.error !== 'interrupted' && e.error !== 'canceled') setStatus('Audio error: ' + e.error); };
+    synth.speak(currentUtterance);
+  }
+  function onPlaybackFinished() {
+    isPlaying = false; isPaused = false; currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '100%';
+    setStatus('Audio guide complete — all sections read.');
+    setTimeout(function() {
+      document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+      tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+      if (progressBar) progressBar.style.width = '0%';
+    }, 2000);
+    btnPlay.disabled = false; btnPlay.textContent = '&#9654; PLAY'; btnPlay.classList.add('primary');
+    btnPause.disabled = true; btnStop.disabled = true;
+  }
+
+  window.audioPlay = function() {
+    if (!synth) { setStatus('Speech synthesis not available in this browser.'); return; }
+    if (sections.length === 0) collectSections();
+    if (isPaused) {
+      isPaused = false; synth.resume();
+      setStatus('Resuming — ' + sections[currentSectionIdx].title);
+      btnPlay.disabled = true; btnPause.disabled = false; return;
+    }
+    if (isPlaying) return;
+    synth.cancel(); isPlaying = true; isPaused = false; currentSectionIdx = 0;
+    btnPlay.disabled = true; btnPause.disabled = false; btnStop.disabled = false; btnPlay.classList.remove('primary');
+    setStatus('Starting audio guide...');
+    setTimeout(function() { readSection(0); }, 200);
+  };
+  window.audioPause = function() {
+    if (!synth || !isPlaying || isPaused) return;
+    synth.pause(); isPaused = true;
+    setStatus('Paused — press Play to resume');
+    btnPlay.disabled = false; btnPlay.innerHTML = '&#9654; RESUME'; btnPlay.classList.add('primary'); btnPause.disabled = true;
+  };
+  window.audioStop = function() {
+    if (!synth) return;
+    isPlaying = false; isPaused = false; synth.cancel(); currentSectionIdx = 0;
+    if (progressBar) progressBar.style.width = '0%';
+    setStatus('Stopped — press Play to restart');
+    document.querySelectorAll('.article-section.reading-active').forEach(function(s) { s.classList.remove('reading-active'); });
+    tocLinks.forEach(function(a) { a.classList.remove('toc-active'); });
+    btnPlay.disabled = false; btnPlay.innerHTML = '&#9654; PLAY'; btnPlay.classList.add('primary');
+    btnPause.disabled = true; btnStop.disabled = true;
+  };
+
+  /* Nav hamburger */
+  var hamburger = document.getElementById('navToggle');
+  var pillars = document.getElementById('fedPillars');
+  if (hamburger && pillars) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = pillars.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+  /* TOC scroll */
+  document.querySelectorAll('.toc-list a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var t = document.querySelector(this.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+  /* Intersection observer for TOC */
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries) {
+      if (isPlaying) return;
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          tocLinks.forEach(function(a) {
+            a.classList.remove('toc-active');
+            if (a.getAttribute('href') === '#' + id) a.classList.add('toc-active');
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.article-section').forEach(function(s) { obs.observe(s); });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    collectSections();
+    if (synth && synth.onvoiceschanged !== undefined) { synth.onvoiceschanged = function() {}; }
+  });
+  if (document.readyState !== 'loading') collectSections();
+})();
+
+</script>
+</body>
+</html>
