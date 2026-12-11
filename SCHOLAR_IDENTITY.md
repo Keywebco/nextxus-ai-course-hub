@@ -9,7 +9,7 @@
 
 ## THE FACE
 
-![Scholar - The Teacher](https://customer-assets.emergentagent.com/job_ai-course-hub-585/artifacts/6fruq6j0_IMG_3591.jpeg)
+![Scholar - The Teacher](frontend/public/scholar-avatar.jpg)
 
 **Description:**
 - **Copper metallic head** - Warm intelligence, polished through learning
