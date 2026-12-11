@@ -22,7 +22,7 @@ import { PERSONA_FACES } from '../lib/personaFaces';
  * sections.  Apply with an overlay gradient for text readability.
  */
 export const CHAMBER_OF_ECHOES_URL =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/af46bcbd88ed4ceb933462a87ea2c8ad_IMG_4067.jpeg';
+  '/media/af46bc-img-4067.jpeg';
 
 export const CHAMBER_OF_ECHOES_ALT =
   'Chamber of Echoes — NextXus Federation deliberation chamber';
@@ -44,7 +44,7 @@ export const CHAMBER_OF_ECHOES_ALT =
  * unmistakably different silhouettes at a glance.
  */
 export const STANDARD_BOT_URL =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/6dd1b658a677420689626df64b405ea0_IMG_4058.jpeg';
+  '/media/6dd1b6-img-4058.jpeg';
 
 export const STANDARD_BOT_ALT = 'NextXus Federation bot — spectral variant';
 
@@ -151,12 +151,12 @@ export const FEDERATION_INTERNAL_BOTS = [
  * remains legible.
  */
 export const RING_OF_12_COUNCIL_URL =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/628efee60b7049a888f73d72fbf9ae47_IMG_4042.jpeg';
+  '/media/628efe-img-4042.jpeg';
 export const RING_OF_12_COUNCIL_ALT =
   'Ring of 12 — Council Deliberation chamber, NextXus Federation';
 
 export const RING_OF_12_SYNTH_URL =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9cf10c3b5af24517b625d1c143f7a308_IMG_4049.jpeg';
+  '/media/9cf10c-img-4049.jpeg';
 export const RING_OF_12_SYNTH_ALT =
   'Ring of 12 — Synth in Mind, intelligence synthesis layer, NextXus Federation';
 
@@ -204,7 +204,7 @@ export const CATALYST_TITLE = 'Operations Commander · Architect’s Right Hand'
  * subscription cards.
  */
 export const RING_OF_6_URL =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/3a990764128b4affb22cac3b31799602_IMG_4051.jpeg';
+  '/media/3a9907-img-4051.jpeg';
 export const RING_OF_6_ALT =
   'Ring of 6 — Verification & Perspective Layer, NextXus Federation';
 

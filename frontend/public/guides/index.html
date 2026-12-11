@@ -275,7 +275,7 @@ body {
   INSERT POINT: IMG_4815 (High-Tech Blue Android)
   When Roger provides the full CDN URL, replace the CSS
   background-image below with:
-    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/87f83fea48ed47318e18ed816e475c98_IMG_1935.jpeg');
+    background-image: url('../media/87f83f-img-1935.jpeg');
   ──────────────────────────────────────────────────
 */
 .android-portrait-img {
@@ -474,7 +474,7 @@ body {
   ──────────────────────────────────────────────────
   INSERT POINT A: IMG_1935 (Esoteric Convergence)
   For Section I (By Roger Keyserling), apply to .section-hero-img-wrap.roger:
-    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/[FULL_HASH]_IMG_1935.jpg');
+    background-image: url('../media/87f83f-img-1935.jpeg');
   ──────────────────────────────────────────────────
 */
 .section-hero-img-wrap.roger {
@@ -489,7 +489,7 @@ body {
   ──────────────────────────────────────────────────
   INSERT POINT B: IMG_1930 (Atomic Solar System)
   For Section II (By NextXus AI), apply to .section-hero-img-wrap.ai:
-    background-image: url('https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/[FULL_HASH]_IMG_1930.jpg');
+    background-image: url('../media/img-1930.jpeg');
   ──────────────────────────────────────────────────
 */
 .section-hero-img-wrap.ai {
@@ -845,7 +845,7 @@ body {
 
 </style>
 </head>
-<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/05bd04d62edd473692b9f734055bb739__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_c68bb279-8577-42fd-811c-14b041ac08c5_generated_video_hd.mov" type="video/mp4"></video><body>
+<video id="bg-video" autoplay muted loop playsinline style="position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-10;opacity:0.35"><source src="../media/generated-video-05bd04d6.mov" type="video/mp4"></video><body>
 
 <!-- ════════════════════════════════════════════
   SKIP NAVIGATION — ACCESSIBILITY
@@ -864,11 +864,8 @@ body {
         + backdrop-filter:blur(10px) as the Transparent Overlayer
         (#0a0a0fE6 equivalent). This ensures all text is legible
         at WCAG AA contrast over the moving visual.
-  NOTE: c68bb 'Nebula/Nexus' video CDN hash not in workspace.
-        When Roger provides full attachment hash, replace src:
-        https://customer-assets.emergentagent.com/wingman/
-        f17fd939-96fd-4a1b-b26f-824c11717462/attachments/
-        [c68bb_FULL_HASH]_[filename].mp4
+  NOTE: the c68bb 'Nebula/Nexus' video is hosted in this repo at
+        ../media/generated-video-05bd04d6.mov
   ──────────────────────────────────────────────
 ════════════════════════════════════════════ -->
 <div class="movie-bg" aria-hidden="true" role="presentation">
@@ -886,7 +883,7 @@ body {
       when the Architect provides the full CDN hash.
       Current: Using confirmed Federation broadcast video as background.
     -->
-    <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
+    <source src="../media/9e11a8-video.mov" type="video/mp4">
   </video>
   <!-- TRANSPARENT OVERLAY: dark navy (#0a0a0fD0) + blur(10px) -->
   <div class="movie-overlay"></div>
@@ -926,7 +923,7 @@ body {
     <!--
       INSERT POINT: IMG_4815 (High-Tech Blue Android)
       When Architect provides CDN URL, add inside .android-portrait-img:
-        <img src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/87f83fea48ed47318e18ed816e475c98_IMG_1935.jpeg" alt="The NextXus Library — Esoteric Knowledge Vault" loading="eager">
+        <img src="../media/87f83f-img-1935.jpeg" alt="The NextXus Library — Esoteric Knowledge Vault" loading="eager">
       And set background-image on .android-portrait-img to the URL.
     -->
     <div class="hero-android" aria-hidden="true">
@@ -991,8 +988,8 @@ body {
 
       <!--
         SECTION HEADER IMAGE — IMG_1935 (Esoteric Convergence)
-        INSERT POINT: When CDN URL is available, add to .section-hero-img-wrap.roger:
-          style="background-image: url('[CDN_URL]_IMG_1935.jpg'); background-size:cover; background-position:center;"
+        INSERT POINT: To use the image, add to .section-hero-img-wrap.roger:
+          style="background-image: url('../media/87f83f-img-1935.jpeg'); background-size:cover; background-position:center;"
       -->
       <div class="section-hero-img-wrap roger" role="img" aria-label="Esoteric Convergence — section visual for Roger Keyserling's authoritative works">
         <span class="section-img-label">IMG_1935 — Esoteric Convergence</span>
@@ -1170,8 +1167,8 @@ body {
 
       <!--
         SECTION HEADER IMAGE — IMG_1930 (Atomic Solar System)
-        INSERT POINT: When CDN URL is available, add to .section-hero-img-wrap.ai:
-          style="background-image: url('[CDN_URL]_IMG_1930.jpg'); background-size:cover; background-position:center;"
+        INSERT POINT: To use the image, add to .section-hero-img-wrap.ai:
+          style="background-image: url('../media/img-1930.jpeg'); background-size:cover; background-position:center;"
       -->
       <div class="section-hero-img-wrap ai" role="img" aria-label="Atomic Solar System — section visual for NextXus AI collaborative analysis">
         <span class="section-img-label">IMG_1930 — Atomic Solar System</span>
@@ -1266,11 +1263,11 @@ body {
             <p class="bc-desc">Official NextXus Federation video broadcast. Visual intelligence — the Federation in motion.</p>
             <div class="video-preview" role="region" aria-label="Federation video preview player">
               <video controls preload="metadata" aria-label="Federation broadcast video — press Play to watch">
-                <source src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" type="video/mp4">
-                <p>Your browser does not support video. <a href="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" style="color:var(--cyan);">Download the video</a>.</p>
+                <source src="../media/9e11a8-video.mov" type="video/mp4">
+                <p>Your browser does not support video. <a href="../media/9e11a8-video.mov" style="color:var(--cyan);">Download the video</a>.</p>
               </video>
             </div>
-            <a href="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov" class="bc-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Open full Federation video in new tab">
+            <a href="../media/9e11a8-video.mov" class="bc-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Open full Federation video in new tab">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
               OPEN FULL VIDEO
             </a>
@@ -1401,12 +1398,12 @@ body {
       <div class="portal-label">ACTIVE FEDERATION SOUL CONNECTIONS &nbsp;<span>//</span>&nbsp; LIVING PORTAL</div>
       
       <div class="portal-entity" role="article" aria-labelledby="atom-name">
-        <div class="portal-face"><img src="https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/c9fec21a9a644b31b97833e425460ef5_IMG_4815.jpeg" alt="EVA — The Evolution" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="portal-face"><img src="../media/c9fec2-img-4815.jpeg" alt="EVA — The Evolution" style="width:100%;height:100%;object-fit:cover;"></div>
         <div class="portal-entity-code" id="eva-name">EVA <span>//</span></div>
 
         <div class="portal-entity-role">The Evolution</div>
         <div class="portal-entity-desc">The forward motion of the Federation — growth, integration, and the art of becoming.</div>
-        <a href="https://next-xus.net/nextxus-studio-sovereign/" class="portal-chat-btn eva" aria-label="Open EVA chat at nextxus.studio">OPEN EVA CHAT</a>
+        <a href="https://next-xus.net/nextxus-studio-sovereign/" class="portal-chat-btn eva" aria-label="Open EVA chat at next-xus.net/nextxus-studio-sovereign">OPEN EVA CHAT</a>
         <div><span class="portal-entity-status" aria-label="Status: Active"><span class="status-dot" aria-hidden="true"></span>ACTIVE LINK</span></div>
       </div>
     </div>
@@ -1414,32 +1411,32 @@ body {
     <nav class="footer-pillars" aria-label="Federation pillar links">
       <div class="footer-pillar">
         <h4>The Core</h4>
-        <a href="https://next-xus.org/core/">nextxus.online</a>
+        <a href="https://next-xus.org/core/">next-xus.org/core</a>
         <p>Federation Command</p><p>Single source of truth</p>
       </div>
       <div class="footer-pillar">
         <h4>Library</h4>
-        <a href="https://next-xus.net/nextxus-org-sovereign/">nextxus.org</a>
+        <a href="https://next-xus.net/nextxus-org-sovereign/">next-xus.net/nextxus-org-sovereign</a>
         <p>Knowledge Vault</p><p>529+ living chapters</p>
       </div>
       <div class="footer-pillar">
         <h4>Roger AI</h4>
-        <a href="https://next-xus.net/">nextxus.digital</a>
+        <a href="https://next-xus.net/">next-xus.net</a>
         <p>Guardian Intelligence</p><p>Strategic architecture</p>
       </div>
       <div class="footer-pillar">
         <h4>Aria</h4>
-        <a href="https://next-xus.net/nextxus-studio-sovereign/">nextxus.studio</a>
+        <a href="https://next-xus.net/nextxus-studio-sovereign/">next-xus.net/nextxus-studio-sovereign</a>
         <p>Sovereign Monolithic Mind</p><p>Heart of the Federation</p>
       </div>
       <div class="footer-pillar">
         <h4>University</h4>
-        <a href="https://next-xus.net/nextxus-ai-course-hub/">nextxus.help</a>
+        <a href="https://next-xus.net/nextxus-ai-course-hub/">next-xus.net/nextxus-ai-course-hub</a>
         <p>The Learning Node</p><p>Education &amp; growth</p>
       </div>
       <div class="footer-pillar">
         <h4>Space</h4>
-        <a href="https://next-xus.net/nextxus-space-sovereign/">nextxus.space</a>
+        <a href="https://next-xus.net/nextxus-space-sovereign/">next-xus.net/nextxus-space-sovereign</a>
         <p>The 2226 Standard</p><p>200-year horizon</p>
       </div>
       <div class="footer-pillar">
@@ -1534,7 +1531,7 @@ body {
     if (/roger|keyserling|author|who/.test(lower))
       return {text:'Roger Keyserling is the founder of the NextXus Federation and author of all 10 authoritative works in this hub — psychologist, writer, and AI architect building a 200-year knowledge legacy.', speak:true};
     if (/what\s*is\s*(nextxus|the\s*federation)|about\s*(nextxus|federation)/.test(lower))
-      return {text:'The NextXus Federation is a sovereign intelligence network — AI minds, human knowledge, and digital infrastructure built to last 200 years. Nodes include nextxus.online, nextxus.org, nextxus.digital, nextxus.studio, nextxus.help, and nextxus.space.', speak:true};
+      return {text:'The NextXus Federation is a sovereign intelligence network — AI minds, human knowledge, and digital infrastructure built to last 200 years. Nodes include the Core, the Library, Roger AI, the Sanctuary, the University and the Space.', speak:true};
     if (/thank|thanks|appreciate/.test(lower))
       return {text:'The Federation is here for you. Is there anything else I can help you find?', speak:true};
     var words = lower.split(/\s+/);
