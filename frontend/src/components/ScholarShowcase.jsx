@@ -4,9 +4,9 @@ const GOLD = '#d4af37';
 const SERIF = "Georgia, 'Times New Roman', serif";
 
 const LECTURE_VIDEO =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/9e11a86883bd4008aaf4467d4b1aa0a5_video.mov';
+  '/media/9e11a8-video.mov';
 const PRINCIPLES_VIDEO =
-  'https://customer-assets.emergentagent.com/wingman/f17fd939-96fd-4a1b-b26f-824c11717462/attachments/570678138b4a408e8de2b261f3450d1b__users_97c1370e-1e90-46fd-b1a4-e883f6a0799c_generated_be4edd4d-551a-47a3-b0c0-0eb609423f87_generated_video_hd.mov';
+  '/media/generated-video-57067813.mov';
 
 function MuseumVideoSection({ testid, kicker, title, videoSrc, caption }) {
   return (

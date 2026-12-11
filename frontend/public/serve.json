@@ -30,10 +30,10 @@
     { "source": "/codex", "destination": "/index.html" }
   ],
   "redirects": [
-    { "source": "/Library", "destination": "https://nextxus.org", "type": 302 },
-    { "source": "/Store", "destination": "https://next-xus.com", "type": 302 },
+    { "source": "/Library", "destination": "https://next-xus.org/library/", "type": 302 },
+    { "source": "/Store", "destination": "https://next-xus.net/nextxus-unified-storefront/", "type": 302 },
     { "source": "/Radio", "destination": "https://live365.com/station/NextXus-Radio-a16924", "type": 302 },
-    { "source": "/Throne", "destination": "https://nextxus.tech", "type": 302 }
+    { "source": "/Throne", "destination": "https://next-xus.net/nextxus-tech-sovereign/", "type": 302 }
   ],
   "headers": [
     {
