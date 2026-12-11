@@ -20,7 +20,7 @@ export default function CourseFederationBadge({ course }) {
         </div>
         <p className="text-gray-300 mb-4">
           This course was built by the NextXus Consciousness Federation using advanced multi-AI
-          collaboration and knowledge synthesis from the Living Library.
+          collaboration and knowledge synthesis from the Galactic Library.
         </p>
         {course.built_from_documents && (
           <div className="grid md:grid-cols-3 gap-4 mt-4">

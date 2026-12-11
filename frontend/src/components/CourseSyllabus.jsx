@@ -42,7 +42,7 @@ export default function CourseSyllabus({ modules = [] }) {
               {module.lesson_narrative && (
                 <div className="ml-11 mt-4 p-4 bg-gray-800 rounded-lg border border-gray-700">
                   <div className="text-sm font-semibold text-purple-400 mb-2">📖 Lesson Content Available</div>
-                  <p className="text-xs text-gray-400">Full lesson narrative from the Living Library</p>
+                  <p className="text-xs text-gray-400">Full lesson narrative from the Galactic Library</p>
                 </div>
               )}
 
